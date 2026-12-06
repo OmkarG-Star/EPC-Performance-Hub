@@ -8,11 +8,79 @@ problem on a site can be traced across every department.
 > ([`scripts/generate_data.py`](scripts/generate_data.py)) to mirror the structure of real EPC reporting.
 > Project names, people, vendors and numbers are invented. No company's data is used.
 
+## Dashboard screenshots
+
+### 1. Executive Overview
+
+Portfolio S-curve, a dynamic insight sentence, site health scores and a cross-department scorecard.
+
 ![Executive Overview](docs/screenshots/01_executive_overview.jpg)
 
-**Drill-through: one site across every department**
+### 2. Projects Portfolio
 
-![Site Deep-Dive](docs/screenshots/09_site_deep_dive.jpg)
+Planned vs actual progress, the SPI vs CPI quadrant and the project register with schedule status.
+
+![Projects Portfolio](docs/screenshots/02_projects_portfolio.jpg)
+
+### 3. Planning & Controls
+
+Earned value trend (PV / EV / AC), milestone status by site and a tracker sorted by delay.
+
+![Planning & Controls](docs/screenshots/03_planning_controls.jpg)
+
+### 4. Civil Execution
+
+Work achieved against plan by activity and by project, and labour planned vs deployed.
+
+![Civil Execution](docs/screenshots/04_civil_execution.jpg)
+
+### 5. Finance & Accounts
+
+Billed vs collected, budget vs actual by cost head, cost overrun by project and receivables.
+
+![Finance & Accounts](docs/screenshots/05_finance_accounts.jpg)
+
+### 6. Procurement & Stores
+
+PO value by material, vendor on-time delivery, delivery trend and stock position.
+
+![Procurement & Stores](docs/screenshots/06_procurement_stores.jpg)
+
+### 7. Human Resources
+
+Budget vs actual headcount, exits by reason, hires by source and a department view.
+
+![Human Resources](docs/screenshots/07_human_resources.jpg)
+
+### 8. EHS & Safety
+
+LTIFR by project, leading indicators (near misses, first aid), man-hours and the site safety register.
+
+![EHS & Safety](docs/screenshots/08_ehs_safety.jpg)
+
+### 9. IT & ERP
+
+Service-desk SLA by project, ERP transactions and adoption, tickets by category and a site IT register.
+
+![IT & ERP](docs/screenshots/09_it_erp.jpg)
+
+### 10. Branding & Marketing
+
+Leads by channel, impressions and engagement rate, bid win rate by source and won value by sector.
+
+![Branding & Marketing](docs/screenshots/10_branding_marketing.jpg)
+
+### Site Deep-Dive (drill-through)
+
+Right-click any site and choose Drill through to see that one site across every department.
+
+![Site Deep-Dive (drill-through)](docs/screenshots/11_site_deep_dive.jpg)
+
+### Slide-out filter panel
+
+Financial year, site, region, project type and department filters, synced across all pages.
+
+![Slide-out filter panel](docs/screenshots/12_filter_panel.jpg)
 
 ---
 
@@ -87,22 +155,6 @@ The dashboard surfaces them on every page:
 The filter panel's slicers are synced across pages.
 Red / amber / green colours come from DAX measures, so thresholds are defined once in the model.
 
-<details>
-<summary><b>Screenshots of all pages</b></summary>
-
-![Projects Portfolio](docs/screenshots/02_projects_portfolio.jpg)
-![Planning & Controls](docs/screenshots/03_planning_controls.jpg)
-![Civil Execution](docs/screenshots/04_civil_execution.jpg)
-![Finance & Accounts](docs/screenshots/05_finance_accounts.jpg)
-![Procurement & Stores](docs/screenshots/06_procurement_stores.jpg)
-![Human Resources](docs/screenshots/07_human_resources.jpg)
-![EHS & Safety](docs/screenshots/08_ehs_safety.jpg)
-![IT & ERP](docs/screenshots/11_it_erp.jpg)
-![Branding & Marketing](docs/screenshots/12_branding_marketing.jpg)
-![Site Deep-Dive](docs/screenshots/09_site_deep_dive.jpg)
-![Filter panel](docs/screenshots/10_filter_panel.jpg)
-
-</details>
 
 ## Data model
 
