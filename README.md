@@ -1,7 +1,7 @@
 # EPC Performance Hub — Multi-Department Power BI Dashboard
 
-An 8-page Power BI report for an **EPC (Engineering, Procurement & Construction) company** that connects
-projects, planning, civil execution, finance, procurement, HR and safety in **one data model**, so a
+A 10-page Power BI report for an **EPC (Engineering, Procurement & Construction) company** that connects
+projects, planning, civil execution, finance, procurement, HR, safety, IT & ERP and branding in **one data model**, so a
 problem on a site can be traced across every department.
 
 > **All data in this repository is synthetic.** It was generated with Python
