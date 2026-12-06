@@ -218,8 +218,9 @@ site with the lowest SPI using `TOPN` and responds to the slicers.
 1. Install [Power BI Desktop](https://www.microsoft.com/power-bi/desktop) (free, Windows).
 2. Clone or download this repository.
 3. Open `EPC_Performance_Hub.pbip`.
-4. If the data path differs on your machine, go to **Transform data → Edit parameters** and set `DataFolder` to
-   the full path of the `data` folder, ending with `\`. Then click **Refresh**.
+4. The `DataFolder` parameter defaults to `C:\EPC-Performance-Hub\data\`. Either clone the repo to
+   `C:\EPC-Performance-Hub`, or go to **Transform data → Edit parameters** and set `DataFolder` to the full path
+   of the `data` folder, ending with `\`. Then click **Refresh**.
 
 To regenerate the data with a different random seed or different sites:
 

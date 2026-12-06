@@ -1,4 +1,4 @@
-expression DataFolder = "C:\Users\omkar\Documents\EPC-Performance-Hub\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DataFolder = "C:\EPC-Performance-Hub\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: fc769c08-d9e1-510a-b100-af5ea2113249
 
 	annotation PBI_ResultType = Text
