@@ -1,0 +1,242 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b8b6da44407da90f8a10",
+  "position": {
+    "x": 912,
+    "y": 572,
+    "z": 2100,
+    "height": 312,
+    "width": 672,
+    "tabOrder": 2100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Stock"
+                    }
+                  },
+                  "Property": "Material"
+                }
+              },
+              "queryRef": "Stock.Material",
+              "nativeQueryRef": "Material",
+              "displayName": "Material"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Stock"
+                    }
+                  },
+                  "Property": "Unit"
+                }
+              },
+              "queryRef": "Stock.Unit",
+              "nativeQueryRef": "Unit",
+              "displayName": "Unit"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Closing Stock"
+                }
+              },
+              "queryRef": "KPI.Closing Stock",
+              "nativeQueryRef": "Closing Stock"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Reorder Level"
+                }
+              },
+              "queryRef": "KPI.Reorder Level",
+              "nativeQueryRef": "Reorder Level"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Days of Stock Cover"
+                }
+              },
+              "queryRef": "KPI.Days of Stock Cover",
+              "nativeQueryRef": "Days of Stock Cover"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Stock Value (Lakh)"
+                }
+              },
+              "queryRef": "KPI.Stock Value (Lakh)",
+              "nativeQueryRef": "Stock Value (Lakh)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "KPI"
+                  }
+                },
+                "Property": "Days of Stock Cover"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "164.6D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Stock.Material"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "108.3D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Stock.Unit"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86.6D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Closing Stock"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86.6D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Reorder Level"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86.6D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Days of Stock Cover"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "86.6D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Stock Value (Lakh)"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Stores: stock position (latest month)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

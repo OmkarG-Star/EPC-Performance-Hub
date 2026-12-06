@@ -1,0 +1,332 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4b340e25e85a76ac1835",
+  "position": {
+    "x": 777.6,
+    "y": 572,
+    "z": 2100,
+    "height": 312,
+    "width": 806.4,
+    "tabOrder": 2100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Site"
+                    }
+                  },
+                  "Property": "SiteName"
+                }
+              },
+              "queryRef": "Site.SiteName",
+              "nativeQueryRef": "SiteName",
+              "displayName": "Site"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Man-Hours (M)"
+                }
+              },
+              "queryRef": "KPI.Man-Hours (M)",
+              "nativeQueryRef": "Man-Hours (M)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Lost Time Injuries"
+                }
+              },
+              "queryRef": "KPI.Lost Time Injuries",
+              "nativeQueryRef": "Lost Time Injuries",
+              "displayName": "LTIs"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Recordable Incidents"
+                }
+              },
+              "queryRef": "KPI.Recordable Incidents",
+              "nativeQueryRef": "Recordable Incidents",
+              "displayName": "Recordables"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Near Misses"
+                }
+              },
+              "queryRef": "KPI.Near Misses",
+              "nativeQueryRef": "Near Misses"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "LTIFR"
+                }
+              },
+              "queryRef": "KPI.LTIFR",
+              "nativeQueryRef": "LTIFR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "TRIFR"
+                }
+              },
+              "queryRef": "KPI.TRIFR",
+              "nativeQueryRef": "TRIFR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Observation Closure %"
+                }
+              },
+              "queryRef": "KPI.Observation Closure %",
+              "nativeQueryRef": "Observation Closure %",
+              "displayName": "Obs. Closure %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "KPI"
+                  }
+                },
+                "Property": "LTIFR"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "KPI"
+                        }
+                      },
+                      "Property": "LTIFR Colour"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "KPI.LTIFR"
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "160.3D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Site.SiteName"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Man-Hours (M)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Lost Time Injuries"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Recordable Incidents"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Near Misses"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.LTIFR"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.TRIFR"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84.4D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Observation Closure %"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Site safety register'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

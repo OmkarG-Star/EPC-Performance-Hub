@@ -1,0 +1,73 @@
+MilestoneID,SiteKey,Milestone,Sequence,BaselineDate,ForecastDate,ActualDate,DelayDays,Status
+P01-M01,1,Site Mobilisation,1,2024-04-28,2024-05-03,2024-05-03,5,Completed On Time
+P01-M02,1,Excavation Complete,2,2024-07-19,2024-07-19,2024-07-19,0,Completed On Time
+P01-M03,1,Foundation Complete,3,2024-11-15,2024-11-15,2024-11-15,0,Completed On Time
+P01-M04,1,Superstructure 50%,4,2025-05-16,2025-05-16,2025-05-16,0,Completed On Time
+P01-M05,1,Superstructure Complete,5,2025-10-18,2025-10-18,2025-10-18,0,Completed On Time
+P01-M06,1,MEP Rough-in Complete,6,2026-02-14,2026-02-18,2026-02-18,4,Completed On Time
+P01-M07,1,Finishes Complete,7,2026-06-12,2026-06-28,2026-06-28,16,Completed Late
+P01-M08,1,Testing & Commissioning,8,2026-08-24,2026-09-18,2026-09-18,25,Completed Late
+P01-M09,1,Handover,9,2026-09-30,2026-09-30,2026-09-30,0,Completed On Time
+P02-M01,2,Site Mobilisation,1,2024-07-04,2024-07-12,2024-07-12,8,Completed Late
+P02-M02,2,Excavation Complete,2,2024-10-13,2024-10-13,2024-10-13,0,Completed On Time
+P02-M03,2,Foundation Complete,3,2025-03-09,2025-03-20,2025-03-20,11,Completed Late
+P02-M04,2,Superstructure 50%,4,2025-10-19,2025-10-27,2025-10-27,8,Completed Late
+P02-M05,2,Superstructure Complete,5,2026-04-28,2026-04-28,2026-04-28,0,Completed On Time
+P02-M06,2,MEP Rough-in Complete,6,2026-09-22,2026-10-14,2026-10-14,22,Completed Late
+P02-M07,2,Finishes Complete,7,2027-02-15,2027-02-24,,9,On Track
+P02-M08,2,Testing & Commissioning,8,2027-05-16,2027-05-26,,10,On Track
+P02-M09,2,Handover,9,2027-06-30,2027-07-06,,6,On Track
+P03-M01,3,Site Mobilisation,1,2024-10-07,2024-10-07,2024-10-07,0,Completed On Time
+P03-M02,3,Excavation Complete,2,2025-01-24,2025-02-01,2025-02-01,8,Completed Late
+P03-M03,3,Foundation Complete,3,2025-07-02,2025-07-04,2025-07-04,2,Completed On Time
+P03-M04,3,Superstructure 50%,4,2026-03-02,2026-03-09,2026-03-09,7,Completed On Time
+P03-M05,3,Superstructure Complete,5,2026-09-24,2026-10-01,2026-10-01,7,Completed On Time
+P03-M06,3,MEP Rough-in Complete,6,2027-03-02,2027-03-19,,17,On Track
+P03-M07,3,Finishes Complete,7,2027-08-07,2027-08-07,,0,On Track
+P03-M08,3,Testing & Commissioning,8,2027-11-12,2027-11-12,,0,On Track
+P03-M09,3,Handover,9,2027-12-31,2028-01-14,,14,On Track
+P04-M01,4,Site Mobilisation,1,2024-08-05,2024-08-06,2024-08-06,1,Completed On Time
+P04-M02,4,Excavation Complete,2,2024-11-20,2024-12-09,2024-12-09,19,Completed Late
+P04-M03,4,Foundation Complete,3,2025-04-23,2025-05-09,2025-05-09,16,Completed Late
+P04-M04,4,Superstructure 50%,4,2025-12-16,2026-01-03,2026-01-03,18,Completed Late
+P04-M05,4,Superstructure Complete,5,2026-07-06,2026-08-04,2026-08-04,29,Completed Late
+P04-M06,4,MEP Rough-in Complete,6,2026-12-07,2027-01-25,,49,At Risk
+P04-M07,4,Finishes Complete,7,2027-05-10,2027-07-04,,55,At Risk
+P04-M08,4,Testing & Commissioning,8,2027-08-13,2027-09-20,,38,At Risk
+P04-M09,4,Handover,9,2027-09-30,2027-11-09,,40,At Risk
+P05-M01,5,Site Mobilisation,1,2024-04-25,2024-04-27,2024-04-27,2,Completed On Time
+P05-M02,5,Excavation Complete,2,2024-07-08,2024-07-08,2024-07-08,0,Completed On Time
+P05-M03,5,Foundation Complete,3,2024-10-23,2024-10-23,2024-10-23,0,Completed On Time
+P05-M04,5,Superstructure 50%,4,2025-04-05,2025-04-05,2025-04-05,0,Completed On Time
+P05-M05,5,Superstructure Complete,5,2025-08-22,2025-08-22,2025-08-22,0,Completed On Time
+P05-M06,5,MEP Rough-in Complete,6,2025-12-07,2025-12-07,2025-12-07,0,Completed On Time
+P05-M07,5,Finishes Complete,7,2026-03-23,2026-03-23,2026-03-23,0,Completed On Time
+P05-M08,5,Testing & Commissioning,8,2026-05-28,2026-05-28,2026-05-28,0,Completed On Time
+P05-M09,5,Handover,9,2026-06-30,2026-06-30,2026-06-30,0,Completed On Time
+P06-M01,6,Site Mobilisation,1,2025-02-02,2025-02-02,2025-02-02,0,Completed On Time
+P06-M02,6,Excavation Complete,2,2025-05-12,2025-05-14,2025-05-14,2,Completed On Time
+P06-M03,6,Foundation Complete,3,2025-10-01,2025-10-26,2025-10-26,25,Completed Late
+P06-M04,6,Superstructure 50%,4,2026-05-08,2026-05-26,2026-05-26,18,Completed Late
+P06-M05,6,Superstructure Complete,5,2026-11-10,2026-11-10,2026-11-10,0,Completed On Time
+P06-M06,6,MEP Rough-in Complete,6,2027-04-01,2027-04-14,,13,On Track
+P06-M07,6,Finishes Complete,7,2027-08-21,2027-08-27,,6,On Track
+P06-M08,6,Testing & Commissioning,8,2027-11-17,2027-11-25,,8,On Track
+P06-M09,6,Handover,9,2027-12-31,2028-01-13,,13,On Track
+P07-M01,7,Site Mobilisation,1,2025-05-03,2025-05-13,2025-05-13,10,Completed Late
+P07-M02,7,Excavation Complete,2,2025-08-10,2025-08-12,2025-08-12,2,Completed On Time
+P07-M03,7,Foundation Complete,3,2025-12-30,2026-01-18,2026-01-18,19,Completed Late
+P07-M04,7,Superstructure 50%,4,2026-08-06,2026-08-07,2026-08-07,1,Completed On Time
+P07-M05,7,Superstructure Complete,5,2027-02-08,2027-02-23,,15,On Track
+P07-M06,7,MEP Rough-in Complete,6,2027-07-01,2027-08-14,,44,At Risk
+P07-M07,7,Finishes Complete,7,2027-11-20,2027-12-13,,23,On Track
+P07-M08,7,Testing & Commissioning,8,2028-02-16,2028-03-23,,36,At Risk
+P07-M09,7,Handover,9,2028-03-31,2028-04-24,,24,On Track
+P08-M01,8,Site Mobilisation,1,2025-07-20,2025-07-20,2025-07-20,0,Completed On Time
+P08-M02,8,Excavation Complete,2,2025-09-15,2025-09-15,2025-09-15,0,Completed On Time
+P08-M03,8,Foundation Complete,3,2025-12-07,2025-12-07,2025-12-07,0,Completed On Time
+P08-M04,8,Superstructure 50%,4,2026-04-14,2026-04-14,2026-04-14,0,Completed On Time
+P08-M05,8,Superstructure Complete,5,2026-07-31,2026-07-31,2026-07-31,0,Completed On Time
+P08-M06,8,MEP Rough-in Complete,6,2026-10-22,2026-10-22,2026-10-22,0,Completed On Time
+P08-M07,8,Finishes Complete,7,2027-01-13,2027-01-13,,0,On Track
+P08-M08,8,Testing & Commissioning,8,2027-03-05,2027-03-06,,1,On Track
+P08-M09,8,Handover,9,2027-03-31,2027-03-31,,0,On Track

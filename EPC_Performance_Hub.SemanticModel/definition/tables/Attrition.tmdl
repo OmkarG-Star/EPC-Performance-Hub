@@ -1,0 +1,78 @@
+table Attrition
+	lineageTag: b8eb96a5-7fcf-5c27-938e-e0ea6d9e0370
+
+	column ExitID
+		dataType: string
+		lineageTag: 71b5ffeb-44e4-5f08-9a48-8d66287e5277
+		summarizeBy: none
+		sourceColumn: ExitID
+
+		annotation SummarizationSetBy = User
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5d74c1b9-a367-5a13-8980-cbfeaf8830e0
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column DeptKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 22d12fbb-f4f8-5ac7-aa4e-aa0aed9af810
+		summarizeBy: none
+		sourceColumn: DeptKey
+
+		annotation SummarizationSetBy = User
+
+	column ExitDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 13ab4a21-cbb0-56c5-91b2-2dbce7966875
+		summarizeBy: none
+		sourceColumn: ExitDate
+
+		annotation SummarizationSetBy = User
+
+	column ExitReason
+		dataType: string
+		lineageTag: 82779714-1e34-515a-888e-242dc5826cd5
+		summarizeBy: none
+		sourceColumn: ExitReason
+
+		annotation SummarizationSetBy = User
+
+	column TenureMonths
+		dataType: int64
+		formatString: 0
+		lineageTag: 4327d6a8-c864-5ee7-87d7-48bc1c5e3e83
+		summarizeBy: none
+		sourceColumn: TenureMonths
+
+		annotation SummarizationSetBy = User
+
+	column Regretted
+		dataType: boolean
+		lineageTag: 4d5fcc50-6c09-5b9b-b60f-3f637181bae2
+		summarizeBy: none
+		sourceColumn: Regretted
+
+		annotation SummarizationSetBy = User
+
+	partition Attrition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactAttrition.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "DeptKey", "ExitDate", "TenureMonths", "Regretted"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ExitID", type text}, {"SiteKey", Int64.Type}, {"DeptKey", Int64.Type}, {"ExitDate", type date}, {"ExitReason", type text}, {"TenureMonths", Int64.Type}, {"Regretted", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

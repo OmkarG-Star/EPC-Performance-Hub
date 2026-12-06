@@ -1,0 +1,106 @@
+table Date
+	lineageTag: e7c2ec00-daa4-51c3-9b24-2c1edc94d09c
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd-mmm-yy
+		lineageTag: 93a67f0c-775a-583d-b67b-07cafa16bea9
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: e95d5722-9d91-532c-bd83-4778a3ea4da8
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column MonthNo
+		dataType: int64
+		formatString: 0
+		lineageTag: 4808d97d-c0ec-528a-93de-f7143353a5df
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column MonthName
+		dataType: string
+		lineageTag: a43c959d-a748-5dad-bab0-ff8f7e8cb914
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column MonthYear
+		dataType: string
+		lineageTag: e1179097-23ac-5725-b182-59daa5fa6bfc
+		summarizeBy: none
+		sourceColumn: MonthYear
+		sortByColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 713a3e52-28d1-579b-9941-ac399f3e6d24
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column MonthIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: d308a42b-09f8-5281-a94a-af8c64d0a781
+		summarizeBy: none
+		sourceColumn: MonthIndex
+
+		annotation SummarizationSetBy = User
+
+	column FinancialYear
+		dataType: string
+		lineageTag: 729e97c1-309d-5bcf-ab84-fc6d64465e7c
+		summarizeBy: none
+		sourceColumn: FinancialYear
+
+		annotation SummarizationSetBy = User
+
+	column FYQuarter
+		dataType: string
+		lineageTag: aab42177-ecca-588d-8f65-65df178918c5
+		summarizeBy: none
+		sourceColumn: FYQuarter
+
+		annotation SummarizationSetBy = User
+
+	column FYMonthNo
+		dataType: int64
+		formatString: 0
+		lineageTag: 8bc7801e-cbd3-576d-982e-374f51fdf6f5
+		summarizeBy: none
+		sourceColumn: FYMonthNo
+
+		annotation SummarizationSetBy = User
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "DimDate.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"Date", "Year", "MonthNo", "MonthStart", "MonthIndex", "FYMonthNo"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNo", Int64.Type}, {"MonthName", type text}, {"MonthYear", type text}, {"MonthStart", type date}, {"MonthIndex", Int64.Type}, {"FinancialYear", type text}, {"FYQuarter", type text}, {"FYMonthNo", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

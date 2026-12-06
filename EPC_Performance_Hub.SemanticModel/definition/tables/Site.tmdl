@@ -1,0 +1,101 @@
+table Site
+	lineageTag: 640d958c-31a0-5464-a61c-b95a1b8af936
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2e97eac4-6a87-514f-8b46-51470f427109
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column SiteCode
+		dataType: string
+		lineageTag: d9a7f027-933f-5c22-b018-f5cd4037e31b
+		summarizeBy: none
+		sourceColumn: SiteCode
+
+		annotation SummarizationSetBy = User
+
+	column SiteName
+		dataType: string
+		lineageTag: 74abea8d-3698-5a8d-9de6-7bf3d402b391
+		summarizeBy: none
+		sourceColumn: SiteName
+
+		annotation SummarizationSetBy = User
+
+	column City
+		dataType: string
+		lineageTag: 2e97cfbc-ad07-594c-b156-c1eef88e409a
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = User
+
+	column Region
+		dataType: string
+		lineageTag: 3263ec21-47d2-5f96-8bd4-60c06364ff01
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = User
+
+	column ProjectType
+		dataType: string
+		lineageTag: d9f04932-3655-5e71-8751-cac72365e312
+		summarizeBy: none
+		sourceColumn: ProjectType
+
+		annotation SummarizationSetBy = User
+
+	column ContractValueCr
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6c8aa2b2-5072-5784-99bb-2b09e64b12f3
+		summarizeBy: none
+		sourceColumn: ContractValueCr
+
+		annotation SummarizationSetBy = User
+
+	column StartDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: be965063-5873-54d5-9b8e-690f7277ef14
+		summarizeBy: none
+		sourceColumn: StartDate
+
+		annotation SummarizationSetBy = User
+
+	column PlannedEndDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 8602b7cf-b6eb-5348-8040-698258007047
+		summarizeBy: none
+		sourceColumn: PlannedEndDate
+
+		annotation SummarizationSetBy = User
+
+	column ProjectManager
+		dataType: string
+		lineageTag: 513deee3-1dd9-58de-86cf-66f5f85ad412
+		summarizeBy: none
+		sourceColumn: ProjectManager
+
+		annotation SummarizationSetBy = User
+
+	partition Site = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "DimSite.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "ContractValueCr", "StartDate", "PlannedEndDate"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"SiteCode", type text}, {"SiteName", type text}, {"City", type text}, {"Region", type text}, {"ProjectType", type text}, {"ContractValueCr", Int64.Type}, {"StartDate", type date}, {"PlannedEndDate", type date}, {"ProjectManager", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

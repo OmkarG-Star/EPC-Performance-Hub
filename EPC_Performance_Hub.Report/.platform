@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "EPC_Performance_Hub"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3a1fe804-dd7e-461d-94e7-600b40625e53"
+  }
+}

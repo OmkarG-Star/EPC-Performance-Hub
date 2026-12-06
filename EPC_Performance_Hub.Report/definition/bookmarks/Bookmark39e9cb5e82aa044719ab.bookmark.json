@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "Planning & Controls - filters open",
+  "name": "Bookmark39e9cb5e82aa044719ab",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "50e6e8ebd9175c68be92",
+      "fff8538b8cb3e17a1d68",
+      "cc62a5ab21afda012325",
+      "1132cde9c4c7696a7594",
+      "bba07a85c1c869f5b2ec",
+      "785a32ed9dc6aa9f7125",
+      "dd7b2541a470ce517b95",
+      "fa86d58dd46c301e03d5",
+      "376b52d995c8339e9b4a",
+      "98c8067c6ecefd73237d",
+      "24215684beb0cae5f05c"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "planning",
+    "sections": {
+      "planning": {
+        "visualContainers": {
+          "50e6e8ebd9175c68be92": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "fff8538b8cb3e17a1d68": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "cc62a5ab21afda012325": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "1132cde9c4c7696a7594": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "bba07a85c1c869f5b2ec": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "785a32ed9dc6aa9f7125": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "dd7b2541a470ce517b95": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "fa86d58dd46c301e03d5": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "376b52d995c8339e9b4a": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "98c8067c6ecefd73237d": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "24215684beb0cae5f05c": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

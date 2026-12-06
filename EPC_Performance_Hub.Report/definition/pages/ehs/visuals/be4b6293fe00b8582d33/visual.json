@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "be4b6293fe00b8582d33",
+  "position": {
+    "x": 224,
+    "y": 212,
+    "z": 2200,
+    "height": 344,
+    "width": 564.48,
+    "tabOrder": 2200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Site"
+                    }
+                  },
+                  "Property": "SiteName"
+                }
+              },
+              "queryRef": "Site.SiteName",
+              "nativeQueryRef": "SiteName",
+              "displayName": "Site"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Man-Hours (M)"
+                }
+              },
+              "queryRef": "KPI.Man-Hours (M)",
+              "nativeQueryRef": "Man-Hours (M)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "Lost Time Injuries"
+                }
+              },
+              "queryRef": "KPI.Lost Time Injuries",
+              "nativeQueryRef": "Lost Time Injuries",
+              "displayName": "LTIs"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "LTIFR"
+                }
+              },
+              "queryRef": "KPI.LTIFR",
+              "nativeQueryRef": "LTIFR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI"
+                    }
+                  },
+                  "Property": "TRIFR"
+                }
+              },
+              "queryRef": "KPI.TRIFR",
+              "nativeQueryRef": "TRIFR"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Site"
+                  }
+                },
+                "Property": "SiteName"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "165.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Site.SiteName"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "87.1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Man-Hours (M)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "87.1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.Lost Time Injuries"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "87.1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.LTIFR"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "87.1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "KPI.TRIFR"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'LTIFR by project (per million man-hours)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "isHidden": true
+}

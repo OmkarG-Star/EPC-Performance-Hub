@@ -1,0 +1,295 @@
+EnquiryID,EnquiryDate,Source,Sector,Region,EstValueCr,Stage
+EQ00001,2024-04-23,Referral,Residential,West,35.3,Won
+EQ00002,2024-04-16,Website / SEO,Industrial,South,96.1,Not Pursued
+EQ00003,2024-04-24,Repeat Client,Residential,West,114.1,Lost
+EQ00004,2024-04-26,LinkedIn,Commercial,Central,15.7,Lost
+EQ00005,2024-04-27,Industry Expo,Institutional,West,82.7,Not Pursued
+EQ00006,2024-04-20,Website / SEO,Commercial,Central,64.7,Won
+EQ00007,2024-04-12,Website / SEO,Residential,West,81.4,Lost
+EQ00008,2024-04-23,Referral,Institutional,North,111.4,Lost
+EQ00009,2024-04-17,Repeat Client,Industrial,North,142.1,Lost
+EQ00010,2024-05-27,Repeat Client,Industrial,West,56.0,Not Pursued
+EQ00011,2024-05-11,LinkedIn,Residential,Central,37.2,Lost
+EQ00012,2024-05-11,Repeat Client,Industrial,South,296.1,Lost
+EQ00013,2024-05-02,Referral,Commercial,West,164.5,Won
+EQ00014,2024-05-12,LinkedIn,Commercial,Central,63.6,Lost
+EQ00015,2024-05-26,Industry Expo,Infrastructure,West,61.6,Lost
+EQ00016,2024-06-19,Website / SEO,Commercial,West,48.6,Not Pursued
+EQ00017,2024-06-27,Referral,Institutional,Central,94.5,Won
+EQ00018,2024-06-10,Website / SEO,Infrastructure,South,158.1,Lost
+EQ00019,2024-06-06,Email Newsletter,Residential,North,83.7,Won
+EQ00020,2024-06-03,Email Newsletter,Infrastructure,South,195.2,Won
+EQ00021,2024-06-16,Referral,Industrial,West,46.6,Won
+EQ00022,2024-06-21,Email Newsletter,Power,North,111.3,Not Pursued
+EQ00023,2024-06-01,Repeat Client,Residential,West,90.4,Won
+EQ00024,2024-06-14,Email Newsletter,Infrastructure,South,392.3,Not Pursued
+EQ00025,2024-07-05,Email Newsletter,Industrial,Central,73.9,Lost
+EQ00026,2024-07-14,Industry Expo,Power,West,78.6,Not Pursued
+EQ00027,2024-07-02,LinkedIn,Institutional,West,76.9,Not Pursued
+EQ00028,2024-07-05,Repeat Client,Commercial,West,174.5,Not Pursued
+EQ00029,2024-07-04,Repeat Client,Residential,South,23.3,Lost
+EQ00030,2024-07-27,Industry Expo,Infrastructure,Central,71.7,Won
+EQ00031,2024-07-04,Repeat Client,Power,West,83.3,Not Pursued
+EQ00032,2024-07-27,Referral,Residential,North,41.4,Not Pursued
+EQ00033,2024-07-08,Email Newsletter,Industrial,South,79.2,Lost
+EQ00034,2024-07-01,Referral,Infrastructure,West,488.7,Lost
+EQ00035,2024-08-09,Repeat Client,Infrastructure,North,65.2,Not Pursued
+EQ00036,2024-08-14,Industry Expo,Industrial,North,130.5,Not Pursued
+EQ00037,2024-08-08,Referral,Residential,South,297.8,Won
+EQ00038,2024-08-15,Referral,Power,South,335.2,Won
+EQ00039,2024-08-10,Website / SEO,Residential,Central,105.9,Won
+EQ00040,2024-08-05,Industry Expo,Commercial,North,81.6,Not Pursued
+EQ00041,2024-08-01,Repeat Client,Institutional,West,74.8,Not Pursued
+EQ00042,2024-08-17,Website / SEO,Institutional,North,202.2,Not Pursued
+EQ00043,2024-09-27,LinkedIn,Industrial,West,133.3,Not Pursued
+EQ00044,2024-09-04,Repeat Client,Infrastructure,West,146.1,Lost
+EQ00045,2024-09-04,Email Newsletter,Power,Central,106.5,Not Pursued
+EQ00046,2024-09-13,Industry Expo,Industrial,West,79.6,Not Pursued
+EQ00047,2024-09-10,Industry Expo,Residential,South,135.4,Not Pursued
+EQ00048,2024-09-20,Referral,Infrastructure,West,31.2,Not Pursued
+EQ00049,2024-09-15,Repeat Client,Commercial,North,49.5,Lost
+EQ00050,2024-09-24,Email Newsletter,Industrial,South,112.7,Lost
+EQ00051,2024-09-26,Website / SEO,Institutional,North,29.3,Not Pursued
+EQ00052,2024-09-15,Referral,Institutional,South,151.0,Lost
+EQ00053,2024-09-18,Repeat Client,Infrastructure,Central,51.7,Not Pursued
+EQ00054,2024-09-11,LinkedIn,Residential,North,188.1,Lost
+EQ00055,2024-10-16,Referral,Commercial,South,69.2,Not Pursued
+EQ00056,2024-10-18,Referral,Residential,Central,58.6,Won
+EQ00057,2024-10-19,Industry Expo,Power,South,296.7,Not Pursued
+EQ00058,2024-10-27,LinkedIn,Power,Central,132.1,Not Pursued
+EQ00059,2024-10-26,Industry Expo,Commercial,West,145.3,Not Pursued
+EQ00060,2024-11-19,LinkedIn,Commercial,Central,88.6,Not Pursued
+EQ00061,2024-11-05,LinkedIn,Infrastructure,North,131.4,Not Pursued
+EQ00062,2024-11-18,LinkedIn,Residential,Central,68.5,Not Pursued
+EQ00063,2024-11-20,Referral,Power,West,144.7,Not Pursued
+EQ00064,2024-11-21,Website / SEO,Residential,South,68.6,Not Pursued
+EQ00065,2024-11-25,Referral,Infrastructure,West,200.4,Not Pursued
+EQ00066,2024-11-10,Repeat Client,Power,West,59.0,Lost
+EQ00067,2024-11-21,Website / SEO,Infrastructure,Central,128.4,Lost
+EQ00068,2024-12-17,Email Newsletter,Institutional,Central,214.8,Won
+EQ00069,2024-12-15,Repeat Client,Residential,South,124.2,Not Pursued
+EQ00070,2024-12-01,Referral,Power,West,37.3,Lost
+EQ00071,2024-12-10,Website / SEO,Residential,West,32.7,Lost
+EQ00072,2024-12-25,LinkedIn,Power,North,61.8,Won
+EQ00073,2024-12-12,LinkedIn,Industrial,West,115.6,Won
+EQ00074,2024-12-10,Industry Expo,Power,North,158.2,Not Pursued
+EQ00075,2024-12-21,Repeat Client,Power,West,79.1,Won
+EQ00076,2024-12-03,Referral,Infrastructure,West,98.0,Not Pursued
+EQ00077,2025-01-02,Referral,Industrial,North,287.9,Not Pursued
+EQ00078,2025-01-06,Website / SEO,Residential,West,233.8,Not Pursued
+EQ00079,2025-01-16,Referral,Residential,South,155.1,Not Pursued
+EQ00080,2025-01-08,LinkedIn,Residential,West,85.9,Lost
+EQ00081,2025-01-01,Email Newsletter,Power,West,50.7,Lost
+EQ00082,2025-01-19,LinkedIn,Infrastructure,Central,72.6,Lost
+EQ00083,2025-01-19,Repeat Client,Commercial,Central,51.9,Lost
+EQ00084,2025-01-16,Website / SEO,Residential,Central,279.9,Won
+EQ00085,2025-01-01,Email Newsletter,Infrastructure,Central,114.8,Not Pursued
+EQ00086,2025-01-10,LinkedIn,Infrastructure,North,82.6,Not Pursued
+EQ00087,2025-01-22,Website / SEO,Residential,West,201.3,Won
+EQ00088,2025-01-13,Referral,Infrastructure,North,334.9,Not Pursued
+EQ00089,2025-02-24,Website / SEO,Institutional,North,43.1,Not Pursued
+EQ00090,2025-02-12,Repeat Client,Infrastructure,West,160.7,Won
+EQ00091,2025-02-15,Repeat Client,Commercial,North,30.8,Not Pursued
+EQ00092,2025-02-14,Repeat Client,Commercial,West,24.7,Won
+EQ00093,2025-02-08,LinkedIn,Residential,Central,25.6,Not Pursued
+EQ00094,2025-02-04,Referral,Power,West,174.4,Lost
+EQ00095,2025-02-25,LinkedIn,Commercial,West,55.2,Won
+EQ00096,2025-02-06,Website / SEO,Power,West,82.5,Not Pursued
+EQ00097,2025-03-06,Repeat Client,Power,Central,204.1,Won
+EQ00098,2025-03-22,Industry Expo,Power,South,74.2,Not Pursued
+EQ00099,2025-03-13,Repeat Client,Institutional,Central,232.0,Lost
+EQ00100,2025-03-24,Industry Expo,Commercial,South,175.3,Lost
+EQ00101,2025-03-16,Repeat Client,Power,West,200.6,Lost
+EQ00102,2025-04-09,LinkedIn,Power,South,140.8,Not Pursued
+EQ00103,2025-04-02,Industry Expo,Power,West,67.8,Lost
+EQ00104,2025-04-20,Email Newsletter,Industrial,North,140.0,Not Pursued
+EQ00105,2025-04-23,Referral,Residential,South,40.5,Won
+EQ00106,2025-04-21,Referral,Power,West,91.3,Lost
+EQ00107,2025-04-26,Repeat Client,Commercial,Central,240.6,Won
+EQ00108,2025-04-11,Referral,Power,South,115.4,Lost
+EQ00109,2025-04-07,Email Newsletter,Industrial,South,46.2,Won
+EQ00110,2025-04-19,Referral,Institutional,Central,98.3,Lost
+EQ00111,2025-04-14,Website / SEO,Infrastructure,Central,158.4,Lost
+EQ00112,2025-05-15,Email Newsletter,Industrial,North,96.1,Not Pursued
+EQ00113,2025-05-16,LinkedIn,Infrastructure,Central,158.4,Lost
+EQ00114,2025-05-18,Repeat Client,Residential,West,61.5,Lost
+EQ00115,2025-05-09,LinkedIn,Institutional,South,41.4,Lost
+EQ00116,2025-05-02,Referral,Commercial,West,195.9,Lost
+EQ00117,2025-05-13,Repeat Client,Power,Central,88.2,Lost
+EQ00118,2025-05-01,Referral,Power,Central,280.8,Won
+EQ00119,2025-06-14,Repeat Client,Commercial,West,357.0,Not Pursued
+EQ00120,2025-06-24,LinkedIn,Commercial,Central,117.8,Lost
+EQ00121,2025-06-06,Repeat Client,Institutional,South,96.9,Lost
+EQ00122,2025-06-27,Referral,Power,South,70.6,Lost
+EQ00123,2025-06-20,Email Newsletter,Residential,North,167.7,Not Pursued
+EQ00124,2025-06-16,Website / SEO,Power,South,33.3,Lost
+EQ00125,2025-06-25,Email Newsletter,Residential,West,25.4,Lost
+EQ00126,2025-06-18,Referral,Industrial,North,84.1,Lost
+EQ00127,2025-06-07,Industry Expo,Industrial,North,99.5,Not Pursued
+EQ00128,2025-07-04,LinkedIn,Commercial,West,43.9,Lost
+EQ00129,2025-07-14,Industry Expo,Institutional,South,86.2,Lost
+EQ00130,2025-07-11,Industry Expo,Industrial,West,43.6,Lost
+EQ00131,2025-07-23,Referral,Residential,West,117.3,Not Pursued
+EQ00132,2025-07-04,Repeat Client,Commercial,North,123.9,Lost
+EQ00133,2025-07-27,Repeat Client,Infrastructure,West,160.8,Won
+EQ00134,2025-07-10,Email Newsletter,Residential,North,209.8,Not Pursued
+EQ00135,2025-07-05,Referral,Commercial,Central,149.2,Not Pursued
+EQ00136,2025-07-17,Repeat Client,Commercial,South,204.7,Lost
+EQ00137,2025-07-15,Email Newsletter,Institutional,West,62.0,Not Pursued
+EQ00138,2025-07-23,Repeat Client,Industrial,North,256.8,Lost
+EQ00139,2025-07-15,LinkedIn,Power,South,274.0,Not Pursued
+EQ00140,2025-07-02,Website / SEO,Industrial,West,41.2,Lost
+EQ00141,2025-08-19,Repeat Client,Infrastructure,West,92.8,Not Pursued
+EQ00142,2025-08-27,Repeat Client,Infrastructure,West,107.1,Won
+EQ00143,2025-08-19,Repeat Client,Residential,West,116.7,Lost
+EQ00144,2025-08-03,LinkedIn,Institutional,Central,44.5,Won
+EQ00145,2025-08-11,Referral,Residential,West,72.6,Not Pursued
+EQ00146,2025-08-16,Industry Expo,Commercial,Central,57.7,Not Pursued
+EQ00147,2025-08-21,LinkedIn,Infrastructure,West,76.3,Not Pursued
+EQ00148,2025-08-18,Repeat Client,Power,South,118.3,Not Pursued
+EQ00149,2025-08-11,Repeat Client,Industrial,West,175.2,Won
+EQ00150,2025-08-16,Repeat Client,Institutional,Central,222.3,Lost
+EQ00151,2025-08-06,Website / SEO,Power,West,140.6,Lost
+EQ00152,2025-09-19,Website / SEO,Infrastructure,South,85.3,Lost
+EQ00153,2025-09-24,Email Newsletter,Power,South,47.0,Not Pursued
+EQ00154,2025-09-14,Repeat Client,Industrial,South,97.8,Won
+EQ00155,2025-09-18,Repeat Client,Infrastructure,West,171.9,Won
+EQ00156,2025-09-04,LinkedIn,Industrial,West,41.6,Not Pursued
+EQ00157,2025-09-21,Repeat Client,Residential,West,104.4,Not Pursued
+EQ00158,2025-09-04,LinkedIn,Power,West,40.5,Not Pursued
+EQ00159,2025-09-21,Industry Expo,Residential,North,262.6,Lost
+EQ00160,2025-09-22,Website / SEO,Power,West,94.2,Lost
+EQ00161,2025-10-19,Industry Expo,Residential,Central,394.5,Not Pursued
+EQ00162,2025-10-05,Website / SEO,Infrastructure,Central,288.0,Lost
+EQ00163,2025-10-14,Industry Expo,Residential,South,91.5,Won
+EQ00164,2025-10-14,LinkedIn,Infrastructure,North,54.5,Not Pursued
+EQ00165,2025-10-20,Repeat Client,Industrial,Central,76.7,Not Pursued
+EQ00166,2025-10-21,Website / SEO,Residential,West,36.7,Not Pursued
+EQ00167,2025-10-10,Referral,Industrial,North,131.0,Not Pursued
+EQ00168,2025-10-22,Website / SEO,Commercial,South,144.0,Won
+EQ00169,2025-11-21,LinkedIn,Infrastructure,West,91.7,Not Pursued
+EQ00170,2025-11-10,LinkedIn,Industrial,Central,70.8,Not Pursued
+EQ00171,2025-11-09,Repeat Client,Infrastructure,West,302.0,Lost
+EQ00172,2025-11-22,Email Newsletter,Commercial,Central,197.2,Lost
+EQ00173,2025-11-03,Website / SEO,Commercial,West,143.7,Lost
+EQ00174,2025-11-23,Repeat Client,Residential,North,74.5,Won
+EQ00175,2025-12-18,Email Newsletter,Infrastructure,South,101.0,Not Pursued
+EQ00176,2025-12-26,Industry Expo,Industrial,West,821.9,Lost
+EQ00177,2025-12-27,LinkedIn,Industrial,West,154.0,Not Pursued
+EQ00178,2025-12-16,Industry Expo,Residential,North,49.9,Not Pursued
+EQ00179,2025-12-10,Website / SEO,Institutional,North,263.5,Not Pursued
+EQ00180,2025-12-21,Repeat Client,Infrastructure,Central,44.6,Lost
+EQ00181,2025-12-10,Referral,Industrial,West,237.8,Won
+EQ00182,2025-12-12,LinkedIn,Industrial,North,404.8,Not Pursued
+EQ00183,2025-12-19,Industry Expo,Institutional,Central,875.7,Lost
+EQ00184,2025-12-01,Website / SEO,Commercial,South,164.2,Not Pursued
+EQ00185,2025-12-09,Website / SEO,Industrial,Central,81.6,Not Pursued
+EQ00186,2026-01-12,Website / SEO,Infrastructure,Central,202.6,Won
+EQ00187,2026-01-01,Referral,Residential,South,17.3,Won
+EQ00188,2026-01-21,Industry Expo,Infrastructure,South,135.9,Lost
+EQ00189,2026-01-01,Email Newsletter,Infrastructure,West,229.6,Lost
+EQ00190,2026-01-27,Website / SEO,Industrial,South,47.6,Not Pursued
+EQ00191,2026-01-05,Repeat Client,Institutional,West,28.9,Lost
+EQ00192,2026-01-08,Referral,Industrial,West,56.1,Not Pursued
+EQ00193,2026-02-09,Website / SEO,Power,West,129.2,Lost
+EQ00194,2026-02-26,Website / SEO,Commercial,South,122.7,Lost
+EQ00195,2026-02-21,Repeat Client,Industrial,Central,146.8,Not Pursued
+EQ00196,2026-02-04,Repeat Client,Residential,South,140.8,Not Pursued
+EQ00197,2026-02-12,Repeat Client,Institutional,South,49.8,Lost
+EQ00198,2026-02-09,Referral,Industrial,South,141.9,Won
+EQ00199,2026-02-06,Industry Expo,Commercial,West,57.6,Lost
+EQ00200,2026-02-13,Repeat Client,Commercial,South,26.0,Lost
+EQ00201,2026-03-25,Repeat Client,Institutional,West,211.9,Lost
+EQ00202,2026-03-13,Website / SEO,Industrial,South,110.2,Lost
+EQ00203,2026-03-02,Referral,Infrastructure,West,58.9,Lost
+EQ00204,2026-03-12,Website / SEO,Commercial,South,26.7,Not Pursued
+EQ00205,2026-03-09,Industry Expo,Infrastructure,West,97.0,Not Pursued
+EQ00206,2026-03-07,LinkedIn,Commercial,Central,127.6,Not Pursued
+EQ00207,2026-03-26,Industry Expo,Commercial,Central,65.3,Lost
+EQ00208,2026-03-20,LinkedIn,Industrial,West,103.3,Not Pursued
+EQ00209,2026-03-26,Industry Expo,Commercial,South,191.3,Won
+EQ00210,2026-04-07,LinkedIn,Institutional,South,149.4,Not Pursued
+EQ00211,2026-04-12,Referral,Institutional,Central,263.0,Lost
+EQ00212,2026-04-11,Industry Expo,Industrial,West,107.2,Lost
+EQ00213,2026-04-23,Industry Expo,Infrastructure,South,93.2,Not Pursued
+EQ00214,2026-04-05,Email Newsletter,Commercial,Central,152.7,Won
+EQ00215,2026-04-21,Industry Expo,Commercial,West,37.5,Not Pursued
+EQ00216,2026-04-02,Website / SEO,Institutional,North,87.5,Not Pursued
+EQ00217,2026-04-06,Email Newsletter,Industrial,West,95.1,Not Pursued
+EQ00218,2026-04-12,LinkedIn,Commercial,West,69.6,Won
+EQ00219,2026-04-23,Referral,Infrastructure,West,103.5,Not Pursued
+EQ00220,2026-05-27,Industry Expo,Infrastructure,West,70.3,Lost
+EQ00221,2026-05-09,Repeat Client,Power,Central,60.0,Lost
+EQ00222,2026-05-14,Industry Expo,Institutional,West,121.5,Won
+EQ00223,2026-05-09,Repeat Client,Power,West,171.5,Lost
+EQ00224,2026-05-06,Repeat Client,Institutional,Central,67.3,Won
+EQ00225,2026-05-04,LinkedIn,Residential,South,208.3,Not Pursued
+EQ00226,2026-05-06,Industry Expo,Institutional,West,253.5,Won
+EQ00227,2026-05-07,Repeat Client,Residential,Central,179.7,Not Pursued
+EQ00228,2026-06-16,Referral,Power,South,40.1,Won
+EQ00229,2026-06-27,Referral,Infrastructure,West,59.3,Won
+EQ00230,2026-06-15,LinkedIn,Infrastructure,South,175.6,Not Pursued
+EQ00231,2026-06-22,Website / SEO,Residential,South,58.7,Won
+EQ00232,2026-06-11,LinkedIn,Industrial,West,73.8,Not Pursued
+EQ00233,2026-06-06,Website / SEO,Institutional,North,24.5,Not Pursued
+EQ00234,2026-06-23,Repeat Client,Institutional,West,31.9,Lost
+EQ00235,2026-06-20,LinkedIn,Infrastructure,West,92.0,Won
+EQ00236,2026-06-04,Industry Expo,Power,West,174.4,Not Pursued
+EQ00237,2026-06-26,Email Newsletter,Industrial,North,89.7,Lost
+EQ00238,2026-06-17,Repeat Client,Infrastructure,West,125.7,Not Pursued
+EQ00239,2026-06-15,Website / SEO,Commercial,North,133.8,Not Pursued
+EQ00240,2026-06-21,Referral,Infrastructure,South,105.4,Not Pursued
+EQ00241,2026-07-26,Repeat Client,Institutional,Central,82.8,Won
+EQ00242,2026-07-20,LinkedIn,Residential,North,42.0,Lost
+EQ00243,2026-07-23,Referral,Residential,Central,90.7,Not Pursued
+EQ00244,2026-07-07,Industry Expo,Industrial,North,82.4,Won
+EQ00245,2026-07-27,Referral,Residential,Central,56.6,Lost
+EQ00246,2026-07-06,Referral,Infrastructure,North,31.5,Won
+EQ00247,2026-07-15,Industry Expo,Residential,West,81.6,Won
+EQ00248,2026-08-25,Website / SEO,Infrastructure,West,115.4,Not Pursued
+EQ00249,2026-08-24,Repeat Client,Power,South,85.8,Bid Submitted
+EQ00250,2026-08-15,Repeat Client,Industrial,South,56.4,Bid Submitted
+EQ00251,2026-08-23,Website / SEO,Commercial,North,128.9,Bid Submitted
+EQ00252,2026-08-21,Repeat Client,Commercial,West,265.1,Not Pursued
+EQ00253,2026-08-17,Referral,Power,West,101.6,Not Pursued
+EQ00254,2026-08-11,Repeat Client,Industrial,North,73.4,Bid Submitted
+EQ00255,2026-08-07,Repeat Client,Power,West,65.2,Not Pursued
+EQ00256,2026-08-18,Email Newsletter,Infrastructure,Central,39.4,Not Pursued
+EQ00257,2026-08-24,Referral,Industrial,North,58.2,Bid Submitted
+EQ00258,2026-08-02,Website / SEO,Power,Central,136.7,Not Pursued
+EQ00259,2026-09-07,LinkedIn,Industrial,West,79.6,Not Pursued
+EQ00260,2026-09-10,Email Newsletter,Commercial,South,344.8,Not Pursued
+EQ00261,2026-09-21,Industry Expo,Power,South,30.1,Bid Submitted
+EQ00262,2026-09-07,Website / SEO,Commercial,West,104.7,Bid Submitted
+EQ00263,2026-09-02,Website / SEO,Institutional,South,187.7,Not Pursued
+EQ00264,2026-09-08,Email Newsletter,Infrastructure,South,271.9,Not Pursued
+EQ00265,2026-09-18,Referral,Institutional,West,136.3,Not Pursued
+EQ00266,2026-09-17,Repeat Client,Residential,West,49.2,Bid Submitted
+EQ00267,2026-09-06,Repeat Client,Power,South,598.9,Bid Submitted
+EQ00268,2026-09-17,Industry Expo,Commercial,West,1159.9,Not Pursued
+EQ00269,2026-09-27,Referral,Power,Central,44.3,Bid Submitted
+EQ00270,2026-09-01,Website / SEO,Residential,North,79.2,Not Pursued
+EQ00271,2026-09-11,Industry Expo,Institutional,West,223.9,Bid Submitted
+EQ00272,2026-10-16,LinkedIn,Industrial,South,134.3,Not Pursued
+EQ00273,2026-10-13,Industry Expo,Institutional,West,304.8,Bid Submitted
+EQ00274,2026-10-23,Industry Expo,Commercial,South,152.0,Bid Submitted
+EQ00275,2026-10-18,Website / SEO,Infrastructure,West,250.2,Not Pursued
+EQ00276,2026-10-12,Referral,Residential,Central,67.4,Not Pursued
+EQ00277,2026-10-27,Referral,Commercial,West,227.0,Bid Submitted
+EQ00278,2026-10-04,Referral,Industrial,West,93.8,Bid Submitted
+EQ00279,2026-10-04,Repeat Client,Infrastructure,North,232.1,Not Pursued
+EQ00280,2026-10-06,Repeat Client,Power,West,38.4,Not Pursued
+EQ00281,2026-10-16,Repeat Client,Infrastructure,South,85.9,Not Pursued
+EQ00282,2026-11-15,Repeat Client,Infrastructure,Central,218.1,Enquiry
+EQ00283,2026-11-06,Repeat Client,Residential,Central,185.4,Enquiry
+EQ00284,2026-11-12,Industry Expo,Industrial,West,150.8,Enquiry
+EQ00285,2026-11-17,Referral,Infrastructure,North,61.9,Enquiry
+EQ00286,2026-11-13,Website / SEO,Power,West,57.9,Enquiry
+EQ00287,2026-11-05,Industry Expo,Institutional,West,104.5,Enquiry
+EQ00288,2026-11-07,Industry Expo,Residential,West,60.3,Enquiry
+EQ00289,2026-11-23,Industry Expo,Power,South,83.1,Enquiry
+EQ00290,2026-11-03,Website / SEO,Commercial,North,306.9,Enquiry
+EQ00291,2026-11-20,Website / SEO,Infrastructure,Central,176.4,Enquiry
+EQ00292,2026-11-06,Referral,Power,North,130.7,Enquiry
+EQ00293,2026-11-05,Website / SEO,Residential,South,45.7,Enquiry
+EQ00294,2026-11-12,Website / SEO,Industrial,West,32.0,Enquiry

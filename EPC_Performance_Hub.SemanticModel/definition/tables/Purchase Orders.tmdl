@@ -1,0 +1,104 @@
+table 'Purchase Orders'
+	lineageTag: 19cb646d-0795-5a36-b611-d42ee48d14a9
+
+	column PONumber
+		dataType: string
+		lineageTag: 6a4c9422-e648-5ffa-ae4b-946880021d4f
+		summarizeBy: none
+		sourceColumn: PONumber
+
+		annotation SummarizationSetBy = User
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 520cbc2d-0417-5b75-b8f0-b7dacb07a203
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column VendorKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 326cbb98-3c51-5ef9-adb7-c06679ac626a
+		summarizeBy: none
+		sourceColumn: VendorKey
+
+		annotation SummarizationSetBy = User
+
+	column Category
+		dataType: string
+		lineageTag: 97f9a916-696b-5e43-bc06-463a5d83348c
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = User
+
+	column PODate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 69289ad6-1304-5f5f-8bcb-bb7769a549ea
+		summarizeBy: none
+		sourceColumn: PODate
+
+		annotation SummarizationSetBy = User
+
+	column RequiredDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 0a72b861-6981-5aad-a1fa-e361b2113c72
+		summarizeBy: none
+		sourceColumn: RequiredDate
+
+		annotation SummarizationSetBy = User
+
+	column DeliveryDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: c5ab7af3-3195-5fc9-a6d4-ca3af597d588
+		summarizeBy: none
+		sourceColumn: DeliveryDate
+
+		annotation SummarizationSetBy = User
+
+	column POValueLakh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 94bf4ae3-ae10-546e-93e9-2040947304df
+		summarizeBy: none
+		sourceColumn: POValueLakh
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: ce0a2c7b-0776-533c-92ba-736148a8bced
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column QualityRejectionPct
+		dataType: double
+		lineageTag: b9502941-bd22-5490-aa96-f6301f9e30d6
+		summarizeBy: none
+		sourceColumn: QualityRejectionPct
+
+		annotation SummarizationSetBy = User
+
+	partition 'Purchase Orders' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactPurchaseOrders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "VendorKey", "PODate", "RequiredDate", "DeliveryDate", "POValueLakh", "QualityRejectionPct"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"PONumber", type text}, {"SiteKey", Int64.Type}, {"VendorKey", Int64.Type}, {"Category", type text}, {"PODate", type date}, {"RequiredDate", type date}, {"DeliveryDate", type date}, {"POValueLakh", type number}, {"Status", type text}, {"QualityRejectionPct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

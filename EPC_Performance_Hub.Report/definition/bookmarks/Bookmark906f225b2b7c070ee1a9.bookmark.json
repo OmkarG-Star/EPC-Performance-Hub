@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "Finance & Accounts - filters open",
+  "name": "Bookmark906f225b2b7c070ee1a9",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "16206213121b736db348",
+      "c8e43181380a1658b3d7",
+      "d0afe7ca34fbe5f07b64",
+      "3ff17a701684bd826d74",
+      "d0cab69fa3c0ba92243c",
+      "c02558cccebe284b992d",
+      "672a8854d17608623ff4",
+      "0f410e705e45c54404eb",
+      "13562526634f7bcac6e9",
+      "271f862d390b454467e1",
+      "67acd9c0505497fe17e0"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "finance",
+    "sections": {
+      "finance": {
+        "visualContainers": {
+          "16206213121b736db348": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "c8e43181380a1658b3d7": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "d0afe7ca34fbe5f07b64": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "3ff17a701684bd826d74": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "d0cab69fa3c0ba92243c": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "c02558cccebe284b992d": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "672a8854d17608623ff4": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "0f410e705e45c54404eb": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "13562526634f7bcac6e9": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "271f862d390b454467e1": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "67acd9c0505497fe17e0": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

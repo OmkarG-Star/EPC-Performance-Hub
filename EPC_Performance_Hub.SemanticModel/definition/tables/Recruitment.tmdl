@@ -1,0 +1,121 @@
+table Recruitment
+	lineageTag: f3b03e5f-6269-52d5-9b3a-02f46c32e928
+
+	column RequisitionID
+		dataType: string
+		lineageTag: 80a26b80-5e6d-5b79-bb11-c4c714b61af4
+		summarizeBy: none
+		sourceColumn: RequisitionID
+
+		annotation SummarizationSetBy = User
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1075510d-c448-5db5-938c-d1f1c003efa0
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column DeptKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: db43f29c-27ec-598a-95fe-550d759d5930
+		summarizeBy: none
+		sourceColumn: DeptKey
+
+		annotation SummarizationSetBy = User
+
+	column Designation
+		dataType: string
+		lineageTag: 5c04c405-cf3a-539f-871c-af7299ae7ae8
+		summarizeBy: none
+		sourceColumn: Designation
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: 32c63946-9347-5c68-8cff-1bf269b0d5e1
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	column RaisedDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: d8281389-bf9b-5b4e-be7a-53c22abf8b36
+		summarizeBy: none
+		sourceColumn: RaisedDate
+
+		annotation SummarizationSetBy = User
+
+	column OfferDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: e3db401d-bf9a-5154-a437-bd4d63e2d398
+		summarizeBy: none
+		sourceColumn: OfferDate
+
+		annotation SummarizationSetBy = User
+
+	column JoinDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 06b296a4-0b42-5a8f-9c7b-18dc8466af40
+		summarizeBy: none
+		sourceColumn: JoinDate
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: 17758509-fd82-5ba6-9a96-1ce1dc08d840
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column CVsScreened
+		dataType: int64
+		formatString: 0
+		lineageTag: f857eff8-b25c-5a58-8bdb-783dd3936511
+		summarizeBy: none
+		sourceColumn: CVsScreened
+
+		annotation SummarizationSetBy = User
+
+	column Interviewed
+		dataType: int64
+		formatString: 0
+		lineageTag: 636691c4-9b29-57b7-b973-a55525011a80
+		summarizeBy: none
+		sourceColumn: Interviewed
+
+		annotation SummarizationSetBy = User
+
+	column CostPerHireK
+		dataType: double
+		lineageTag: ef7f9744-0772-5aff-b7c2-ed6d187d6539
+		summarizeBy: none
+		sourceColumn: CostPerHireK
+
+		annotation SummarizationSetBy = User
+
+	partition Recruitment = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactRecruitment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "DeptKey", "RaisedDate", "OfferDate", "JoinDate", "CVsScreened", "Interviewed", "CostPerHireK"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"RequisitionID", type text}, {"SiteKey", Int64.Type}, {"DeptKey", Int64.Type}, {"Designation", type text}, {"Source", type text}, {"RaisedDate", type date}, {"OfferDate", type date}, {"JoinDate", type date}, {"Status", type text}, {"CVsScreened", Int64.Type}, {"Interviewed", Int64.Type}, {"CostPerHireK", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

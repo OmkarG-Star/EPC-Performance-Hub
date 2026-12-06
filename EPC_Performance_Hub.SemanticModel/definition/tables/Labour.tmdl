@@ -1,0 +1,61 @@
+table Labour
+	lineageTag: a5064d62-dcb9-5040-af91-3958644b7ec3
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 22f90979-29f9-56eb-97cd-6d573b6f5114
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 99893c9e-5624-58ca-b078-f78cfae0ee44
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column PlannedLabour
+		dataType: int64
+		formatString: 0
+		lineageTag: 963bdfca-0118-56ea-98f1-2ad2ea5ea2d6
+		summarizeBy: none
+		sourceColumn: PlannedLabour
+
+		annotation SummarizationSetBy = User
+
+	column AvgLabourDeployed
+		dataType: int64
+		formatString: 0
+		lineageTag: 74c2f974-653e-566c-adeb-baebbf0a827f
+		summarizeBy: none
+		sourceColumn: AvgLabourDeployed
+
+		annotation SummarizationSetBy = User
+
+	column SkilledPct
+		dataType: double
+		lineageTag: 69889885-dff9-5956-9fb2-249fbaeaddf0
+		summarizeBy: none
+		sourceColumn: SkilledPct
+
+		annotation SummarizationSetBy = User
+
+	partition Labour = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactLabour.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "MonthStart", "PlannedLabour", "AvgLabourDeployed", "SkilledPct"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"MonthStart", type date}, {"PlannedLabour", Int64.Type}, {"AvgLabourDeployed", Int64.Type}, {"SkilledPct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

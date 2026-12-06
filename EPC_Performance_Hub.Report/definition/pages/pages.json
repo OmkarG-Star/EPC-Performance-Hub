@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "executive",
+    "projects",
+    "planning",
+    "civil",
+    "finance",
+    "procurement",
+    "hr",
+    "ehs",
+    "it",
+    "branding",
+    "sitedetail",
+    "site_tooltip"
+  ],
+  "activePageName": "sitedetail"
+}

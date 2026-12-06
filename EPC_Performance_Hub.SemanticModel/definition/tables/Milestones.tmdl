@@ -1,0 +1,95 @@
+table Milestones
+	lineageTag: 789f8f2e-d069-516c-8f41-0259b3d0f92f
+
+	column MilestoneID
+		dataType: string
+		lineageTag: 0b36ab90-7a88-5ab3-b89b-7db607a7116d
+		summarizeBy: none
+		sourceColumn: MilestoneID
+
+		annotation SummarizationSetBy = User
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 86b83019-3dc8-5888-862c-ed0ff55fa8be
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column Milestone
+		dataType: string
+		lineageTag: abd44673-ce79-5313-91e9-c850022d1c38
+		summarizeBy: none
+		sourceColumn: Milestone
+
+		annotation SummarizationSetBy = User
+
+	column Sequence
+		dataType: int64
+		formatString: 0
+		lineageTag: b85223c5-4a12-5c47-a995-57a4bc5832e0
+		summarizeBy: none
+		sourceColumn: Sequence
+
+		annotation SummarizationSetBy = User
+
+	column BaselineDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 956ded02-203f-512f-b583-ca814911e6ad
+		summarizeBy: none
+		sourceColumn: BaselineDate
+
+		annotation SummarizationSetBy = User
+
+	column ForecastDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 6e103c86-01fe-5674-b1a4-f563486fe0fb
+		summarizeBy: none
+		sourceColumn: ForecastDate
+
+		annotation SummarizationSetBy = User
+
+	column ActualDate
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: b804c1e4-000b-53f8-9f81-4a5b244fe022
+		summarizeBy: none
+		sourceColumn: ActualDate
+
+		annotation SummarizationSetBy = User
+
+	column DelayDays
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ea3a796-5349-58b9-a2c6-91409833d250
+		summarizeBy: none
+		sourceColumn: DelayDays
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: bd4283b0-54b4-5695-aa9c-8d1ee5ac62a9
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	partition Milestones = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactMilestones.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "Sequence", "BaselineDate", "ForecastDate", "ActualDate", "DelayDays"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"MilestoneID", type text}, {"SiteKey", Int64.Type}, {"Milestone", type text}, {"Sequence", Int64.Type}, {"BaselineDate", type date}, {"ForecastDate", type date}, {"ActualDate", type date}, {"DelayDays", Int64.Type}, {"Status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

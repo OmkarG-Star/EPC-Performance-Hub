@@ -1,0 +1,63 @@
+table Headcount
+	lineageTag: d6358ed1-c2fd-5d65-b54e-4b73daf3e0cc
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 24e8390e-de00-5c24-a4d6-7e7947d3f5e5
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column DeptKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2180efba-f2c7-5537-87e9-4f3fa514ee7c
+		summarizeBy: none
+		sourceColumn: DeptKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 9f200fea-c20f-5e78-af39-c8b3ae44f2ca
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column BudgetHeadcount
+		dataType: int64
+		formatString: 0
+		lineageTag: 1d169529-8661-5def-8781-97b8b0069239
+		summarizeBy: none
+		sourceColumn: BudgetHeadcount
+
+		annotation SummarizationSetBy = User
+
+	column ActualHeadcount
+		dataType: int64
+		formatString: 0
+		lineageTag: ef65628d-9f2b-56af-986b-7f38eb7143f5
+		summarizeBy: none
+		sourceColumn: ActualHeadcount
+
+		annotation SummarizationSetBy = User
+
+	partition Headcount = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactHeadcount.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "DeptKey", "MonthStart", "BudgetHeadcount", "ActualHeadcount"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"DeptKey", Int64.Type}, {"MonthStart", type date}, {"BudgetHeadcount", Int64.Type}, {"ActualHeadcount", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

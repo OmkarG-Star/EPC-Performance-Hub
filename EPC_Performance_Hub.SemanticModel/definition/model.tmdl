@@ -1,0 +1,39 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","Date","Site","Department","Vendor","Progress","Milestones","Finance","Billing","Headcount","Recruitment","Attrition","Purchase Orders","Stock","Civil Quantities","Labour","EHS","IT Tickets","IT Monthly","Campaigns","Enquiries","KPI"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Date
+ref table Site
+ref table Department
+ref table Vendor
+ref table Progress
+ref table Milestones
+ref table Finance
+ref table Billing
+ref table Headcount
+ref table Recruitment
+ref table Attrition
+ref table 'Purchase Orders'
+ref table Stock
+ref table 'Civil Quantities'
+ref table Labour
+ref table EHS
+ref table KPI
+ref table 'IT Tickets'
+ref table 'IT Monthly'
+ref table Campaigns
+ref table Enquiries
+
+ref cultureInfo en-US
+

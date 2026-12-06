@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "Human Resources - filters open",
+  "name": "Bookmarkd3612db033a8b8aae7e4",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "dcd63b7da9d3d1bef0ef",
+      "1b621427678df77f1963",
+      "dd75c1b1f5f8e483c253",
+      "babb12f7a3bf0edde2a3",
+      "46455d539832cddf22dc",
+      "65d0096e26de12b72e5e",
+      "e0bb563d5cbcdf99fbea",
+      "3ef26b3aea49fe3a6290",
+      "097404778e00dc624dd4",
+      "b1a62a299057b34dde81",
+      "64dd3a1588041570d962"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "hr",
+    "sections": {
+      "hr": {
+        "visualContainers": {
+          "dcd63b7da9d3d1bef0ef": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "1b621427678df77f1963": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "dd75c1b1f5f8e483c253": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "babb12f7a3bf0edde2a3": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "46455d539832cddf22dc": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "65d0096e26de12b72e5e": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "e0bb563d5cbcdf99fbea": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "3ef26b3aea49fe3a6290": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "097404778e00dc624dd4": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "b1a62a299057b34dde81": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "64dd3a1588041570d962": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

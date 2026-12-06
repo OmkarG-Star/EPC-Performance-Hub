@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "IT & ERP - filters open",
+  "name": "Bookmarkdaba6a3a1431ef54a2b5",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "c95a590c82c26bea0bbb",
+      "9d419d88b294c18b5bc0",
+      "845bd6ad6044e5701758",
+      "8c11ffe7c7d30cae75bb",
+      "e0ae354de1479d14416f",
+      "5a8ad77c85f26c9cbfa7",
+      "2edebbd939c5715221bf",
+      "8ef508f838281f39bc2b",
+      "815606664194f1088abc",
+      "12a8f7b334a33191890b",
+      "1cf526afb9659e2dbfc0"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "it",
+    "sections": {
+      "it": {
+        "visualContainers": {
+          "c95a590c82c26bea0bbb": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "9d419d88b294c18b5bc0": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "845bd6ad6044e5701758": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "8c11ffe7c7d30cae75bb": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "e0ae354de1479d14416f": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "5a8ad77c85f26c9cbfa7": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "2edebbd939c5715221bf": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "8ef508f838281f39bc2b": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "815606664194f1088abc": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "12a8f7b334a33191890b": {
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {}
+            }
+          },
+          "1cf526afb9659e2dbfc0": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

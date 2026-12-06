@@ -1,0 +1,136 @@
+relationship 11246475-d7c8-5f45-82ff-b40c00b30cbc
+	fromColumn: Progress.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 01dcdf08-2643-5596-b1ad-6b1df9d01bf0
+	fromColumn: Progress.MonthStart
+	toColumn: Date.Date
+
+relationship afe8a7db-2b13-586a-90bb-c68916a79fc6
+	fromColumn: Milestones.SiteKey
+	toColumn: Site.SiteKey
+
+relationship b9362f1c-7fa0-5995-ac11-1201a52a01c8
+	fromColumn: Milestones.BaselineDate
+	toColumn: Date.Date
+
+relationship ca7dd3db-c4aa-5e16-b11b-56d487c6cae0
+	fromColumn: Finance.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 75eca5ec-0e32-5060-ad63-c006d4ca6781
+	fromColumn: Finance.MonthStart
+	toColumn: Date.Date
+
+relationship e70806da-dc0d-5ea4-a2cc-42d0ab1c87da
+	fromColumn: Billing.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 9920596b-1627-55cd-952e-7512c9b6fb12
+	fromColumn: Billing.MonthStart
+	toColumn: Date.Date
+
+relationship e53debc6-d87f-5835-8c1d-b76b8c590e26
+	fromColumn: Headcount.SiteKey
+	toColumn: Site.SiteKey
+
+relationship a2772e28-3e27-520d-8cc4-504603f9bd88
+	fromColumn: Headcount.DeptKey
+	toColumn: Department.DeptKey
+
+relationship df7e788c-625d-5a2d-9a74-9ba77c458d4c
+	fromColumn: Headcount.MonthStart
+	toColumn: Date.Date
+
+relationship 9b682770-de3c-594e-873b-e6b32d0b34ad
+	fromColumn: Recruitment.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 7f367d51-1ede-5d63-b3c0-658f32c0ee6c
+	fromColumn: Recruitment.DeptKey
+	toColumn: Department.DeptKey
+
+relationship 5e2938e5-158e-51ad-bebe-30495dfd4513
+	fromColumn: Recruitment.RaisedDate
+	toColumn: Date.Date
+
+relationship 02d1b2b4-0722-5f50-80fc-bf74066df93e
+	fromColumn: Attrition.SiteKey
+	toColumn: Site.SiteKey
+
+relationship c008b33b-5b9c-5079-a096-10fbdcf88ebe
+	fromColumn: Attrition.DeptKey
+	toColumn: Department.DeptKey
+
+relationship 2dd4dbc2-d9a9-54c8-b7db-1c4f028bc3a2
+	fromColumn: Attrition.ExitDate
+	toColumn: Date.Date
+
+relationship 274721a4-0230-5764-92e4-5f1f3d8ea2cc
+	fromColumn: 'Purchase Orders'.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 57d8be8a-6786-5a8c-ad3b-f5f41dd44942
+	fromColumn: 'Purchase Orders'.VendorKey
+	toColumn: Vendor.VendorKey
+
+relationship a10ed75d-305b-5834-ae00-589d564c885c
+	fromColumn: 'Purchase Orders'.PODate
+	toColumn: Date.Date
+
+relationship 6f5683d2-f61d-5b87-946e-25e4a615fdc2
+	fromColumn: Stock.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 8dbf98c0-90bb-56c0-8b9b-5aa528f83f37
+	fromColumn: Stock.MonthStart
+	toColumn: Date.Date
+
+relationship d1b192d4-95c4-52cd-83ed-592cb45a4727
+	fromColumn: 'Civil Quantities'.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 605d20e3-5b99-526d-a752-4802a1a22b8a
+	fromColumn: 'Civil Quantities'.MonthStart
+	toColumn: Date.Date
+
+relationship 3ecf4e00-6ba4-50af-8b6b-583bb695bab0
+	fromColumn: Labour.SiteKey
+	toColumn: Site.SiteKey
+
+relationship b3a9bc9c-1f35-5ecd-bb2a-1d7a3f1cb265
+	fromColumn: Labour.MonthStart
+	toColumn: Date.Date
+
+relationship aa984ef8-fddb-5d68-91e2-203e7e0dec7d
+	fromColumn: EHS.SiteKey
+	toColumn: Site.SiteKey
+
+relationship a3aa2c62-7a03-52d5-88c0-0d894cdb2ac3
+	fromColumn: EHS.MonthStart
+	toColumn: Date.Date
+
+relationship 51df68e8-b90c-5a88-966b-ee5a4203346d
+	fromColumn: 'IT Tickets'.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 1897a50b-48a6-56b0-be3e-50b5580e195b
+	fromColumn: 'IT Tickets'.OpenedDate
+	toColumn: Date.Date
+
+relationship d09ba21a-8ff5-5025-afa1-780005459653
+	fromColumn: 'IT Monthly'.SiteKey
+	toColumn: Site.SiteKey
+
+relationship 37d5f9b4-feec-5727-adbd-d1c532ed46d8
+	fromColumn: 'IT Monthly'.MonthStart
+	toColumn: Date.Date
+
+relationship 28ee64ba-956d-5c68-aa5f-e23dc32aff72
+	fromColumn: Campaigns.MonthStart
+	toColumn: Date.Date
+
+relationship 46e0e590-04f7-56da-9e85-345ca9aad5ab
+	fromColumn: Enquiries.EnquiryDate
+	toColumn: Date.Date
+

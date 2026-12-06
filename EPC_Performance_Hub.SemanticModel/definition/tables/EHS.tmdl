@@ -1,0 +1,125 @@
+table EHS
+	lineageTag: 295a27dc-d584-53b4-9f4d-d74e8ed09590
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b362f098-5015-5954-a4ee-043f0f11d5ef
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 30a51422-c834-59c6-98e4-f9d5abab2508
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column ManHours
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ee69ac6-183b-549c-8afc-4cae44814be6
+		summarizeBy: none
+		sourceColumn: ManHours
+
+		annotation SummarizationSetBy = User
+
+	column LTI
+		dataType: int64
+		formatString: 0
+		lineageTag: ccdbbbf6-340e-5226-bbc4-01358a02c928
+		summarizeBy: none
+		sourceColumn: LTI
+
+		annotation SummarizationSetBy = User
+
+	column MedicalTreatmentCases
+		dataType: int64
+		formatString: 0
+		lineageTag: 46ba8422-9f89-599d-aef6-3dd35838ceef
+		summarizeBy: none
+		sourceColumn: MedicalTreatmentCases
+
+		annotation SummarizationSetBy = User
+
+	column FirstAidCases
+		dataType: int64
+		formatString: 0
+		lineageTag: 335c74ea-a78c-5157-ba0d-c69645db72d2
+		summarizeBy: none
+		sourceColumn: FirstAidCases
+
+		annotation SummarizationSetBy = User
+
+	column NearMisses
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c0231ae-1959-5b65-b5cc-a5172e3e1893
+		summarizeBy: none
+		sourceColumn: NearMisses
+
+		annotation SummarizationSetBy = User
+
+	column UnsafeActsReported
+		dataType: int64
+		formatString: 0
+		lineageTag: 93907d10-13d3-5e84-a38b-88463029a90e
+		summarizeBy: none
+		sourceColumn: UnsafeActsReported
+
+		annotation SummarizationSetBy = User
+
+	column ObservationsClosed
+		dataType: int64
+		formatString: 0
+		lineageTag: d7e97517-8681-5485-8736-97b4845a5634
+		summarizeBy: none
+		sourceColumn: ObservationsClosed
+
+		annotation SummarizationSetBy = User
+
+	column ToolboxTalks
+		dataType: int64
+		formatString: 0
+		lineageTag: 0037c8b1-01b6-5be9-a828-d780c56dca54
+		summarizeBy: none
+		sourceColumn: ToolboxTalks
+
+		annotation SummarizationSetBy = User
+
+	column SafetyInspections
+		dataType: int64
+		formatString: 0
+		lineageTag: b9be72a1-1143-52cc-b544-1936c4e32069
+		summarizeBy: none
+		sourceColumn: SafetyInspections
+
+		annotation SummarizationSetBy = User
+
+	column TrainingHours
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a56c77e-d6e9-500f-8f26-0e0adde469a4
+		summarizeBy: none
+		sourceColumn: TrainingHours
+
+		annotation SummarizationSetBy = User
+
+	partition EHS = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactEHS.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "MonthStart", "ManHours", "LTI", "MedicalTreatmentCases", "FirstAidCases", "NearMisses", "UnsafeActsReported", "ObservationsClosed", "ToolboxTalks", "SafetyInspections", "TrainingHours"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"MonthStart", type date}, {"ManHours", Int64.Type}, {"LTI", Int64.Type}, {"MedicalTreatmentCases", Int64.Type}, {"FirstAidCases", Int64.Type}, {"NearMisses", Int64.Type}, {"UnsafeActsReported", Int64.Type}, {"ObservationsClosed", Int64.Type}, {"ToolboxTalks", Int64.Type}, {"SafetyInspections", Int64.Type}, {"TrainingHours", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

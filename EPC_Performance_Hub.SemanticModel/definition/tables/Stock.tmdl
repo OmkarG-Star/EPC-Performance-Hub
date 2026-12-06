@@ -1,0 +1,83 @@
+table Stock
+	lineageTag: 31300845-69bc-50dc-84c1-c6c73778e7b3
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a597f911-0752-5742-8046-23960a2f204c
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 7fadd5e9-25ee-5c50-b3f2-678b25524971
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column Material
+		dataType: string
+		lineageTag: 15c91ad5-6c6d-5170-a606-3c9902d97b7c
+		summarizeBy: none
+		sourceColumn: Material
+
+		annotation SummarizationSetBy = User
+
+	column Unit
+		dataType: string
+		lineageTag: 3f4f1319-1d7b-57d5-818e-7f28c72ba4ea
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = User
+
+	column MonthlyConsumption
+		dataType: double
+		lineageTag: f1967155-916f-5bd4-816c-8a87a4d4ed8e
+		summarizeBy: none
+		sourceColumn: MonthlyConsumption
+
+		annotation SummarizationSetBy = User
+
+	column ClosingStock
+		dataType: double
+		lineageTag: b885136c-bd37-572a-8b79-346f4d74540f
+		summarizeBy: none
+		sourceColumn: ClosingStock
+
+		annotation SummarizationSetBy = User
+
+	column StockValueLakh
+		dataType: double
+		lineageTag: c35412c3-15fa-558c-814e-74070a54bdad
+		summarizeBy: none
+		sourceColumn: StockValueLakh
+
+		annotation SummarizationSetBy = User
+
+	column ReorderLevel
+		dataType: double
+		lineageTag: c222e319-7034-5c5d-b889-9f849a1f4875
+		summarizeBy: none
+		sourceColumn: ReorderLevel
+
+		annotation SummarizationSetBy = User
+
+	partition Stock = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactStock.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "MonthStart", "MonthlyConsumption", "ClosingStock", "StockValueLakh", "ReorderLevel"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"MonthStart", type date}, {"Material", type text}, {"Unit", type text}, {"MonthlyConsumption", type number}, {"ClosingStock", type number}, {"StockValueLakh", type number}, {"ReorderLevel", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

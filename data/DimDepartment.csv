@@ -1,0 +1,10 @@
+DeptKey,DeptCode,Department,Function
+1,HR,Human Resources,Support
+2,PRJ,Projects,Core
+3,FIN,Finance & Accounts,Support
+4,PRC,Procurement & Stores,Support
+5,CIV,Civil Execution,Core
+6,PLN,Planning & Controls,Core
+7,EHS,EHS & Safety,Core
+8,QA,Quality Assurance,Core
+9,MEP,MEP Services,Core

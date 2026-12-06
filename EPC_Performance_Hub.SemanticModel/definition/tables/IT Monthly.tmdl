@@ -1,0 +1,124 @@
+table 'IT Monthly'
+	lineageTag: c27dd54d-e78e-5d62-82f8-ec8aaf582dd7
+
+	column SiteKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f2dd6526-b258-532c-8e01-7a9e82fb7852
+		summarizeBy: none
+		sourceColumn: SiteKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd-mmm-yy
+		lineageTag: 916756ae-715c-5fb8-9bb0-fc890cdb2a8e
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column NetworkUptimePct
+		dataType: double
+		lineageTag: 0abbe956-c6c9-5ca9-9482-50fe1b658f04
+		summarizeBy: none
+		sourceColumn: NetworkUptimePct
+
+		annotation SummarizationSetBy = User
+
+	column ERPActiveUsers
+		dataType: int64
+		formatString: 0
+		lineageTag: 330a6528-c65c-5583-ac9c-b383816fa6fc
+		summarizeBy: none
+		sourceColumn: ERPActiveUsers
+
+		annotation SummarizationSetBy = User
+
+	column ERPLicensedUsers
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e97e33a-eb80-573e-8de1-106ceec172b1
+		summarizeBy: none
+		sourceColumn: ERPLicensedUsers
+
+		annotation SummarizationSetBy = User
+
+	column ERPTransactions
+		dataType: int64
+		formatString: 0
+		lineageTag: ab765b02-de0b-581d-99ad-eea69caa2eeb
+		summarizeBy: none
+		sourceColumn: ERPTransactions
+
+		annotation SummarizationSetBy = User
+
+	column LicencesOwned
+		dataType: int64
+		formatString: 0
+		lineageTag: ff80b360-a123-51c9-aca9-83c8964afac9
+		summarizeBy: none
+		sourceColumn: LicencesOwned
+
+		annotation SummarizationSetBy = User
+
+	column LicencesUsed
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e32b84f-56c5-59cc-b4c5-db0b78ba5c3f
+		summarizeBy: none
+		sourceColumn: LicencesUsed
+
+		annotation SummarizationSetBy = User
+
+	column Devices
+		dataType: int64
+		formatString: 0
+		lineageTag: 414f8242-9334-566f-9998-281876c9f852
+		summarizeBy: none
+		sourceColumn: Devices
+
+		annotation SummarizationSetBy = User
+
+	column PatchCompliancePct
+		dataType: double
+		lineageTag: c5041ce9-f962-5438-a5fa-8bb159cd52d1
+		summarizeBy: none
+		sourceColumn: PatchCompliancePct
+
+		annotation SummarizationSetBy = User
+
+	column SecurityIncidents
+		dataType: int64
+		formatString: 0
+		lineageTag: cd1f10f9-ee58-599f-ab7f-49db7f3694ea
+		summarizeBy: none
+		sourceColumn: SecurityIncidents
+
+		annotation SummarizationSetBy = User
+
+	column ITCostLakh
+		dataType: double
+		lineageTag: 9eaa4db8-f72a-5a18-9cc9-84b300c54126
+		summarizeBy: none
+		sourceColumn: ITCostLakh
+
+		annotation SummarizationSetBy = User
+
+	partition 'IT Monthly' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "FactITMonthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"SiteKey", "MonthStart", "NetworkUptimePct", "ERPActiveUsers", "ERPLicensedUsers", "ERPTransactions", "LicencesOwned", "LicencesUsed", "Devices", "PatchCompliancePct", "SecurityIncidents", "ITCostLakh"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SiteKey", Int64.Type}, {"MonthStart", type date}, {"NetworkUptimePct", type number}, {"ERPActiveUsers", Int64.Type}, {"ERPLicensedUsers", Int64.Type}, {"ERPTransactions", Int64.Type}, {"LicencesOwned", Int64.Type}, {"LicencesUsed", Int64.Type}, {"Devices", Int64.Type}, {"PatchCompliancePct", type number}, {"SecurityIncidents", Int64.Type}, {"ITCostLakh", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

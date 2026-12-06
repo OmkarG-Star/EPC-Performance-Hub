@@ -1,0 +1,2064 @@
+RequisitionID,SiteKey,DeptKey,Designation,Source,RaisedDate,OfferDate,JoinDate,Status,CVsScreened,Interviewed,CostPerHireK
+RQ00001,1,1,Site HR Officer,Walk-in,2024-04-23,2024-04-30,2024-05-03,Joined,12,3,7.7
+RQ00002,1,1,Site HR Officer,Internal Transfer,2024-04-08,2024-04-19,2024-04-25,Joined,12,4,4.6
+RQ00003,1,1,Site HR Officer,Naukri,2024-04-02,2024-04-25,2024-05-06,Joined,19,3,14.0
+RQ00004,1,1,HR Executive,Employee Referral,2024-08-10,2024-09-25,2024-10-15,Joined,36,6,6.0
+RQ00005,1,1,HR Executive,Employee Referral,2024-12-06,2024-12-18,2024-12-24,Joined,13,5,7.7
+RQ00006,1,1,HR Executive,Naukri,2025-02-27,2025-03-08,,Offer Dropped,34,7,11.3
+RQ00007,1,1,HR Executive,LinkedIn,2025-03-08,2025-05-16,2025-06-15,Joined,18,3,14.3
+RQ00008,1,1,Site HR Officer,Naukri,2025-05-14,2025-06-11,2025-06-23,Joined,14,2,13.6
+RQ00009,1,1,HR Executive,Consultant,2025-11-07,2025-12-03,2025-12-15,Joined,38,9,67.2
+RQ00010,1,1,Site HR Officer,LinkedIn,2026-04-14,2026-04-20,2026-04-23,Joined,28,7,15.4
+RQ00011,1,1,HR Executive,Employee Referral,2026-09-05,2026-10-19,2026-11-07,Joined,24,5,7.1
+RQ00012,1,1,HR Executive,Naukri,2026-10-26,2026-11-08,2026-11-14,Joined,28,9,17.4
+RQ00013,1,2,Sr. Project Engineer,Employee Referral,2024-04-11,2024-05-16,2024-05-31,Joined,28,8,4.8
+RQ00014,1,2,Project Engineer,Employee Referral,2024-04-18,2024-04-29,2024-05-05,Joined,9,2,7.5
+RQ00015,1,2,Project Manager,Consultant,2024-04-09,2024-05-11,,Offer Dropped,24,8,50.3
+RQ00016,1,2,Project Manager,Naukri,2024-04-21,2024-05-28,2024-06-13,Joined,17,6,12.3
+RQ00017,1,2,Project Manager,Consultant,2024-04-16,2024-05-28,,Offer Dropped,28,9,77.5
+RQ00018,1,2,Sr. Project Engineer,Employee Referral,2024-04-20,2024-06-07,2024-06-28,Joined,26,8,5.2
+RQ00019,1,2,Sr. Project Engineer,Walk-in,2024-04-24,2024-05-08,2024-05-14,Joined,26,9,5.6
+RQ00020,1,2,Project Manager,Internal Transfer,2024-04-22,2024-05-10,2024-05-18,Joined,25,9,6.8
+RQ00021,1,2,Project Engineer,Employee Referral,2024-04-22,2024-05-13,,Offer Dropped,27,9,6.8
+RQ00022,1,2,Sr. Project Engineer,LinkedIn,2024-04-14,2024-05-05,,Offer Dropped,7,1,15.4
+RQ00023,1,2,Sr. Project Engineer,Consultant,2024-04-02,2024-05-03,2024-05-17,Joined,7,1,61.0
+RQ00024,1,2,Project Manager,Employee Referral,2024-07-15,2024-07-31,2024-08-08,Joined,23,5,6.5
+RQ00025,1,2,Project Engineer,Employee Referral,2024-09-27,2024-11-12,2024-12-02,Joined,19,4,7.0
+RQ00026,1,2,Project Manager,Consultant,2024-10-27,2024-12-02,2024-12-18,Joined,12,2,69.4
+RQ00027,1,2,Project Manager,LinkedIn,2024-11-14,2025-01-18,,Offer Dropped,37,6,20.4
+RQ00028,1,2,Project Manager,LinkedIn,2024-12-14,2025-01-13,2025-01-26,Joined,9,1,13.7
+RQ00029,1,2,Project Manager,LinkedIn,2024-12-19,2024-12-24,2024-12-27,Joined,12,2,13.3
+RQ00030,1,2,Project Engineer,Naukri,2025-01-21,2025-02-04,2025-02-11,Joined,14,4,11.4
+RQ00031,1,2,Project Engineer,Naukri,2025-01-03,2025-01-16,2025-01-22,Joined,29,6,11.1
+RQ00032,1,2,Project Engineer,Walk-in,2025-02-01,2025-03-12,2025-03-29,Joined,19,7,4.3
+RQ00033,1,2,Project Manager,LinkedIn,2025-02-13,2025-02-26,2025-03-04,Joined,30,8,19.7
+RQ00034,1,2,Project Engineer,Employee Referral,2025-03-24,2025-05-21,2025-06-16,Joined,16,3,7.1
+RQ00035,1,2,Project Manager,Naukri,2025-03-08,2025-03-25,2025-04-02,Joined,17,2,13.7
+RQ00036,1,2,Project Engineer,Internal Transfer,2025-03-02,2025-04-02,2025-04-16,Joined,20,7,6.7
+RQ00037,1,2,Sr. Project Engineer,Employee Referral,2025-03-20,2025-04-28,2025-05-16,Joined,23,6,7.1
+RQ00038,1,2,Project Manager,Naukri,2025-04-27,2025-05-25,2025-06-06,Joined,25,3,12.8
+RQ00039,1,2,Project Manager,Naukri,2025-04-04,2025-05-02,2025-05-15,Joined,26,10,14.9
+RQ00040,1,2,Project Manager,Naukri,2025-04-06,2025-05-08,2025-05-22,Joined,23,5,13.5
+RQ00041,1,2,Project Engineer,Employee Referral,2025-04-05,2025-04-19,2025-04-26,Joined,26,6,4.2
+RQ00042,1,2,Sr. Project Engineer,Consultant,2025-05-27,2025-07-06,2025-07-24,Joined,6,2,53.0
+RQ00043,1,2,Sr. Project Engineer,Walk-in,2025-06-13,2025-07-13,2025-07-26,Joined,27,7,6.4
+RQ00044,1,2,Project Manager,Naukri,2025-06-23,2025-07-09,,Offer Dropped,6,2,17.5
+RQ00045,1,2,Project Manager,LinkedIn,2025-08-24,2025-09-25,,Offer Dropped,22,7,14.0
+RQ00046,1,2,Project Engineer,Walk-in,2025-12-14,2026-01-09,2026-01-21,Joined,39,12,4.4
+RQ00047,1,2,Sr. Project Engineer,Consultant,2025-12-14,2025-12-29,2026-01-05,Joined,36,7,63.6
+RQ00048,1,2,Sr. Project Engineer,Naukri,2026-01-21,2026-02-26,2026-03-14,Joined,30,6,10.8
+RQ00049,1,2,Project Manager,Naukri,2026-01-11,2026-01-23,2026-01-29,Joined,23,8,10.0
+RQ00050,1,2,Project Manager,Naukri,2026-06-06,2026-07-27,2026-08-19,Joined,10,2,15.3
+RQ00051,1,2,Project Manager,Employee Referral,2026-06-02,2026-07-16,2026-08-04,Joined,18,6,6.9
+RQ00052,1,2,Project Manager,Walk-in,2026-11-22,,,Open,30,5,5.1
+RQ00053,1,3,Billing Engineer,Naukri,2024-04-26,2024-05-19,2024-05-29,Joined,6,1,14.8
+RQ00054,1,3,Site Accountant,Employee Referral,2024-04-17,2024-04-26,2024-04-30,Joined,15,3,7.4
+RQ00055,1,3,Site Accountant,Employee Referral,2024-04-22,2024-06-16,2024-07-10,Joined,34,7,5.3
+RQ00056,1,3,Site Accountant,Naukri,2024-04-07,2024-04-25,2024-05-03,Joined,25,6,13.0
+RQ00057,1,3,Billing Engineer,Consultant,2024-04-14,2024-05-12,2024-05-25,Joined,22,6,63.0
+RQ00058,1,3,Billing Engineer,LinkedIn,2024-08-18,2024-09-23,2024-10-09,Joined,13,2,14.2
+RQ00059,1,3,Site Accountant,Naukri,2024-11-03,2024-11-25,2024-12-05,Joined,36,10,11.8
+RQ00060,1,3,Billing Engineer,LinkedIn,2024-11-18,2024-11-23,2024-11-26,Joined,35,7,21.9
+RQ00061,1,3,Billing Engineer,Naukri,2024-12-09,2025-01-12,2025-01-27,Joined,32,12,10.7
+RQ00062,1,3,Site Accountant,Employee Referral,2025-02-23,2025-03-09,2025-03-15,Joined,21,5,6.4
+RQ00063,1,3,Site Accountant,Employee Referral,2025-03-01,2025-03-17,2025-03-24,Joined,10,2,6.1
+RQ00064,1,3,Billing Engineer,Naukri,2025-04-09,2025-05-01,2025-05-11,Joined,26,5,10.5
+RQ00065,1,3,Site Accountant,LinkedIn,2025-04-15,2025-05-30,2025-06-19,Joined,20,6,15.1
+RQ00066,1,3,Billing Engineer,LinkedIn,2025-05-20,2025-05-30,2025-06-04,Joined,23,3,19.8
+RQ00067,1,3,Site Accountant,Naukri,2025-06-03,2025-06-21,2025-06-30,Joined,18,3,18.0
+RQ00068,1,3,Site Accountant,Naukri,2025-08-10,2025-09-08,2025-09-21,Joined,17,5,16.3
+RQ00069,1,3,Site Accountant,Internal Transfer,2025-09-10,2025-09-26,2025-10-04,Joined,29,9,6.9
+RQ00070,1,3,Site Accountant,Employee Referral,2026-02-05,2026-02-19,2026-02-26,Joined,37,10,4.5
+RQ00071,1,3,Site Accountant,Consultant,2026-04-21,2026-05-17,2026-05-29,Joined,39,14,52.2
+RQ00072,1,3,Billing Engineer,Naukri,2026-09-18,2026-10-01,2026-10-07,Joined,17,6,15.3
+RQ00073,1,4,Store Keeper,Internal Transfer,2024-04-20,2024-06-09,2024-07-01,Joined,9,2,5.2
+RQ00074,1,4,Purchase Officer,Naukri,2024-04-13,2024-05-26,2024-06-14,Joined,15,5,15.2
+RQ00075,1,4,Purchase Officer,Naukri,2024-04-25,2024-05-07,2024-05-13,Joined,36,9,12.5
+RQ00076,1,4,Store Keeper,Naukri,2024-04-08,2024-05-04,2024-05-16,Joined,8,1,11.7
+RQ00077,1,4,Store Keeper,Naukri,2024-04-15,2024-05-13,2024-05-26,Joined,12,4,11.6
+RQ00078,1,4,Purchase Officer,Naukri,2024-04-27,2024-05-04,2024-05-07,Joined,21,3,13.3
+RQ00079,1,4,Purchase Officer,Walk-in,2024-04-22,2024-05-06,2024-05-13,Joined,35,13,5.8
+RQ00080,1,4,Purchase Officer,Walk-in,2024-08-19,2024-09-08,2024-09-17,Joined,39,8,6.6
+RQ00081,1,4,Store Keeper,Naukri,2024-09-02,2024-10-04,2024-10-19,Joined,9,3,16.0
+RQ00082,1,4,Purchase Officer,Naukri,2024-10-02,2024-11-01,2024-11-14,Joined,6,1,15.9
+RQ00083,1,4,Purchase Officer,Employee Referral,2024-11-11,2024-12-25,2025-01-13,Joined,28,7,5.4
+RQ00084,1,4,Purchase Officer,Employee Referral,2024-11-27,2024-12-18,,Offer Dropped,23,4,5.4
+RQ00085,1,4,Purchase Officer,Walk-in,2024-12-08,2025-01-05,2025-01-17,Joined,26,7,4.7
+RQ00086,1,4,Purchase Officer,Employee Referral,2024-12-16,2025-01-07,2025-01-17,Joined,32,7,7.1
+RQ00087,1,4,Store Keeper,Employee Referral,2025-01-02,2025-01-18,2025-01-25,Joined,26,9,6.9
+RQ00088,1,4,Store Keeper,Naukri,2025-02-07,2025-03-03,2025-03-14,Joined,21,4,10.4
+RQ00089,1,4,Store Keeper,Employee Referral,2025-02-07,2025-02-14,2025-02-18,Joined,7,1,5.5
+RQ00090,1,4,Store Keeper,Employee Referral,2025-02-06,2025-02-18,2025-02-24,Joined,27,4,7.6
+RQ00091,1,4,Store Keeper,Walk-in,2025-03-24,2025-04-16,2025-04-26,Joined,23,6,5.0
+RQ00092,1,4,Purchase Officer,Employee Referral,2025-04-18,2025-05-11,,Offer Dropped,32,8,4.5
+RQ00093,1,4,Purchase Officer,Consultant,2025-04-21,2025-05-07,2025-05-14,Joined,15,5,75.7
+RQ00094,1,4,Purchase Officer,LinkedIn,2025-05-16,2025-06-07,2025-06-17,Joined,33,7,22.9
+RQ00095,1,4,Store Keeper,Naukri,2025-06-07,2025-06-19,2025-06-25,Joined,12,2,10.2
+RQ00096,1,4,Store Keeper,Employee Referral,2025-08-12,2025-08-28,2025-09-05,Joined,12,3,6.0
+RQ00097,1,4,Purchase Officer,Naukri,2025-09-01,2025-09-24,2025-10-05,Joined,6,1,15.4
+RQ00098,1,4,Store Keeper,Employee Referral,2025-10-20,2025-11-03,2025-11-10,Joined,32,9,5.3
+RQ00099,1,4,Purchase Officer,Naukri,2025-12-19,2026-01-13,2026-01-25,Joined,34,8,12.1
+RQ00100,1,4,Store Keeper,LinkedIn,2026-07-24,2026-08-12,,Offer Dropped,10,2,19.4
+RQ00101,1,4,Purchase Officer,Consultant,2026-11-26,,,Open,32,9,59.5
+RQ00102,1,5,Site Engineer,Consultant,2024-04-12,2024-04-28,2024-05-06,Joined,32,10,57.8
+RQ00103,1,5,Supervisor,Naukri,2024-04-24,2024-06-13,2024-07-05,Joined,18,6,10.7
+RQ00104,1,5,Sr. Site Engineer,Consultant,2024-04-24,2024-05-20,2024-06-01,Joined,39,10,53.4
+RQ00105,1,5,Supervisor,Employee Referral,2024-04-19,2024-04-29,2024-05-04,Joined,29,7,5.2
+RQ00106,1,5,Foreman,Naukri,2024-04-22,2024-05-16,2024-05-27,Joined,17,3,15.5
+RQ00107,1,5,Foreman,Naukri,2024-04-13,2024-05-17,2024-06-01,Joined,13,4,16.1
+RQ00108,1,5,Site Engineer,Consultant,2024-04-09,2024-04-27,2024-05-06,Joined,28,6,76.1
+RQ00109,1,5,Sr. Site Engineer,Employee Referral,2024-04-18,2024-04-28,2024-05-03,Joined,22,7,6.5
+RQ00110,1,5,Sr. Site Engineer,LinkedIn,2024-04-08,2024-05-01,2024-05-12,Joined,32,10,19.4
+RQ00111,1,5,Foreman,LinkedIn,2024-04-15,2024-05-03,2024-05-11,Joined,12,4,19.0
+RQ00112,1,5,Supervisor,LinkedIn,2024-04-15,2024-05-06,2024-05-15,Joined,15,3,23.2
+RQ00113,1,5,Supervisor,Naukri,2024-04-17,2024-05-02,2024-05-09,Joined,13,2,11.1
+RQ00114,1,5,Sr. Site Engineer,Employee Referral,2024-04-20,2024-04-29,,Offer Dropped,6,1,4.3
+RQ00115,1,5,Foreman,Consultant,2024-04-17,2024-05-07,2024-05-16,Joined,27,6,60.7
+RQ00116,1,5,Site Engineer,Naukri,2024-04-16,2024-05-02,2024-05-10,Joined,32,7,11.1
+RQ00117,1,5,Sr. Site Engineer,Naukri,2024-04-07,2024-05-02,2024-05-13,Joined,16,2,17.0
+RQ00118,1,5,Site Engineer,Consultant,2024-04-03,2024-04-13,2024-04-18,Joined,37,9,56.5
+RQ00119,1,5,Foreman,Naukri,2024-04-16,2024-05-03,2024-05-11,Joined,26,6,16.3
+RQ00120,1,5,Supervisor,Consultant,2024-04-02,2024-05-21,2024-06-12,Joined,26,5,70.4
+RQ00121,1,5,Foreman,Naukri,2024-04-21,2024-05-13,2024-05-23,Joined,12,4,16.9
+RQ00122,1,5,Sr. Site Engineer,Walk-in,2024-04-12,2024-05-06,2024-05-17,Joined,32,7,6.3
+RQ00123,1,5,Sr. Site Engineer,Naukri,2024-04-14,2024-04-29,2024-05-06,Joined,6,1,17.3
+RQ00124,1,5,Site Engineer,Naukri,2024-04-17,2024-05-10,2024-05-20,Joined,13,2,13.1
+RQ00125,1,5,Supervisor,Internal Transfer,2024-04-12,2024-05-23,2024-06-10,Joined,14,2,5.7
+RQ00126,1,5,Supervisor,Consultant,2024-04-27,2024-06-19,2024-07-12,Joined,7,2,65.8
+RQ00127,1,5,Site Engineer,Naukri,2024-04-14,2024-05-12,2024-05-25,Joined,7,1,15.0
+RQ00128,1,5,Sr. Site Engineer,Employee Referral,2024-04-25,2024-05-23,2024-06-05,Joined,20,5,6.0
+RQ00129,1,5,Foreman,Naukri,2024-04-17,2024-06-16,2024-07-12,Joined,39,7,14.7
+RQ00130,1,5,Foreman,Employee Referral,2024-04-20,2024-05-17,2024-05-29,Joined,23,5,7.6
+RQ00131,1,5,Supervisor,Internal Transfer,2024-07-13,2024-07-31,2024-08-09,Joined,18,6,6.2
+RQ00132,1,5,Site Engineer,Naukri,2024-08-23,2024-08-30,2024-09-03,Joined,35,7,14.1
+RQ00133,1,5,Site Engineer,LinkedIn,2024-09-12,2024-09-29,2024-10-07,Joined,26,8,13.2
+RQ00134,1,5,Supervisor,Employee Referral,2024-09-17,2024-10-01,2024-10-07,Joined,14,4,4.4
+RQ00135,1,5,Foreman,Naukri,2024-09-18,2024-10-17,2024-10-30,Joined,20,4,13.8
+RQ00136,1,5,Supervisor,Naukri,2024-10-05,2024-10-23,2024-11-01,Joined,30,8,12.5
+RQ00137,1,5,Supervisor,Naukri,2024-10-21,2024-11-02,2024-11-08,Joined,37,8,15.3
+RQ00138,1,5,Site Engineer,Naukri,2024-10-25,2024-12-06,,Offer Dropped,18,4,14.8
+RQ00139,1,5,Foreman,Naukri,2024-10-09,2024-10-17,2024-10-21,Joined,21,6,16.0
+RQ00140,1,5,Foreman,LinkedIn,2024-11-12,2024-12-19,2025-01-04,Joined,30,4,14.5
+RQ00141,1,5,Sr. Site Engineer,Naukri,2024-11-25,2024-12-19,2024-12-30,Joined,7,1,9.8
+RQ00142,1,5,Supervisor,Consultant,2024-11-18,2024-12-23,,Offer Dropped,30,11,64.7
+RQ00143,1,5,Supervisor,Walk-in,2024-12-05,2025-01-30,2025-02-24,Joined,28,8,5.1
+RQ00144,1,5,Site Engineer,Naukri,2024-12-21,2025-01-06,2025-01-13,Joined,27,4,17.6
+RQ00145,1,5,Foreman,Naukri,2024-12-05,2024-12-20,2024-12-27,Joined,8,2,13.6
+RQ00146,1,5,Site Engineer,Employee Referral,2024-12-25,2025-01-24,2025-02-07,Joined,22,6,4.6
+RQ00147,1,5,Sr. Site Engineer,Employee Referral,2024-12-12,2025-01-20,,Offer Dropped,9,1,7.1
+RQ00148,1,5,Supervisor,Walk-in,2024-12-06,2025-01-07,2025-01-21,Joined,26,5,4.6
+RQ00149,1,5,Foreman,Consultant,2024-12-20,2025-01-10,2025-01-20,Joined,20,5,67.7
+RQ00150,1,5,Sr. Site Engineer,Naukri,2025-01-08,2025-02-07,,Offer Dropped,19,6,16.1
+RQ00151,1,5,Foreman,Consultant,2025-01-16,2025-02-02,2025-02-10,Joined,35,10,49.2
+RQ00152,1,5,Foreman,Walk-in,2025-01-18,2025-01-23,2025-01-26,Joined,36,13,6.0
+RQ00153,1,5,Foreman,Walk-in,2025-01-13,2025-01-23,2025-01-28,Joined,38,11,6.8
+RQ00154,1,5,Foreman,Naukri,2025-01-21,2025-02-06,2025-02-14,Joined,38,9,11.5
+RQ00155,1,5,Supervisor,LinkedIn,2025-01-22,2025-02-05,2025-02-11,Joined,9,2,21.9
+RQ00156,1,5,Supervisor,Internal Transfer,2025-02-09,2025-04-10,,Offer Dropped,31,9,6.8
+RQ00157,1,5,Foreman,Naukri,2025-02-15,2025-03-10,2025-03-20,Joined,17,3,13.4
+RQ00158,1,5,Sr. Site Engineer,Naukri,2025-02-05,2025-03-11,2025-03-26,Joined,10,1,17.5
+RQ00159,1,5,Sr. Site Engineer,Naukri,2025-02-01,2025-03-10,2025-03-27,Joined,19,3,11.0
+RQ00160,1,5,Foreman,Consultant,2025-02-02,2025-02-16,2025-02-22,Joined,25,8,52.6
+RQ00161,1,5,Sr. Site Engineer,Employee Referral,2025-02-13,2025-03-13,2025-03-26,Joined,11,2,5.4
+RQ00162,1,5,Site Engineer,Naukri,2025-02-23,2025-04-06,2025-04-24,Joined,18,5,16.1
+RQ00163,1,5,Supervisor,Naukri,2025-02-04,2025-03-05,2025-03-18,Joined,28,10,17.6
+RQ00164,1,5,Supervisor,Consultant,2025-02-18,2025-03-07,2025-03-15,Joined,20,3,48.7
+RQ00165,1,5,Supervisor,Naukri,2025-03-02,2025-03-27,,Offer Dropped,34,10,15.5
+RQ00166,1,5,Site Engineer,Naukri,2025-03-17,2025-05-02,2025-05-23,Joined,12,3,16.4
+RQ00167,1,5,Sr. Site Engineer,Naukri,2025-03-26,2025-04-22,2025-05-04,Joined,12,4,14.5
+RQ00168,1,5,Sr. Site Engineer,Employee Referral,2025-03-13,2025-03-22,2025-03-26,Joined,26,5,5.4
+RQ00169,1,5,Supervisor,Naukri,2025-03-11,2025-03-27,2025-04-03,Joined,29,8,15.9
+RQ00170,1,5,Sr. Site Engineer,Employee Referral,2025-03-04,2025-04-01,2025-04-14,Joined,36,12,5.4
+RQ00171,1,5,Sr. Site Engineer,LinkedIn,2025-03-17,2025-05-09,2025-06-02,Joined,12,2,16.8
+RQ00172,1,5,Supervisor,Employee Referral,2025-03-04,2025-03-19,2025-03-26,Joined,10,3,7.1
+RQ00173,1,5,Sr. Site Engineer,Consultant,2025-03-18,2025-05-05,2025-05-26,Joined,37,12,46.8
+RQ00174,1,5,Site Engineer,LinkedIn,2025-03-12,2025-03-25,2025-03-31,Joined,8,2,21.4
+RQ00175,1,5,Supervisor,Internal Transfer,2025-03-01,2025-03-28,2025-04-09,Joined,31,8,4.2
+RQ00176,1,5,Site Engineer,Walk-in,2025-04-15,2025-05-16,2025-05-30,Joined,20,3,6.7
+RQ00177,1,5,Site Engineer,Naukri,2025-04-18,2025-05-25,2025-06-10,Joined,9,1,14.2
+RQ00178,1,5,Site Engineer,Naukri,2025-04-22,2025-05-15,2025-05-25,Joined,32,10,10.9
+RQ00179,1,5,Foreman,Employee Referral,2025-04-25,2025-05-16,2025-05-26,Joined,13,4,7.5
+RQ00180,1,5,Sr. Site Engineer,Walk-in,2025-04-10,2025-04-28,2025-05-06,Joined,23,7,5.1
+RQ00181,1,5,Site Engineer,Walk-in,2025-04-23,2025-05-16,2025-05-27,Joined,16,3,4.8
+RQ00182,1,5,Sr. Site Engineer,Employee Referral,2025-04-01,2025-05-08,2025-05-24,Joined,24,4,5.6
+RQ00183,1,5,Supervisor,Consultant,2025-04-24,2025-05-10,2025-05-17,Joined,32,5,79.9
+RQ00184,1,5,Site Engineer,Naukri,2025-05-09,2025-05-29,2025-06-07,Joined,15,3,15.5
+RQ00185,1,5,Foreman,Walk-in,2025-05-02,2025-06-01,2025-06-14,Joined,15,3,7.2
+RQ00186,1,5,Sr. Site Engineer,Employee Referral,2025-05-22,2025-06-25,2025-07-10,Joined,21,6,5.5
+RQ00187,1,5,Site Engineer,Internal Transfer,2025-05-21,2025-06-20,2025-07-04,Joined,6,1,7.7
+RQ00188,1,5,Site Engineer,Consultant,2025-05-15,2025-06-16,2025-06-30,Joined,39,9,50.0
+RQ00189,1,5,Supervisor,Consultant,2025-06-16,2025-07-11,2025-07-22,Joined,17,3,78.1
+RQ00190,1,5,Foreman,Naukri,2025-06-03,2025-06-17,2025-06-23,Joined,25,4,10.0
+RQ00191,1,5,Supervisor,Walk-in,2025-06-19,2025-07-23,2025-08-07,Joined,23,8,6.9
+RQ00192,1,5,Sr. Site Engineer,Consultant,2025-07-19,2025-09-10,2025-10-03,Joined,8,2,66.2
+RQ00193,1,5,Site Engineer,LinkedIn,2025-07-12,2025-08-12,2025-08-26,Joined,20,7,17.1
+RQ00194,1,5,Supervisor,Naukri,2025-08-18,2025-09-07,2025-09-16,Joined,20,3,14.8
+RQ00195,1,5,Foreman,Consultant,2025-08-15,2025-09-21,2025-10-07,Joined,20,6,51.8
+RQ00196,1,5,Supervisor,Naukri,2025-09-18,2025-10-01,2025-10-07,Joined,11,1,14.9
+RQ00197,1,5,Supervisor,LinkedIn,2025-09-10,2025-09-26,2025-10-04,Joined,30,7,13.4
+RQ00198,1,5,Foreman,Consultant,2025-11-05,2025-11-23,2025-12-01,Joined,10,3,57.4
+RQ00199,1,5,Site Engineer,Naukri,2025-12-21,2026-01-08,2026-01-17,Joined,25,7,12.8
+RQ00200,1,5,Site Engineer,LinkedIn,2026-03-13,2026-04-12,2026-04-25,Joined,10,2,20.1
+RQ00201,1,5,Supervisor,Walk-in,2026-03-26,2026-04-23,2026-05-06,Joined,14,3,6.2
+RQ00202,1,5,Foreman,Naukri,2026-04-24,2026-05-05,2026-05-11,Joined,34,8,11.3
+RQ00203,1,5,Sr. Site Engineer,Naukri,2026-05-23,2026-06-08,2026-06-16,Joined,6,1,14.3
+RQ00204,1,5,Foreman,Naukri,2026-06-15,2026-07-15,,Offer Dropped,17,2,10.3
+RQ00205,1,5,Foreman,Employee Referral,2026-06-26,2026-08-01,2026-08-17,Joined,31,9,7.0
+RQ00206,1,5,Site Engineer,Naukri,2026-07-02,2026-07-31,2026-08-13,Joined,10,1,16.2
+RQ00207,1,5,Foreman,Naukri,2026-07-09,2026-07-30,2026-08-09,Joined,8,1,17.4
+RQ00208,1,5,Sr. Site Engineer,Internal Transfer,2026-10-18,,,Open,11,3,6.5
+RQ00209,1,5,Foreman,Walk-in,2026-10-24,2026-11-23,,Offered,32,12,7.7
+RQ00210,1,5,Site Engineer,Naukri,2026-10-26,2026-11-17,2026-11-27,Joined,12,3,11.0
+RQ00211,1,5,Foreman,Naukri,2026-11-01,2026-11-30,,Offered,7,1,12.8
+RQ00212,1,6,Planning Engineer,Employee Referral,2024-04-13,2024-05-06,2024-05-17,Joined,16,2,6.7
+RQ00213,1,6,Planning Engineer,LinkedIn,2024-04-19,2024-05-22,2024-06-06,Joined,24,8,15.2
+RQ00214,1,6,Planning Engineer,LinkedIn,2024-04-13,2024-05-07,2024-05-18,Joined,39,13,20.1
+RQ00215,1,6,QS Engineer,Naukri,2024-04-10,2024-04-29,2024-05-08,Joined,10,3,13.1
+RQ00216,1,6,QS Engineer,Employee Referral,2024-04-25,2024-06-02,2024-06-19,Joined,26,8,6.7
+RQ00217,1,6,Planning Engineer,Employee Referral,2024-05-10,2024-05-29,2024-06-07,Joined,31,10,5.3
+RQ00218,1,6,Planning Engineer,LinkedIn,2024-09-15,2024-09-22,2024-09-26,Joined,22,7,15.3
+RQ00219,1,6,QS Engineer,Naukri,2024-11-24,2024-12-21,,Offer Dropped,16,4,13.8
+RQ00220,1,6,QS Engineer,Naukri,2024-11-24,2024-12-17,2024-12-28,Joined,27,7,17.3
+RQ00221,1,6,QS Engineer,LinkedIn,2024-12-20,2025-03-02,,Offer Dropped,9,1,21.5
+RQ00222,1,6,QS Engineer,Consultant,2024-12-07,2025-01-01,2025-01-13,Joined,21,3,67.4
+RQ00223,1,6,QS Engineer,LinkedIn,2025-01-16,2025-01-21,2025-01-24,Joined,17,3,13.9
+RQ00224,1,6,Planning Engineer,Naukri,2025-01-18,2025-02-19,2025-03-06,Joined,20,6,12.2
+RQ00225,1,6,Planning Engineer,LinkedIn,2025-02-06,2025-02-13,,Offer Dropped,13,2,21.7
+RQ00226,1,6,Planning Engineer,Internal Transfer,2025-03-08,2025-03-22,2025-03-29,Joined,23,7,4.6
+RQ00227,1,6,QS Engineer,LinkedIn,2025-04-26,2025-05-15,2025-05-24,Joined,8,2,19.5
+RQ00228,1,6,Planning Engineer,Consultant,2025-04-13,2025-05-15,2025-05-29,Joined,25,7,53.5
+RQ00229,1,6,QS Engineer,LinkedIn,2025-05-16,2025-06-05,2025-06-14,Joined,26,3,20.7
+RQ00230,1,6,QS Engineer,Consultant,2025-06-13,2025-06-29,2025-07-06,Joined,27,4,80.3
+RQ00231,1,6,Planning Engineer,Naukri,2026-03-17,2026-04-05,2026-04-14,Joined,26,8,12.9
+RQ00232,1,7,Safety Officer,Consultant,2024-04-02,2024-04-12,2024-04-17,Joined,39,8,69.2
+RQ00233,1,7,Safety Officer,LinkedIn,2024-04-07,2024-04-24,2024-05-02,Joined,14,2,18.4
+RQ00234,1,7,Safety Officer,Internal Transfer,2024-04-11,2024-05-18,2024-06-04,Joined,18,3,6.6
+RQ00235,1,7,Safety Steward,Employee Referral,2024-04-25,2024-06-10,2024-07-01,Joined,23,3,5.6
+RQ00236,1,7,Safety Steward,Internal Transfer,2024-04-10,2024-05-19,2024-06-06,Joined,29,10,6.3
+RQ00237,1,7,Safety Steward,Consultant,2024-04-03,2024-05-17,2024-06-06,Joined,18,3,64.6
+RQ00238,1,7,Safety Steward,Naukri,2024-04-13,2024-04-29,2024-05-07,Joined,39,13,17.0
+RQ00239,1,7,Safety Officer,Consultant,2024-05-25,2024-06-05,2024-06-10,Joined,6,2,78.7
+RQ00240,1,7,Safety Officer,Walk-in,2024-06-23,2024-07-28,2024-08-12,Joined,30,11,4.8
+RQ00241,1,7,Safety Steward,Employee Referral,2024-06-12,2024-07-06,2024-07-17,Joined,18,4,5.8
+RQ00242,1,7,Safety Steward,Employee Referral,2024-08-06,2024-08-31,2024-09-12,Joined,20,5,6.2
+RQ00243,1,7,Safety Steward,Naukri,2024-08-02,2024-08-28,2024-09-09,Joined,34,11,17.2
+RQ00244,1,7,Safety Steward,Employee Referral,2024-09-16,2024-10-06,2024-10-15,Joined,38,10,5.0
+RQ00245,1,7,Safety Officer,Naukri,2024-11-10,2024-12-05,2024-12-17,Joined,37,11,12.8
+RQ00246,1,7,Safety Officer,LinkedIn,2024-12-15,2025-01-19,2025-02-03,Joined,28,4,21.2
+RQ00247,1,7,Safety Officer,Employee Referral,2025-01-03,2025-02-08,2025-02-24,Joined,14,4,7.7
+RQ00248,1,7,Safety Officer,Employee Referral,2025-01-17,2025-02-02,2025-02-10,Joined,19,5,4.9
+RQ00249,1,7,Safety Steward,Internal Transfer,2025-02-24,2025-03-19,2025-03-29,Joined,38,9,5.1
+RQ00250,1,7,Safety Officer,Internal Transfer,2025-02-03,2025-03-05,2025-03-18,Joined,28,10,4.2
+RQ00251,1,7,Safety Officer,Employee Referral,2025-02-07,2025-02-24,,Offer Dropped,7,1,4.2
+RQ00252,1,7,Safety Officer,Naukri,2025-03-09,2025-04-09,2025-04-23,Joined,15,3,11.9
+RQ00253,1,7,Safety Steward,Naukri,2025-03-08,2025-03-28,2025-04-06,Joined,38,6,15.2
+RQ00254,1,7,Safety Steward,LinkedIn,2025-04-05,2025-05-11,2025-05-27,Joined,32,10,16.5
+RQ00255,1,7,Safety Officer,Employee Referral,2025-04-26,2025-05-04,,Offer Dropped,15,5,6.7
+RQ00256,1,7,Safety Steward,Consultant,2025-04-01,2025-04-10,2025-04-14,Joined,34,10,60.5
+RQ00257,1,7,Safety Steward,Internal Transfer,2025-05-01,2025-05-31,2025-06-14,Joined,29,11,6.7
+RQ00258,1,7,Safety Steward,Naukri,2025-11-12,2025-12-17,2026-01-01,Joined,30,9,16.9
+RQ00259,1,7,Safety Officer,Internal Transfer,2026-05-27,2026-06-18,2026-06-28,Joined,21,3,6.6
+RQ00260,1,7,Safety Officer,LinkedIn,2026-09-06,2026-10-01,2026-10-12,Joined,15,4,20.1
+RQ00261,1,8,Lab Technician,Consultant,2024-04-25,2024-05-23,2024-06-04,Joined,13,2,60.2
+RQ00262,1,8,QA/QC Engineer,Employee Referral,2024-04-14,2024-04-28,2024-05-05,Joined,33,7,4.5
+RQ00263,1,8,QA/QC Engineer,Consultant,2024-04-17,2024-06-10,2024-07-04,Joined,20,3,72.9
+RQ00264,1,8,Lab Technician,Naukri,2024-04-05,2024-05-14,2024-05-31,Joined,18,4,16.8
+RQ00265,1,8,Lab Technician,Employee Referral,2024-04-05,2024-05-28,2024-06-20,Joined,12,2,5.9
+RQ00266,1,8,Lab Technician,Naukri,2024-04-18,2024-05-08,,Offer Dropped,21,5,16.8
+RQ00267,1,8,QA/QC Engineer,LinkedIn,2024-04-05,2024-04-23,2024-05-01,Joined,8,2,12.9
+RQ00268,1,8,QA/QC Engineer,Consultant,2024-06-06,2024-07-20,2024-08-08,Joined,31,5,74.6
+RQ00269,1,8,Lab Technician,Consultant,2024-09-11,2024-11-01,2024-11-24,Joined,36,12,73.3
+RQ00270,1,8,QA/QC Engineer,Consultant,2024-09-04,2024-09-20,2024-09-27,Joined,37,10,49.4
+RQ00271,1,8,QA/QC Engineer,LinkedIn,2024-10-03,2024-12-02,2024-12-29,Joined,29,11,14.2
+RQ00272,1,8,Lab Technician,Employee Referral,2024-11-23,2024-12-11,2024-12-19,Joined,27,5,5.6
+RQ00273,1,8,QA/QC Engineer,Naukri,2024-12-17,2024-12-28,2025-01-03,Joined,26,6,17.8
+RQ00274,1,8,QA/QC Engineer,Employee Referral,2024-12-07,2024-12-12,2024-12-15,Joined,15,3,4.7
+RQ00275,1,8,Lab Technician,Walk-in,2025-01-27,2025-03-20,2025-04-12,Joined,36,11,6.0
+RQ00276,1,8,QA/QC Engineer,Consultant,2025-01-26,2025-02-16,2025-02-25,Joined,19,4,62.0
+RQ00277,1,8,QA/QC Engineer,Internal Transfer,2025-01-10,2025-02-04,2025-02-16,Joined,17,4,4.7
+RQ00278,1,8,Lab Technician,Employee Referral,2025-02-18,2025-03-29,2025-04-15,Joined,21,3,7.7
+RQ00279,1,8,QA/QC Engineer,Naukri,2025-02-09,2025-03-16,2025-03-31,Joined,29,7,15.7
+RQ00280,1,8,QA/QC Engineer,LinkedIn,2025-03-08,2025-04-12,2025-04-27,Joined,10,3,14.8
+RQ00281,1,8,QA/QC Engineer,Consultant,2025-03-12,2025-04-17,2025-05-03,Joined,10,3,49.2
+RQ00282,1,8,QA/QC Engineer,Consultant,2025-03-21,2025-04-03,2025-04-09,Joined,9,2,50.6
+RQ00283,1,8,QA/QC Engineer,Naukri,2025-04-13,2025-05-10,2025-05-22,Joined,28,7,11.1
+RQ00284,1,8,QA/QC Engineer,Employee Referral,2025-04-26,2025-05-07,2025-05-13,Joined,10,2,6.6
+RQ00285,1,8,QA/QC Engineer,Naukri,2025-04-12,2025-05-06,2025-05-17,Joined,32,5,13.3
+RQ00286,1,8,QA/QC Engineer,Employee Referral,2025-04-13,2025-04-19,2025-04-22,Joined,27,7,5.3
+RQ00287,1,8,QA/QC Engineer,Walk-in,2025-05-21,2025-08-01,2025-09-02,Joined,22,7,5.9
+RQ00288,1,8,QA/QC Engineer,Consultant,2025-05-05,2025-05-29,2025-06-09,Joined,37,8,68.2
+RQ00289,1,8,QA/QC Engineer,Employee Referral,2025-06-03,2025-07-11,2025-07-28,Joined,30,6,6.2
+RQ00290,1,8,Lab Technician,LinkedIn,2025-07-20,2025-09-18,2025-10-15,Joined,8,3,18.7
+RQ00291,1,8,Lab Technician,Employee Referral,2025-10-14,2025-11-06,2025-11-16,Joined,14,5,7.4
+RQ00292,1,8,QA/QC Engineer,Consultant,2026-02-20,2026-03-31,2026-04-17,Joined,9,2,61.0
+RQ00293,1,8,QA/QC Engineer,Walk-in,2026-05-08,2026-05-29,2026-06-07,Joined,25,7,6.3
+RQ00294,1,8,Lab Technician,Naukri,2026-06-02,2026-06-25,2026-07-06,Joined,27,8,11.6
+RQ00295,1,8,QA/QC Engineer,Naukri,2026-08-10,2026-09-07,2026-09-20,Joined,7,1,18.1
+RQ00296,1,9,Plumbing Engineer,Naukri,2024-04-03,2024-04-21,2024-04-30,Joined,15,3,17.6
+RQ00297,1,9,Electrical Engineer,Naukri,2024-04-20,2024-05-08,2024-05-17,Joined,23,5,17.1
+RQ00298,1,9,HVAC Engineer,Naukri,2024-04-20,2024-04-29,2024-05-03,Joined,10,3,11.0
+RQ00299,1,9,HVAC Engineer,Naukri,2024-04-16,2024-05-07,2024-05-16,Joined,35,9,15.6
+RQ00300,1,9,Plumbing Engineer,Consultant,2024-04-26,2024-05-19,2024-05-30,Joined,16,4,67.4
+RQ00301,1,9,Electrical Engineer,Employee Referral,2024-04-08,2024-05-31,2024-06-23,Joined,26,9,6.4
+RQ00302,1,9,Electrical Engineer,LinkedIn,2024-04-26,2024-05-18,2024-05-28,Joined,25,9,21.9
+RQ00303,1,9,Plumbing Engineer,Naukri,2024-04-09,2024-05-26,2024-06-16,Joined,23,5,11.9
+RQ00304,1,9,Electrical Engineer,Naukri,2024-04-27,2024-05-11,,Offer Dropped,34,7,11.1
+RQ00305,1,9,Electrical Engineer,Naukri,2024-04-23,2024-05-28,,Offer Dropped,30,9,12.0
+RQ00306,1,9,Electrical Engineer,Employee Referral,2024-04-01,2024-04-24,2024-05-05,Joined,37,8,7.1
+RQ00307,1,9,Plumbing Engineer,Naukri,2024-04-10,2024-04-26,2024-05-03,Joined,15,4,11.5
+RQ00308,1,9,HVAC Engineer,Consultant,2024-04-18,2024-05-08,2024-05-17,Joined,28,9,53.2
+RQ00309,1,9,Plumbing Engineer,Consultant,2024-04-14,2024-05-18,,Offer Dropped,10,2,56.0
+RQ00310,1,9,Plumbing Engineer,Consultant,2024-04-23,2024-04-28,,Offer Dropped,37,8,68.0
+RQ00311,1,9,Electrical Engineer,Consultant,2024-04-16,2024-05-03,2024-05-11,Joined,39,15,72.7
+RQ00312,1,9,HVAC Engineer,LinkedIn,2024-07-17,2024-08-09,2024-08-19,Joined,38,7,21.7
+RQ00313,1,9,Plumbing Engineer,Employee Referral,2024-09-18,2024-10-05,2024-10-13,Joined,23,3,5.8
+RQ00314,1,9,Electrical Engineer,Consultant,2024-09-25,2024-10-17,2024-10-27,Joined,24,5,78.4
+RQ00315,1,9,HVAC Engineer,Employee Referral,2024-10-13,2024-11-14,2024-11-28,Joined,22,4,5.4
+RQ00316,1,9,HVAC Engineer,Naukri,2024-10-13,2024-11-02,2024-11-11,Joined,16,6,10.8
+RQ00317,1,9,Electrical Engineer,Naukri,2024-11-25,2024-12-15,2024-12-24,Joined,22,8,12.4
+RQ00318,1,9,Plumbing Engineer,Consultant,2024-11-05,2024-11-28,2024-12-08,Joined,19,5,60.1
+RQ00319,1,9,Electrical Engineer,Employee Referral,2024-12-01,2024-12-25,2025-01-05,Joined,18,3,6.9
+RQ00320,1,9,Plumbing Engineer,Consultant,2024-12-01,2024-12-31,2025-01-13,Joined,13,2,79.7
+RQ00321,1,9,Electrical Engineer,LinkedIn,2025-01-25,2025-03-09,2025-03-28,Joined,26,3,13.6
+RQ00322,1,9,Plumbing Engineer,Naukri,2025-01-02,2025-01-10,2025-01-14,Joined,9,1,12.1
+RQ00323,1,9,Electrical Engineer,Walk-in,2025-01-01,2025-02-06,2025-02-22,Joined,32,8,5.1
+RQ00324,1,9,HVAC Engineer,Consultant,2025-02-24,2025-03-12,2025-03-20,Joined,33,11,61.1
+RQ00325,1,9,Plumbing Engineer,Employee Referral,2025-02-14,2025-03-18,2025-04-02,Joined,33,9,5.6
+RQ00326,1,9,HVAC Engineer,Employee Referral,2025-02-27,2025-03-15,2025-03-23,Joined,15,3,6.4
+RQ00327,1,9,Plumbing Engineer,Consultant,2025-02-08,2025-03-03,2025-03-13,Joined,8,2,57.3
+RQ00328,1,9,Plumbing Engineer,Consultant,2025-03-21,2025-04-06,2025-04-13,Joined,23,4,64.1
+RQ00329,1,9,Electrical Engineer,Employee Referral,2025-03-26,2025-04-13,2025-04-21,Joined,11,3,6.1
+RQ00330,1,9,Electrical Engineer,Internal Transfer,2025-03-24,2025-04-26,2025-05-11,Joined,27,6,4.6
+RQ00331,1,9,Electrical Engineer,Naukri,2025-03-20,2025-04-14,2025-04-25,Joined,23,7,17.7
+RQ00332,1,9,HVAC Engineer,Consultant,2025-04-27,2025-05-15,2025-05-24,Joined,30,10,61.8
+RQ00333,1,9,Electrical Engineer,Naukri,2025-04-16,2025-05-02,2025-05-09,Joined,27,8,18.1
+RQ00334,1,9,HVAC Engineer,Walk-in,2025-04-02,2025-05-02,2025-05-16,Joined,10,3,4.5
+RQ00335,1,9,Plumbing Engineer,Employee Referral,2025-04-17,2025-05-18,2025-06-01,Joined,13,4,5.7
+RQ00336,1,9,Electrical Engineer,Naukri,2025-05-11,2025-06-15,2025-07-01,Joined,13,2,17.4
+RQ00337,1,9,Plumbing Engineer,Naukri,2025-05-11,2025-05-29,2025-06-06,Joined,8,2,14.5
+RQ00338,1,9,Electrical Engineer,Consultant,2025-05-02,2025-06-24,2025-07-17,Joined,10,2,44.4
+RQ00339,1,9,Plumbing Engineer,Consultant,2025-07-27,2025-08-21,2025-09-02,Joined,8,2,53.2
+RQ00340,1,9,Electrical Engineer,Consultant,2025-08-26,2025-10-05,2025-10-23,Joined,13,2,77.9
+RQ00341,1,9,Electrical Engineer,Consultant,2025-10-22,2025-11-01,2025-11-06,Joined,23,8,80.1
+RQ00342,1,9,Plumbing Engineer,Employee Referral,2025-10-21,2025-10-31,2025-11-05,Joined,20,6,7.4
+RQ00343,1,9,HVAC Engineer,LinkedIn,2025-12-19,2026-01-07,2026-01-16,Joined,26,4,15.4
+RQ00344,1,9,Plumbing Engineer,Internal Transfer,2026-01-10,2026-03-04,2026-03-27,Joined,15,4,6.7
+RQ00345,1,9,Electrical Engineer,Naukri,2026-02-18,2026-04-12,2026-05-06,Joined,8,1,16.3
+RQ00346,1,9,Electrical Engineer,Consultant,2026-03-17,2026-04-08,2026-04-18,Joined,18,5,70.1
+RQ00347,1,9,Electrical Engineer,Consultant,2026-08-10,2026-08-29,2026-09-07,Joined,11,2,65.6
+RQ00348,1,9,Plumbing Engineer,Naukri,2026-10-15,2026-11-02,,Offer Dropped,29,5,16.4
+RQ00349,1,9,Electrical Engineer,Naukri,2026-11-11,,,Open,32,5,10.9
+RQ00350,1,9,Plumbing Engineer,Naukri,2026-11-01,2026-11-17,2026-11-25,Joined,11,3,13.1
+RQ00351,1,9,Plumbing Engineer,LinkedIn,2026-11-25,,,Open,35,12,13.2
+RQ00352,2,1,Site HR Officer,Employee Referral,2024-06-13,2024-07-02,,Offer Dropped,19,4,7.7
+RQ00353,2,1,Site HR Officer,Naukri,2024-06-14,2024-07-19,2024-08-04,Joined,18,4,13.9
+RQ00354,2,1,Site HR Officer,Naukri,2024-12-27,2025-02-20,2025-03-16,Joined,23,4,16.0
+RQ00355,2,1,HR Executive,Naukri,2025-01-01,2025-02-05,2025-02-21,Joined,12,2,14.1
+RQ00356,2,1,HR Executive,Naukri,2025-01-11,2025-01-23,2025-01-29,Joined,39,7,13.0
+RQ00357,2,1,HR Executive,Employee Referral,2025-02-26,2025-03-21,2025-03-31,Joined,25,6,7.1
+RQ00358,2,1,Site HR Officer,Consultant,2025-04-02,2025-04-26,2025-05-07,Joined,19,6,60.6
+RQ00359,2,1,HR Executive,Internal Transfer,2025-04-22,2025-06-10,2025-07-01,Joined,13,4,4.9
+RQ00360,2,1,Site HR Officer,Naukri,2025-07-23,2025-08-10,2025-08-18,Joined,30,10,16.3
+RQ00361,2,1,Site HR Officer,Naukri,2025-10-08,2025-10-31,2025-11-10,Joined,17,2,12.1
+RQ00362,2,1,HR Executive,Consultant,2026-04-16,2026-05-02,2026-05-10,Joined,25,8,52.0
+RQ00363,2,1,Site HR Officer,Naukri,2026-08-27,2026-10-22,2026-11-16,Joined,39,12,10.9
+RQ00364,2,1,HR Executive,Employee Referral,2026-08-13,2026-09-17,2026-10-02,Joined,22,7,4.8
+RQ00365,2,2,Project Engineer,LinkedIn,2024-06-22,2024-08-04,2024-08-23,Joined,34,9,20.5
+RQ00366,2,2,Project Manager,Internal Transfer,2024-06-17,2024-07-21,2024-08-05,Joined,18,6,4.9
+RQ00367,2,2,Project Engineer,Consultant,2024-06-04,2024-06-17,2024-06-23,Joined,11,2,70.1
+RQ00368,2,2,Sr. Project Engineer,Naukri,2024-06-26,2024-07-26,2024-08-09,Joined,14,4,15.3
+RQ00369,2,2,Sr. Project Engineer,Naukri,2024-06-23,2024-07-25,2024-08-09,Joined,18,3,13.5
+RQ00370,2,2,Project Engineer,Consultant,2024-06-09,2024-06-18,2024-06-22,Joined,39,9,49.5
+RQ00371,2,2,Sr. Project Engineer,Employee Referral,2024-06-16,2024-07-14,2024-07-26,Joined,28,10,4.7
+RQ00372,2,2,Sr. Project Engineer,Consultant,2024-07-22,2024-08-28,2024-09-14,Joined,35,8,63.6
+RQ00373,2,2,Project Manager,Consultant,2024-11-27,2024-12-09,,Offer Dropped,32,10,53.6
+RQ00374,2,2,Project Engineer,Employee Referral,2025-02-19,2025-03-19,,Offer Dropped,30,6,4.9
+RQ00375,2,2,Project Manager,Naukri,2025-03-03,2025-03-11,2025-03-15,Joined,13,3,13.8
+RQ00376,2,2,Project Manager,LinkedIn,2025-03-10,2025-04-14,2025-04-29,Joined,28,7,23.3
+RQ00377,2,2,Sr. Project Engineer,Consultant,2025-04-23,2025-05-14,2025-05-23,Joined,32,9,45.2
+RQ00378,2,2,Project Manager,Employee Referral,2025-04-17,2025-05-17,,Offer Dropped,31,11,6.2
+RQ00379,2,2,Project Manager,Naukri,2025-05-21,2025-06-29,2025-07-16,Joined,25,9,17.5
+RQ00380,2,2,Sr. Project Engineer,Naukri,2025-06-10,2025-06-21,2025-06-27,Joined,18,5,16.0
+RQ00381,2,2,Project Manager,Naukri,2025-07-20,2025-08-21,2025-09-04,Joined,11,3,11.4
+RQ00382,2,2,Sr. Project Engineer,Employee Referral,2025-07-04,2025-08-01,2025-08-14,Joined,24,9,6.7
+RQ00383,2,2,Project Manager,Consultant,2025-08-17,2025-08-26,2025-08-30,Joined,36,10,60.2
+RQ00384,2,2,Sr. Project Engineer,Naukri,2025-08-13,2025-08-31,2025-09-09,Joined,13,2,13.2
+RQ00385,2,2,Project Engineer,Walk-in,2025-09-16,2025-10-18,2025-11-01,Joined,11,1,5.6
+RQ00386,2,2,Sr. Project Engineer,Walk-in,2025-09-02,2025-10-26,2025-11-19,Joined,19,4,5.7
+RQ00387,2,2,Project Engineer,Employee Referral,2025-10-03,2025-11-11,2025-11-28,Joined,36,9,4.7
+RQ00388,2,2,Sr. Project Engineer,Naukri,2025-11-18,2025-12-13,2025-12-25,Joined,30,7,13.8
+RQ00389,2,2,Project Manager,Naukri,2025-11-16,2025-12-07,2025-12-17,Joined,14,3,13.0
+RQ00390,2,2,Project Manager,Naukri,2025-12-16,2026-01-15,2026-01-29,Joined,30,10,11.3
+RQ00391,2,2,Project Engineer,Employee Referral,2026-03-02,2026-04-17,2026-05-08,Joined,34,13,5.7
+RQ00392,2,2,Project Engineer,Employee Referral,2026-03-03,2026-04-05,2026-04-20,Joined,12,2,7.0
+RQ00393,2,2,Project Engineer,Naukri,2026-03-12,2026-04-02,2026-04-12,Joined,24,4,16.0
+RQ00394,2,2,Sr. Project Engineer,Naukri,2026-04-01,2026-05-06,2026-05-22,Joined,31,8,9.9
+RQ00395,2,2,Project Engineer,Consultant,2026-04-01,2026-04-15,2026-04-22,Joined,38,6,65.5
+RQ00396,2,2,Project Engineer,Naukri,2026-05-20,2026-06-15,,Offer Dropped,11,2,12.2
+RQ00397,2,2,Sr. Project Engineer,Naukri,2026-07-19,2026-08-28,2026-09-15,Joined,39,12,10.9
+RQ00398,2,3,Site Accountant,Walk-in,2024-06-18,2024-07-14,2024-07-26,Joined,30,4,6.6
+RQ00399,2,3,Billing Engineer,Employee Referral,2024-06-21,2024-07-09,2024-07-17,Joined,27,6,6.4
+RQ00400,2,3,Site Accountant,Internal Transfer,2024-06-09,2024-07-11,2024-07-26,Joined,34,10,5.9
+RQ00401,2,3,Billing Engineer,Naukri,2024-09-19,2024-10-10,2024-10-19,Joined,13,3,13.7
+RQ00402,2,3,Site Accountant,Employee Referral,2024-09-22,2024-10-23,2024-11-06,Joined,18,6,6.0
+RQ00403,2,3,Site Accountant,Naukri,2024-10-05,2024-10-23,,Offer Dropped,32,4,17.8
+RQ00404,2,3,Billing Engineer,Naukri,2024-11-05,2024-11-27,2024-12-07,Joined,30,9,10.0
+RQ00405,2,3,Billing Engineer,Employee Referral,2025-01-16,2025-02-07,2025-02-17,Joined,12,3,6.3
+RQ00406,2,3,Site Accountant,Consultant,2025-05-23,2025-06-18,2025-06-30,Joined,36,5,45.6
+RQ00407,2,3,Billing Engineer,Naukri,2025-07-26,2025-08-07,2025-08-13,Joined,11,2,10.7
+RQ00408,2,3,Billing Engineer,Employee Referral,2025-08-11,2025-09-13,2025-09-28,Joined,26,9,4.7
+RQ00409,2,3,Site Accountant,Internal Transfer,2025-10-06,2025-11-11,2025-11-27,Joined,28,4,4.2
+RQ00410,2,3,Billing Engineer,Walk-in,2025-10-02,2025-10-22,2025-10-31,Joined,27,10,5.3
+RQ00411,2,3,Billing Engineer,Naukri,2025-12-02,2025-12-13,2025-12-18,Joined,15,4,17.4
+RQ00412,2,3,Site Accountant,Internal Transfer,2025-12-01,2025-12-24,,Offer Dropped,13,1,7.7
+RQ00413,2,3,Site Accountant,Employee Referral,2026-01-20,2026-02-14,2026-02-26,Joined,6,1,4.7
+RQ00414,2,3,Billing Engineer,Employee Referral,2026-02-15,2026-02-22,2026-02-26,Joined,38,8,6.7
+RQ00415,2,3,Site Accountant,Walk-in,2026-05-12,2026-05-23,,Offer Dropped,25,9,7.0
+RQ00416,2,3,Billing Engineer,LinkedIn,2026-05-09,2026-06-10,2026-06-25,Joined,35,7,20.0
+RQ00417,2,3,Site Accountant,Naukri,2026-07-09,2026-08-05,,Offer Dropped,31,11,10.2
+RQ00418,2,3,Site Accountant,Consultant,2026-08-26,2026-09-23,,Offer Dropped,30,8,78.7
+RQ00419,2,4,Store Keeper,Consultant,2024-06-17,2024-07-12,2024-07-23,Joined,29,9,73.9
+RQ00420,2,4,Store Keeper,Naukri,2024-06-09,2024-07-11,2024-07-25,Joined,13,4,16.3
+RQ00421,2,4,Store Keeper,Consultant,2024-06-05,2024-06-23,2024-07-01,Joined,10,1,60.2
+RQ00422,2,4,Store Keeper,LinkedIn,2024-06-26,2024-08-06,2024-08-24,Joined,24,4,22.7
+RQ00423,2,4,Purchase Officer,Employee Referral,2024-06-17,2024-07-10,2024-07-20,Joined,19,7,7.8
+RQ00424,2,4,Purchase Officer,LinkedIn,2024-09-25,2024-10-03,2024-10-07,Joined,19,3,17.2
+RQ00425,2,4,Store Keeper,Naukri,2024-12-09,2024-12-25,2025-01-02,Joined,25,7,14.4
+RQ00426,2,4,Purchase Officer,Naukri,2025-03-05,2025-03-15,2025-03-20,Joined,6,2,13.4
+RQ00427,2,4,Purchase Officer,Employee Referral,2025-05-21,2025-07-17,2025-08-11,Joined,7,2,4.4
+RQ00428,2,4,Store Keeper,LinkedIn,2025-06-06,2025-07-06,2025-07-20,Joined,37,6,19.7
+RQ00429,2,4,Purchase Officer,LinkedIn,2025-08-17,2025-09-09,2025-09-19,Joined,14,3,18.1
+RQ00430,2,4,Store Keeper,LinkedIn,2025-09-03,2025-10-01,2025-10-13,Joined,6,1,15.7
+RQ00431,2,4,Store Keeper,LinkedIn,2025-10-06,2025-10-24,,Offer Dropped,36,8,18.7
+RQ00432,2,4,Store Keeper,Employee Referral,2025-10-01,2025-11-02,2025-11-16,Joined,22,3,6.8
+RQ00433,2,4,Store Keeper,Internal Transfer,2025-10-04,2025-11-13,,Offer Dropped,18,6,6.7
+RQ00434,2,4,Purchase Officer,Consultant,2026-01-03,2026-01-30,2026-02-11,Joined,37,9,79.3
+RQ00435,2,4,Store Keeper,Naukri,2026-02-19,2026-03-30,2026-04-16,Joined,24,7,16.0
+RQ00436,2,4,Purchase Officer,Naukri,2026-04-12,2026-05-27,2026-06-16,Joined,29,5,15.6
+RQ00437,2,4,Store Keeper,Naukri,2026-05-08,2026-05-31,2026-06-11,Joined,38,10,12.5
+RQ00438,2,4,Store Keeper,Consultant,2026-08-07,2026-08-26,2026-09-04,Joined,25,5,72.8
+RQ00439,2,4,Purchase Officer,Consultant,2026-10-05,2026-11-06,2026-11-21,Joined,38,8,70.1
+RQ00440,2,5,Site Engineer,Walk-in,2024-06-10,2024-07-05,2024-07-16,Joined,28,6,6.0
+RQ00441,2,5,Site Engineer,Naukri,2024-06-25,2024-08-03,2024-08-21,Joined,15,4,12.0
+RQ00442,2,5,Supervisor,LinkedIn,2024-06-16,2024-07-26,2024-08-13,Joined,7,2,13.0
+RQ00443,2,5,Foreman,Employee Referral,2024-06-19,2024-09-25,,Offer Dropped,10,2,6.7
+RQ00444,2,5,Supervisor,Naukri,2024-06-05,2024-07-08,,Offer Dropped,21,3,15.2
+RQ00445,2,5,Site Engineer,Internal Transfer,2024-06-02,2024-06-18,,Offer Dropped,32,10,4.4
+RQ00446,2,5,Supervisor,Employee Referral,2024-06-09,2024-06-27,2024-07-05,Joined,22,6,7.5
+RQ00447,2,5,Site Engineer,Naukri,2024-06-12,2024-07-09,2024-07-21,Joined,9,3,12.4
+RQ00448,2,5,Foreman,Employee Referral,2024-06-02,2024-07-14,2024-08-02,Joined,23,4,6.4
+RQ00449,2,5,Supervisor,Employee Referral,2024-06-26,2024-07-07,2024-07-12,Joined,34,12,7.4
+RQ00450,2,5,Sr. Site Engineer,Internal Transfer,2024-06-12,2024-07-05,2024-07-15,Joined,16,5,5.6
+RQ00451,2,5,Supervisor,Consultant,2024-06-24,2024-08-15,2024-09-07,Joined,33,4,69.2
+RQ00452,2,5,Supervisor,Naukri,2024-06-12,2024-07-16,2024-07-31,Joined,14,3,11.6
+RQ00453,2,5,Site Engineer,Naukri,2024-06-21,2024-07-03,2024-07-09,Joined,13,3,14.8
+RQ00454,2,5,Foreman,Naukri,2024-06-19,2024-07-19,2024-08-01,Joined,21,6,15.0
+RQ00455,2,5,Sr. Site Engineer,Naukri,2024-06-08,2024-06-26,2024-07-05,Joined,36,6,17.7
+RQ00456,2,5,Site Engineer,Naukri,2024-06-07,2024-07-02,2024-07-13,Joined,22,7,14.1
+RQ00457,2,5,Sr. Site Engineer,Naukri,2024-06-16,2024-06-30,2024-07-06,Joined,34,5,16.4
+RQ00458,2,5,Sr. Site Engineer,Walk-in,2024-06-15,2024-06-28,2024-07-04,Joined,19,4,7.4
+RQ00459,2,5,Supervisor,Internal Transfer,2024-06-13,2024-07-06,2024-07-17,Joined,37,11,7.3
+RQ00460,2,5,Sr. Site Engineer,Walk-in,2024-08-26,2024-09-29,2024-10-14,Joined,22,4,7.6
+RQ00461,2,5,Sr. Site Engineer,LinkedIn,2024-10-11,2024-10-25,2024-11-01,Joined,6,1,23.0
+RQ00462,2,5,Supervisor,Employee Referral,2024-11-23,2024-12-18,2024-12-30,Joined,12,2,6.5
+RQ00463,2,5,Foreman,Naukri,2024-11-18,2025-01-01,2025-01-21,Joined,12,2,15.9
+RQ00464,2,5,Foreman,Employee Referral,2024-12-14,2025-01-13,,Offer Dropped,29,7,6.0
+RQ00465,2,5,Foreman,LinkedIn,2024-12-26,2025-01-29,2025-02-13,Joined,8,3,14.9
+RQ00466,2,5,Sr. Site Engineer,Consultant,2024-12-13,2024-12-22,2024-12-26,Joined,36,12,77.2
+RQ00467,2,5,Site Engineer,Naukri,2025-01-01,2025-01-13,2025-01-19,Joined,25,7,16.1
+RQ00468,2,5,Site Engineer,Walk-in,2025-01-07,2025-01-30,2025-02-09,Joined,35,13,5.7
+RQ00469,2,5,Foreman,Naukri,2025-01-06,2025-02-12,2025-03-01,Joined,24,5,18.0
+RQ00470,2,5,Foreman,Consultant,2025-02-01,2025-02-12,,Offer Dropped,24,9,49.8
+RQ00471,2,5,Foreman,Naukri,2025-02-16,2025-02-27,2025-03-05,Joined,21,3,17.0
+RQ00472,2,5,Site Engineer,Naukri,2025-02-27,2025-03-18,2025-03-27,Joined,32,6,16.1
+RQ00473,2,5,Supervisor,Naukri,2025-03-14,2025-03-23,2025-03-27,Joined,6,1,17.8
+RQ00474,2,5,Sr. Site Engineer,LinkedIn,2025-03-08,2025-04-02,2025-04-14,Joined,33,8,20.4
+RQ00475,2,5,Site Engineer,Consultant,2025-03-11,2025-03-18,2025-03-21,Joined,18,4,69.4
+RQ00476,2,5,Sr. Site Engineer,Consultant,2025-04-10,2025-05-10,2025-05-24,Joined,33,8,64.0
+RQ00477,2,5,Sr. Site Engineer,LinkedIn,2025-04-03,2025-04-13,2025-04-18,Joined,7,1,19.1
+RQ00478,2,5,Site Engineer,Consultant,2025-04-08,2025-05-03,2025-05-14,Joined,36,10,62.8
+RQ00479,2,5,Supervisor,Walk-in,2025-05-09,2025-05-22,2025-05-28,Joined,39,11,5.0
+RQ00480,2,5,Foreman,Naukri,2025-05-11,2025-06-06,2025-06-18,Joined,24,4,13.1
+RQ00481,2,5,Foreman,Consultant,2025-05-23,2025-06-29,,Offer Dropped,38,11,64.7
+RQ00482,2,5,Supervisor,Employee Referral,2025-05-25,2025-06-22,2025-07-04,Joined,36,5,5.6
+RQ00483,2,5,Site Engineer,Employee Referral,2025-05-04,2025-06-03,2025-06-16,Joined,37,13,4.6
+RQ00484,2,5,Site Engineer,Consultant,2025-06-19,2025-07-11,2025-07-21,Joined,17,6,53.0
+RQ00485,2,5,Foreman,Naukri,2025-06-19,2025-06-28,2025-07-02,Joined,26,10,13.4
+RQ00486,2,5,Site Engineer,Internal Transfer,2025-06-18,2025-07-23,2025-08-07,Joined,8,2,6.3
+RQ00487,2,5,Site Engineer,LinkedIn,2025-06-04,2025-06-19,2025-06-26,Joined,20,4,14.1
+RQ00488,2,5,Site Engineer,Consultant,2025-06-25,2025-07-25,2025-08-07,Joined,11,2,77.8
+RQ00489,2,5,Supervisor,Walk-in,2025-06-09,2025-08-03,2025-08-27,Joined,26,6,4.4
+RQ00490,2,5,Sr. Site Engineer,Internal Transfer,2025-07-19,2025-08-30,,Offer Dropped,22,3,5.6
+RQ00491,2,5,Supervisor,LinkedIn,2025-07-04,2025-08-19,2025-09-09,Joined,10,2,20.8
+RQ00492,2,5,Foreman,Consultant,2025-07-21,2025-09-06,2025-09-27,Joined,20,6,79.3
+RQ00493,2,5,Sr. Site Engineer,Naukri,2025-07-17,2025-09-10,2025-10-04,Joined,37,14,15.9
+RQ00494,2,5,Foreman,Naukri,2025-07-05,2025-08-24,2025-09-15,Joined,32,7,13.8
+RQ00495,2,5,Site Engineer,Employee Referral,2025-07-02,2025-07-27,2025-08-07,Joined,26,9,5.5
+RQ00496,2,5,Supervisor,LinkedIn,2025-08-11,2025-09-16,,Offer Dropped,21,5,19.9
+RQ00497,2,5,Foreman,Naukri,2025-08-02,2025-09-29,2025-10-24,Joined,15,3,16.1
+RQ00498,2,5,Foreman,Naukri,2025-08-06,2025-09-12,2025-09-28,Joined,9,3,12.5
+RQ00499,2,5,Site Engineer,Naukri,2025-08-09,2025-09-15,2025-10-01,Joined,7,1,13.4
+RQ00500,2,5,Site Engineer,Consultant,2025-09-24,2025-10-12,2025-10-21,Joined,31,10,64.5
+RQ00501,2,5,Supervisor,Employee Referral,2025-09-18,2025-10-04,,Offer Dropped,33,6,6.7
+RQ00502,2,5,Site Engineer,LinkedIn,2025-09-16,2025-10-22,2025-11-07,Joined,22,6,19.9
+RQ00503,2,5,Supervisor,Consultant,2025-10-06,2025-10-28,,Offer Dropped,23,8,73.4
+RQ00504,2,5,Site Engineer,Naukri,2025-10-25,2025-11-24,2025-12-08,Joined,34,12,11.1
+RQ00505,2,5,Foreman,Walk-in,2025-10-22,2025-12-14,2026-01-07,Joined,11,1,6.9
+RQ00506,2,5,Site Engineer,Naukri,2025-10-27,2025-11-07,2025-11-12,Joined,15,3,15.1
+RQ00507,2,5,Supervisor,Employee Referral,2025-11-11,2025-12-10,2025-12-23,Joined,20,4,7.7
+RQ00508,2,5,Sr. Site Engineer,Consultant,2025-11-05,2025-11-19,2025-11-25,Joined,9,2,69.5
+RQ00509,2,5,Foreman,Consultant,2025-11-12,2025-11-30,2025-12-08,Joined,8,2,49.7
+RQ00510,2,5,Site Engineer,Consultant,2025-11-22,2025-12-24,2026-01-08,Joined,16,5,76.1
+RQ00511,2,5,Foreman,Naukri,2025-12-10,2025-12-24,2025-12-31,Joined,27,6,10.6
+RQ00512,2,5,Sr. Site Engineer,Naukri,2025-12-24,2026-01-04,2026-01-10,Joined,11,3,16.4
+RQ00513,2,5,Sr. Site Engineer,Walk-in,2026-02-06,2026-03-07,2026-03-20,Joined,6,2,7.6
+RQ00514,2,5,Sr. Site Engineer,Naukri,2026-02-12,2026-03-12,2026-03-25,Joined,21,7,10.0
+RQ00515,2,5,Sr. Site Engineer,LinkedIn,2026-03-08,2026-03-21,2026-03-27,Joined,9,1,13.5
+RQ00516,2,5,Supervisor,Walk-in,2026-04-27,2026-05-25,2026-06-07,Joined,13,3,5.6
+RQ00517,2,5,Foreman,Employee Referral,2026-04-02,2026-05-21,2026-06-11,Joined,23,3,5.2
+RQ00518,2,5,Foreman,Naukri,2026-04-12,2026-05-17,2026-06-01,Joined,33,5,11.3
+RQ00519,2,5,Sr. Site Engineer,Internal Transfer,2026-05-19,2026-06-25,2026-07-11,Joined,34,13,5.7
+RQ00520,2,5,Foreman,Walk-in,2026-05-06,2026-06-28,2026-07-22,Joined,10,2,4.2
+RQ00521,2,5,Site Engineer,Consultant,2026-07-24,2026-08-27,2026-09-11,Joined,26,9,54.1
+RQ00522,2,5,Site Engineer,Internal Transfer,2026-08-26,2026-09-22,2026-10-04,Joined,13,3,4.6
+RQ00523,2,5,Site Engineer,Employee Referral,2026-09-20,2026-10-13,2026-10-24,Joined,38,12,5.2
+RQ00524,2,5,Site Engineer,Naukri,2026-10-19,2026-11-27,,Offered,33,12,10.7
+RQ00525,2,6,QS Engineer,Naukri,2024-06-16,2024-08-07,2024-08-30,Joined,6,1,16.0
+RQ00526,2,6,QS Engineer,Consultant,2024-06-21,2024-06-30,2024-07-05,Joined,25,8,48.8
+RQ00527,2,6,Planning Engineer,LinkedIn,2024-06-10,2024-06-26,2024-07-04,Joined,29,10,15.3
+RQ00528,2,6,QS Engineer,Employee Referral,2024-06-07,2024-06-23,2024-06-30,Joined,34,11,6.5
+RQ00529,2,6,Planning Engineer,Internal Transfer,2024-07-14,2024-08-15,2024-08-29,Joined,19,3,6.3
+RQ00530,2,6,QS Engineer,Naukri,2024-11-17,2025-01-07,2025-01-29,Joined,6,0,17.1
+RQ00531,2,6,Planning Engineer,Employee Referral,2025-02-23,2025-03-27,,Offer Dropped,28,11,6.6
+RQ00532,2,6,Planning Engineer,Employee Referral,2025-02-09,2025-03-25,2025-04-14,Joined,35,6,6.8
+RQ00533,2,6,Planning Engineer,Consultant,2025-05-26,2025-07-01,2025-07-17,Joined,27,8,50.7
+RQ00534,2,6,Planning Engineer,Employee Referral,2025-06-26,2025-07-28,2025-08-11,Joined,14,5,6.0
+RQ00535,2,6,Planning Engineer,Naukri,2025-08-25,2025-10-10,2025-10-30,Joined,27,4,12.2
+RQ00536,2,6,Planning Engineer,Naukri,2025-09-15,2025-10-26,2025-11-13,Joined,10,2,15.2
+RQ00537,2,6,Planning Engineer,Internal Transfer,2025-09-09,2025-10-28,2025-11-19,Joined,16,3,6.0
+RQ00538,2,6,QS Engineer,Consultant,2026-02-06,2026-02-24,2026-03-05,Joined,14,2,56.4
+RQ00539,2,6,Planning Engineer,Naukri,2026-02-17,2026-03-14,2026-03-26,Joined,39,13,15.6
+RQ00540,2,6,Planning Engineer,Naukri,2026-05-19,2026-06-13,2026-06-25,Joined,11,3,14.1
+RQ00541,2,6,Planning Engineer,Employee Referral,2026-09-06,2026-10-08,2026-10-23,Joined,11,2,5.4
+RQ00542,2,7,Safety Officer,Naukri,2024-06-15,2024-07-01,2024-07-09,Joined,21,7,15.8
+RQ00543,2,7,Safety Steward,Naukri,2024-06-11,2024-06-23,2024-06-29,Joined,6,2,13.9
+RQ00544,2,7,Safety Steward,LinkedIn,2024-06-02,2024-06-27,2024-07-09,Joined,35,8,14.0
+RQ00545,2,7,Safety Steward,Naukri,2024-06-26,2024-07-17,2024-07-27,Joined,18,3,14.3
+RQ00546,2,7,Safety Steward,Naukri,2024-06-21,2024-07-21,,Offer Dropped,30,5,15.9
+RQ00547,2,7,Safety Officer,LinkedIn,2024-10-22,2024-11-07,2024-11-15,Joined,24,5,15.5
+RQ00548,2,7,Safety Officer,Consultant,2025-01-04,2025-01-18,2025-01-24,Joined,34,8,73.1
+RQ00549,2,7,Safety Officer,Naukri,2025-02-17,2025-03-04,2025-03-11,Joined,8,1,13.6
+RQ00550,2,7,Safety Officer,Naukri,2025-03-19,2025-03-26,2025-03-30,Joined,10,3,11.7
+RQ00551,2,7,Safety Officer,Consultant,2025-03-07,2025-03-21,2025-03-28,Joined,26,6,71.1
+RQ00552,2,7,Safety Officer,Employee Referral,2025-05-24,2025-06-09,2025-06-16,Joined,11,2,4.7
+RQ00553,2,7,Safety Steward,Consultant,2025-06-11,2025-07-12,2025-07-26,Joined,32,11,80.3
+RQ00554,2,7,Safety Steward,Internal Transfer,2025-07-24,2025-08-14,2025-08-24,Joined,24,8,7.4
+RQ00555,2,7,Safety Steward,Consultant,2025-08-03,2025-08-28,2025-09-09,Joined,19,7,45.8
+RQ00556,2,7,Safety Steward,Consultant,2025-10-05,2025-10-28,2025-11-07,Joined,15,2,69.2
+RQ00557,2,7,Safety Officer,Consultant,2026-03-19,2026-04-06,2026-04-15,Joined,33,6,65.6
+RQ00558,2,7,Safety Steward,Naukri,2026-06-05,2026-06-17,2026-06-23,Joined,19,3,13.8
+RQ00559,2,7,Safety Officer,Employee Referral,2026-06-11,2026-07-09,2026-07-22,Joined,9,1,7.0
+RQ00560,2,7,Safety Steward,Naukri,2026-09-24,2026-10-05,2026-10-11,Joined,33,5,14.0
+RQ00561,2,8,QA/QC Engineer,Naukri,2024-06-23,2024-07-29,2024-08-14,Joined,32,7,10.8
+RQ00562,2,8,QA/QC Engineer,Naukri,2024-06-07,2024-06-28,2024-07-07,Joined,8,3,16.4
+RQ00563,2,8,Lab Technician,Internal Transfer,2024-06-19,2024-08-03,2024-08-23,Joined,17,3,5.5
+RQ00564,2,8,QA/QC Engineer,Employee Referral,2024-06-12,2024-07-28,2024-08-17,Joined,38,10,5.0
+RQ00565,2,8,QA/QC Engineer,LinkedIn,2024-06-06,2024-06-24,,Offer Dropped,35,9,17.7
+RQ00566,2,8,Lab Technician,Employee Referral,2024-08-10,2024-10-20,2024-11-20,Joined,24,8,7.7
+RQ00567,2,8,Lab Technician,Naukri,2024-12-04,2024-12-27,2025-01-07,Joined,9,2,13.6
+RQ00568,2,8,QA/QC Engineer,Naukri,2025-01-02,2025-01-27,2025-02-08,Joined,29,7,15.5
+RQ00569,2,8,Lab Technician,Naukri,2025-03-18,2025-04-12,2025-04-24,Joined,27,5,14.0
+RQ00570,2,8,QA/QC Engineer,Walk-in,2025-05-10,2025-06-05,,Offer Dropped,10,1,4.3
+RQ00571,2,8,QA/QC Engineer,Consultant,2025-05-06,2025-05-31,2025-06-12,Joined,37,13,65.6
+RQ00572,2,8,QA/QC Engineer,Internal Transfer,2025-06-18,2025-07-18,2025-07-31,Joined,37,6,5.5
+RQ00573,2,8,Lab Technician,Walk-in,2025-06-02,2025-07-27,2025-08-20,Joined,20,7,5.1
+RQ00574,2,8,Lab Technician,Naukri,2025-07-18,2025-08-15,,Offer Dropped,35,11,10.1
+RQ00575,2,8,QA/QC Engineer,Walk-in,2025-08-23,2025-09-13,2025-09-22,Joined,29,7,6.8
+RQ00576,2,8,Lab Technician,Internal Transfer,2025-09-18,2025-10-20,2025-11-03,Joined,12,4,7.2
+RQ00577,2,8,QA/QC Engineer,Naukri,2025-10-18,2025-11-19,2025-12-03,Joined,8,1,17.4
+RQ00578,2,8,Lab Technician,Naukri,2026-10-13,2026-10-27,2026-11-02,Joined,15,5,15.1
+RQ00579,2,8,QA/QC Engineer,LinkedIn,2026-11-12,,,Open,34,10,16.5
+RQ00580,2,9,HVAC Engineer,Consultant,2024-06-06,2024-06-18,2024-06-24,Joined,29,9,71.0
+RQ00581,2,9,Plumbing Engineer,LinkedIn,2024-06-16,2024-07-25,2024-08-12,Joined,10,2,13.9
+RQ00582,2,9,Plumbing Engineer,Naukri,2024-06-13,2024-07-07,2024-07-18,Joined,26,7,13.4
+RQ00583,2,9,Plumbing Engineer,Consultant,2024-06-25,2024-07-23,2024-08-05,Joined,28,7,57.8
+RQ00584,2,9,HVAC Engineer,Consultant,2024-06-17,2024-08-14,2024-09-08,Joined,11,3,70.6
+RQ00585,2,9,Plumbing Engineer,Naukri,2024-06-26,2024-08-04,2024-08-22,Joined,30,7,14.0
+RQ00586,2,9,HVAC Engineer,Employee Referral,2024-06-27,2024-07-31,2024-08-15,Joined,10,3,7.3
+RQ00587,2,9,HVAC Engineer,Internal Transfer,2024-06-17,2024-06-26,2024-07-01,Joined,26,5,6.4
+RQ00588,2,9,HVAC Engineer,Naukri,2024-06-26,2024-07-19,2024-07-29,Joined,6,1,10.0
+RQ00589,2,9,HVAC Engineer,Employee Referral,2024-06-12,2024-07-07,2024-07-19,Joined,29,11,5.0
+RQ00590,2,9,HVAC Engineer,Consultant,2024-06-12,2024-07-03,2024-07-13,Joined,15,3,47.6
+RQ00591,2,9,Electrical Engineer,Employee Referral,2024-10-02,2024-10-07,2024-10-10,Joined,37,13,6.6
+RQ00592,2,9,Electrical Engineer,Employee Referral,2024-12-09,2024-12-18,2024-12-22,Joined,30,5,6.6
+RQ00593,2,9,HVAC Engineer,Walk-in,2025-01-08,2025-01-17,2025-01-22,Joined,11,1,5.7
+RQ00594,2,9,Plumbing Engineer,Employee Referral,2025-02-21,2025-03-04,2025-03-09,Joined,22,6,6.9
+RQ00595,2,9,HVAC Engineer,Employee Referral,2025-03-04,2025-04-01,2025-04-14,Joined,15,3,5.3
+RQ00596,2,9,HVAC Engineer,Employee Referral,2025-03-16,2025-03-30,2025-04-06,Joined,16,2,7.2
+RQ00597,2,9,HVAC Engineer,LinkedIn,2025-04-07,2025-05-28,2025-06-19,Joined,14,2,20.6
+RQ00598,2,9,Plumbing Engineer,Internal Transfer,2025-04-03,2025-06-25,2025-07-31,Joined,10,2,5.4
+RQ00599,2,9,Plumbing Engineer,Internal Transfer,2025-05-27,2025-06-19,2025-06-29,Joined,34,11,6.3
+RQ00600,2,9,Plumbing Engineer,Walk-in,2025-05-02,2025-07-08,2025-08-06,Joined,13,4,7.7
+RQ00601,2,9,HVAC Engineer,Employee Referral,2025-05-01,2025-05-27,2025-06-08,Joined,16,3,6.4
+RQ00602,2,9,Electrical Engineer,Employee Referral,2025-06-13,2025-07-01,2025-07-10,Joined,12,3,7.4
+RQ00603,2,9,Electrical Engineer,Employee Referral,2025-06-08,2025-09-14,2025-10-26,Joined,19,3,6.8
+RQ00604,2,9,Electrical Engineer,Employee Referral,2025-06-23,2025-07-25,2025-08-08,Joined,14,4,7.5
+RQ00605,2,9,HVAC Engineer,LinkedIn,2025-07-01,2025-07-18,2025-07-26,Joined,7,2,17.7
+RQ00606,2,9,HVAC Engineer,Naukri,2025-07-26,2025-07-31,2025-08-03,Joined,8,2,10.5
+RQ00607,2,9,HVAC Engineer,Walk-in,2025-07-26,2025-08-12,2025-08-20,Joined,19,3,7.6
+RQ00608,2,9,Electrical Engineer,LinkedIn,2025-08-11,2025-08-20,2025-08-24,Joined,20,5,21.7
+RQ00609,2,9,Electrical Engineer,Employee Referral,2025-08-16,2025-09-07,2025-09-17,Joined,37,10,4.8
+RQ00610,2,9,Electrical Engineer,Internal Transfer,2025-08-07,2025-09-04,2025-09-16,Joined,10,3,5.2
+RQ00611,2,9,HVAC Engineer,Employee Referral,2025-09-09,2025-10-11,,Offer Dropped,29,8,6.4
+RQ00612,2,9,Plumbing Engineer,Naukri,2025-09-02,2025-09-27,2025-10-08,Joined,11,2,14.4
+RQ00613,2,9,Electrical Engineer,Naukri,2025-10-05,2025-11-09,2025-11-24,Joined,7,1,16.8
+RQ00614,2,9,HVAC Engineer,Consultant,2025-10-16,2025-11-08,2025-11-19,Joined,29,9,68.9
+RQ00615,2,9,Electrical Engineer,Consultant,2025-11-22,2026-01-04,2026-01-23,Joined,39,11,62.5
+RQ00616,2,9,Plumbing Engineer,Consultant,2025-12-13,2026-01-14,2026-01-28,Joined,13,2,69.3
+RQ00617,2,9,HVAC Engineer,Naukri,2026-01-16,2026-03-13,2026-04-06,Joined,39,10,17.6
+RQ00618,2,9,Electrical Engineer,Employee Referral,2026-01-12,2026-02-04,2026-02-15,Joined,14,2,6.5
+RQ00619,2,9,Electrical Engineer,LinkedIn,2026-02-04,2026-02-24,2026-03-05,Joined,13,4,19.8
+RQ00620,2,9,Electrical Engineer,Employee Referral,2026-03-22,2026-04-09,2026-04-18,Joined,30,9,6.5
+RQ00621,2,9,HVAC Engineer,LinkedIn,2026-07-22,2026-08-12,,Offer Dropped,19,5,14.8
+RQ00622,2,9,Plumbing Engineer,Consultant,2026-07-01,2026-07-21,2026-07-30,Joined,14,5,61.9
+RQ00623,2,9,Electrical Engineer,LinkedIn,2026-11-25,,,Open,15,4,15.8
+RQ00624,3,1,HR Executive,Naukri,2024-09-26,2024-10-24,2024-11-06,Joined,18,6,11.9
+RQ00625,3,1,HR Executive,Consultant,2024-09-17,2024-10-08,2024-10-17,Joined,33,9,79.6
+RQ00626,3,1,HR Executive,Naukri,2024-10-05,2024-10-26,2024-11-04,Joined,39,11,14.5
+RQ00627,3,1,Site HR Officer,Consultant,2025-04-08,2025-05-01,2025-05-11,Joined,39,9,80.6
+RQ00628,3,1,Site HR Officer,Internal Transfer,2025-09-27,2025-10-25,2025-11-07,Joined,11,3,4.5
+RQ00629,3,1,Site HR Officer,Internal Transfer,2025-11-17,2025-11-24,2025-11-27,Joined,9,1,6.3
+RQ00630,3,1,HR Executive,LinkedIn,2026-02-18,2026-02-26,2026-03-02,Joined,10,3,14.5
+RQ00631,3,1,Site HR Officer,Naukri,2026-03-09,2026-03-25,,Offer Dropped,16,2,14.6
+RQ00632,3,1,Site HR Officer,Employee Referral,2026-03-14,2026-03-28,2026-04-04,Joined,19,5,7.7
+RQ00633,3,1,Site HR Officer,Naukri,2026-05-13,2026-05-22,2026-05-27,Joined,35,9,14.2
+RQ00634,3,2,Sr. Project Engineer,Consultant,2024-09-26,2024-10-10,,Offer Dropped,29,8,62.8
+RQ00635,3,2,Project Manager,Consultant,2024-09-14,2024-10-05,2024-10-14,Joined,28,8,52.5
+RQ00636,3,2,Sr. Project Engineer,LinkedIn,2024-09-18,2024-10-06,2024-10-14,Joined,6,1,20.4
+RQ00637,3,2,Sr. Project Engineer,Consultant,2024-09-21,2024-10-09,2024-10-18,Joined,7,2,45.8
+RQ00638,3,2,Project Engineer,Naukri,2024-09-02,2024-10-14,2024-11-02,Joined,6,1,16.3
+RQ00639,3,2,Project Manager,LinkedIn,2024-09-27,2024-10-25,2024-11-06,Joined,10,2,14.6
+RQ00640,3,2,Project Engineer,Employee Referral,2024-09-14,2024-10-14,2024-10-27,Joined,31,10,5.6
+RQ00641,3,2,Project Engineer,Internal Transfer,2024-09-23,2024-10-14,2024-10-24,Joined,12,4,6.7
+RQ00642,3,2,Project Engineer,Consultant,2024-09-10,2024-11-19,2024-12-19,Joined,10,1,65.5
+RQ00643,3,2,Project Manager,Naukri,2024-09-25,2024-10-26,2024-11-09,Joined,30,9,11.7
+RQ00644,3,2,Sr. Project Engineer,LinkedIn,2024-11-22,2024-12-01,2024-12-05,Joined,17,2,18.8
+RQ00645,3,2,Project Manager,LinkedIn,2024-12-22,2025-01-09,2025-01-18,Joined,16,4,17.2
+RQ00646,3,2,Project Manager,LinkedIn,2025-03-24,2025-04-05,2025-04-11,Joined,6,2,17.2
+RQ00647,3,2,Project Manager,LinkedIn,2025-05-18,2025-06-08,,Offer Dropped,18,7,23.4
+RQ00648,3,2,Project Manager,Walk-in,2025-05-20,2025-06-03,2025-06-09,Joined,23,6,5.6
+RQ00649,3,2,Project Engineer,Consultant,2025-06-05,2025-07-06,2025-07-20,Joined,26,10,54.2
+RQ00650,3,2,Project Engineer,Naukri,2025-07-01,2025-08-20,,Offer Dropped,6,1,11.4
+RQ00651,3,2,Project Engineer,Employee Referral,2025-08-25,2025-10-03,2025-10-20,Joined,24,3,4.6
+RQ00652,3,2,Project Manager,Internal Transfer,2025-08-06,2025-08-25,2025-09-03,Joined,20,7,7.0
+RQ00653,3,2,Sr. Project Engineer,Employee Referral,2025-09-16,2025-09-27,,Offer Dropped,33,7,4.5
+RQ00654,3,2,Sr. Project Engineer,LinkedIn,2025-10-14,2025-11-21,2025-12-08,Joined,16,5,15.2
+RQ00655,3,2,Project Manager,Consultant,2025-10-08,2025-10-27,2025-11-05,Joined,14,2,46.3
+RQ00656,3,2,Sr. Project Engineer,Consultant,2025-10-27,2025-11-15,2025-11-24,Joined,15,4,57.7
+RQ00657,3,2,Sr. Project Engineer,LinkedIn,2025-11-27,2025-12-25,2026-01-07,Joined,27,4,22.9
+RQ00658,3,2,Sr. Project Engineer,Naukri,2025-12-23,2025-12-31,2026-01-04,Joined,7,1,11.9
+RQ00659,3,2,Project Engineer,Naukri,2025-12-14,2026-02-16,2026-03-16,Joined,36,7,15.3
+RQ00660,3,2,Project Manager,Consultant,2025-12-15,2026-01-21,2026-02-06,Joined,8,2,72.3
+RQ00661,3,2,Project Manager,Consultant,2026-01-12,2026-01-30,2026-02-07,Joined,10,3,51.7
+RQ00662,3,2,Project Manager,Consultant,2026-02-14,2026-03-28,2026-04-15,Joined,28,5,47.9
+RQ00663,3,2,Project Engineer,Naukri,2026-02-08,2026-03-15,,Offer Dropped,7,1,13.2
+RQ00664,3,2,Project Engineer,LinkedIn,2026-04-08,2026-04-20,2026-04-26,Joined,12,3,20.9
+RQ00665,3,2,Sr. Project Engineer,Employee Referral,2026-04-22,2026-05-15,2026-05-25,Joined,16,2,4.2
+RQ00666,3,2,Sr. Project Engineer,Employee Referral,2026-06-05,2026-06-27,2026-07-07,Joined,20,5,6.1
+RQ00667,3,2,Sr. Project Engineer,Naukri,2026-06-08,2026-07-17,2026-08-03,Joined,33,6,13.8
+RQ00668,3,2,Project Engineer,LinkedIn,2026-06-01,2026-07-18,2026-08-08,Joined,36,11,14.9
+RQ00669,3,2,Project Manager,Naukri,2026-08-11,2026-09-01,2026-09-11,Joined,18,3,10.6
+RQ00670,3,2,Project Engineer,Employee Referral,2026-09-05,2026-09-28,2026-10-08,Joined,15,5,4.4
+RQ00671,3,3,Billing Engineer,Naukri,2024-09-03,2024-10-02,2024-10-15,Joined,37,8,16.8
+RQ00672,3,3,Site Accountant,Walk-in,2024-09-06,2024-10-06,2024-10-19,Joined,29,9,5.4
+RQ00673,3,3,Site Accountant,Walk-in,2024-09-10,2024-09-15,,Offer Dropped,13,3,6.0
+RQ00674,3,3,Billing Engineer,Naukri,2024-09-25,2024-10-14,2024-10-23,Joined,24,8,15.6
+RQ00675,3,3,Billing Engineer,Naukri,2024-09-09,2024-09-20,2024-09-26,Joined,37,12,14.4
+RQ00676,3,3,Site Accountant,LinkedIn,2024-10-17,2024-11-29,2024-12-18,Joined,13,3,15.9
+RQ00677,3,3,Billing Engineer,Consultant,2025-02-18,2025-03-20,2025-04-03,Joined,24,3,72.9
+RQ00678,3,3,Site Accountant,Employee Referral,2025-05-18,2025-06-17,2025-07-01,Joined,10,2,7.0
+RQ00679,3,3,Billing Engineer,Consultant,2025-07-16,2025-08-05,2025-08-14,Joined,32,9,63.8
+RQ00680,3,3,Site Accountant,Internal Transfer,2025-08-07,2025-08-21,2025-08-27,Joined,27,9,4.7
+RQ00681,3,3,Billing Engineer,Employee Referral,2025-10-07,2025-10-30,,Offer Dropped,21,5,6.4
+RQ00682,3,3,Site Accountant,Employee Referral,2025-11-01,2025-12-07,2025-12-23,Joined,25,7,4.6
+RQ00683,3,3,Billing Engineer,Naukri,2026-01-22,2026-02-10,2026-02-19,Joined,10,3,16.8
+RQ00684,3,3,Site Accountant,LinkedIn,2026-01-17,2026-03-08,2026-03-30,Joined,22,5,14.1
+RQ00685,3,3,Site Accountant,Naukri,2026-03-01,2026-03-06,2026-03-09,Joined,16,3,10.1
+RQ00686,3,3,Site Accountant,Naukri,2026-07-20,2026-07-27,,Offer Dropped,9,3,10.7
+RQ00687,3,3,Billing Engineer,Naukri,2026-09-15,2026-10-13,2026-10-26,Joined,30,5,17.6
+RQ00688,3,3,Billing Engineer,Consultant,2026-11-06,2026-11-28,,Offered,28,10,76.8
+RQ00689,3,4,Purchase Officer,Employee Referral,2024-09-20,2024-10-15,2024-10-27,Joined,23,5,5.9
+RQ00690,3,4,Purchase Officer,Consultant,2024-09-18,2024-10-18,2024-10-31,Joined,22,3,69.1
+RQ00691,3,4,Store Keeper,LinkedIn,2024-09-22,2024-10-06,2024-10-12,Joined,20,7,22.1
+RQ00692,3,4,Store Keeper,Employee Referral,2024-09-20,2024-10-08,2024-10-16,Joined,27,6,7.7
+RQ00693,3,4,Purchase Officer,Naukri,2024-09-05,2024-09-23,2024-10-01,Joined,13,2,16.1
+RQ00694,3,4,Store Keeper,Naukri,2025-03-22,2025-04-18,2025-04-30,Joined,24,8,11.2
+RQ00695,3,4,Store Keeper,Consultant,2025-06-05,2025-06-11,,Offer Dropped,11,2,52.1
+RQ00696,3,4,Store Keeper,LinkedIn,2025-07-27,2025-08-21,2025-09-02,Joined,11,4,16.5
+RQ00697,3,4,Purchase Officer,Naukri,2025-07-10,2025-08-25,,Offer Dropped,18,6,14.4
+RQ00698,3,4,Purchase Officer,Naukri,2025-08-12,2025-09-25,,Offer Dropped,7,1,12.3
+RQ00699,3,4,Purchase Officer,Naukri,2025-09-04,2025-09-25,2025-10-04,Joined,38,13,14.5
+RQ00700,3,4,Store Keeper,LinkedIn,2025-10-14,2025-11-04,,Offer Dropped,18,4,14.1
+RQ00701,3,4,Purchase Officer,Naukri,2025-11-06,2025-12-04,2025-12-17,Joined,37,13,10.2
+RQ00702,3,4,Purchase Officer,Employee Referral,2025-12-13,2026-02-07,2026-03-03,Joined,20,6,4.7
+RQ00703,3,4,Store Keeper,Naukri,2026-02-14,2026-03-17,2026-03-31,Joined,24,4,14.0
+RQ00704,3,4,Purchase Officer,Walk-in,2026-03-25,2026-04-03,2026-04-07,Joined,19,6,5.2
+RQ00705,3,4,Store Keeper,Naukri,2026-04-09,2026-04-26,,Offer Dropped,26,6,11.8
+RQ00706,3,4,Purchase Officer,Naukri,2026-06-16,2026-06-23,2026-06-26,Joined,19,6,15.1
+RQ00707,3,4,Purchase Officer,Employee Referral,2026-07-25,2026-08-31,2026-09-17,Joined,32,6,5.1
+RQ00708,3,5,Supervisor,Consultant,2024-09-14,2024-09-26,,Offer Dropped,7,2,70.1
+RQ00709,3,5,Supervisor,Consultant,2024-09-17,2024-10-15,2024-10-27,Joined,28,4,56.8
+RQ00710,3,5,Foreman,Employee Referral,2024-09-02,2024-09-25,2024-10-06,Joined,36,7,7.2
+RQ00711,3,5,Site Engineer,Employee Referral,2024-09-02,2024-09-21,,Offer Dropped,12,2,5.3
+RQ00712,3,5,Foreman,LinkedIn,2024-09-07,2024-10-12,,Offer Dropped,27,9,23.2
+RQ00713,3,5,Site Engineer,Naukri,2024-09-21,2024-10-02,2024-10-07,Joined,36,8,17.5
+RQ00714,3,5,Sr. Site Engineer,LinkedIn,2024-09-12,2024-09-28,2024-10-06,Joined,34,8,17.7
+RQ00715,3,5,Foreman,LinkedIn,2024-09-07,2024-11-04,2024-11-29,Joined,15,3,14.6
+RQ00716,3,5,Foreman,Naukri,2024-09-17,2024-10-28,,Offer Dropped,34,10,16.9
+RQ00717,3,5,Site Engineer,Internal Transfer,2024-09-22,2024-10-06,2024-10-13,Joined,20,5,4.7
+RQ00718,3,5,Site Engineer,Naukri,2024-09-25,2024-10-18,2024-10-28,Joined,33,10,16.0
+RQ00719,3,5,Sr. Site Engineer,Consultant,2024-09-24,2024-09-29,2024-10-02,Joined,20,5,75.7
+RQ00720,3,5,Site Engineer,Consultant,2024-09-17,2024-10-11,2024-10-22,Joined,12,1,61.6
+RQ00721,3,5,Site Engineer,Internal Transfer,2024-09-17,2024-11-06,2024-11-28,Joined,25,9,5.7
+RQ00722,3,5,Site Engineer,LinkedIn,2024-09-14,2024-10-08,2024-10-19,Joined,17,2,15.1
+RQ00723,3,5,Supervisor,Employee Referral,2024-09-11,2024-10-02,2024-10-11,Joined,12,1,4.9
+RQ00724,3,5,Foreman,Walk-in,2024-09-16,2024-09-29,2024-10-05,Joined,22,3,7.6
+RQ00725,3,5,Sr. Site Engineer,LinkedIn,2024-09-02,2024-09-20,2024-09-28,Joined,19,4,17.9
+RQ00726,3,5,Sr. Site Engineer,Consultant,2024-09-23,2024-10-08,2024-10-15,Joined,31,9,68.5
+RQ00727,3,5,Supervisor,LinkedIn,2024-09-25,2024-10-13,2024-10-22,Joined,30,6,21.2
+RQ00728,3,5,Site Engineer,Employee Referral,2024-09-03,2024-10-14,2024-11-01,Joined,33,5,5.1
+RQ00729,3,5,Supervisor,LinkedIn,2024-09-08,2024-09-20,2024-09-26,Joined,30,9,19.2
+RQ00730,3,5,Supervisor,Naukri,2024-09-01,2024-09-18,2024-09-26,Joined,9,2,11.0
+RQ00731,3,5,Supervisor,Consultant,2024-09-26,2024-11-02,2024-11-18,Joined,12,3,45.4
+RQ00732,3,5,Site Engineer,Employee Referral,2024-09-18,2024-10-09,2024-10-19,Joined,37,10,6.3
+RQ00733,3,5,Sr. Site Engineer,Naukri,2024-09-01,2024-09-18,2024-09-26,Joined,13,3,10.0
+RQ00734,3,5,Sr. Site Engineer,Naukri,2024-09-08,2024-09-29,2024-10-09,Joined,39,6,9.9
+RQ00735,3,5,Sr. Site Engineer,Employee Referral,2024-10-18,2024-11-08,2024-11-18,Joined,12,4,5.7
+RQ00736,3,5,Foreman,Consultant,2024-11-04,2024-11-22,2024-11-30,Joined,23,4,77.4
+RQ00737,3,5,Supervisor,Employee Referral,2024-12-02,2024-12-15,2024-12-21,Joined,16,5,4.5
+RQ00738,3,5,Foreman,Walk-in,2025-03-01,2025-03-22,2025-03-31,Joined,25,7,4.8
+RQ00739,3,5,Supervisor,Internal Transfer,2025-04-21,2025-05-19,2025-06-01,Joined,27,9,5.6
+RQ00740,3,5,Foreman,Employee Referral,2025-05-07,2025-05-30,2025-06-09,Joined,6,2,5.6
+RQ00741,3,5,Site Engineer,Employee Referral,2025-05-25,2025-06-19,2025-07-01,Joined,8,1,7.1
+RQ00742,3,5,Supervisor,Consultant,2025-06-27,2025-07-19,2025-07-29,Joined,14,2,60.1
+RQ00743,3,5,Site Engineer,Employee Referral,2025-06-08,2025-06-26,2025-07-05,Joined,38,11,7.0
+RQ00744,3,5,Foreman,Employee Referral,2025-06-19,2025-07-22,2025-08-06,Joined,34,11,6.3
+RQ00745,3,5,Site Engineer,LinkedIn,2025-07-10,2025-08-07,2025-08-20,Joined,6,2,14.5
+RQ00746,3,5,Foreman,Naukri,2025-07-12,2025-07-31,2025-08-09,Joined,15,5,10.0
+RQ00747,3,5,Site Engineer,Walk-in,2025-07-20,2025-08-03,2025-08-09,Joined,22,6,6.7
+RQ00748,3,5,Supervisor,Employee Referral,2025-08-03,2025-08-21,2025-08-29,Joined,11,3,6.1
+RQ00749,3,5,Supervisor,Walk-in,2025-08-11,2025-08-22,2025-08-28,Joined,38,13,6.3
+RQ00750,3,5,Site Engineer,Employee Referral,2025-08-07,2025-08-25,2025-09-03,Joined,12,4,4.3
+RQ00751,3,5,Site Engineer,LinkedIn,2025-09-15,2025-09-29,2025-10-05,Joined,8,1,19.4
+RQ00752,3,5,Foreman,Employee Referral,2025-09-22,2025-10-26,2025-11-10,Joined,15,4,6.1
+RQ00753,3,5,Sr. Site Engineer,Employee Referral,2025-09-17,2025-10-21,2025-11-05,Joined,20,4,4.5
+RQ00754,3,5,Sr. Site Engineer,LinkedIn,2025-09-12,2025-10-10,2025-10-22,Joined,11,3,19.2
+RQ00755,3,5,Sr. Site Engineer,Naukri,2025-09-04,2025-09-19,2025-09-26,Joined,39,10,16.5
+RQ00756,3,5,Foreman,Employee Referral,2025-10-17,2025-11-02,2025-11-09,Joined,20,7,7.0
+RQ00757,3,5,Foreman,Naukri,2025-10-23,2025-10-29,2025-11-01,Joined,20,4,11.4
+RQ00758,3,5,Sr. Site Engineer,Walk-in,2025-10-21,2025-11-11,2025-11-20,Joined,13,4,7.7
+RQ00759,3,5,Foreman,Employee Referral,2025-10-01,2025-11-01,2025-11-15,Joined,32,10,5.1
+RQ00760,3,5,Sr. Site Engineer,Naukri,2025-10-14,2025-12-08,2026-01-01,Joined,38,15,15.1
+RQ00761,3,5,Supervisor,Walk-in,2025-11-19,2025-12-19,2026-01-01,Joined,38,13,7.7
+RQ00762,3,5,Sr. Site Engineer,Consultant,2025-11-23,2025-12-26,2026-01-10,Joined,17,3,70.4
+RQ00763,3,5,Foreman,LinkedIn,2025-11-09,2025-12-03,2025-12-14,Joined,21,7,17.5
+RQ00764,3,5,Foreman,Employee Referral,2025-11-19,2025-12-10,2025-12-19,Joined,13,2,6.4
+RQ00765,3,5,Supervisor,Naukri,2025-11-15,2025-11-26,2025-12-02,Joined,16,3,16.2
+RQ00766,3,5,Site Engineer,Internal Transfer,2025-11-22,2026-01-01,2026-01-19,Joined,26,6,6.0
+RQ00767,3,5,Supervisor,Walk-in,2025-12-06,2025-12-20,2025-12-27,Joined,34,9,6.4
+RQ00768,3,5,Site Engineer,Walk-in,2025-12-04,2025-12-18,2025-12-24,Joined,15,4,4.9
+RQ00769,3,5,Site Engineer,Internal Transfer,2025-12-01,2026-01-12,2026-01-31,Joined,25,6,6.0
+RQ00770,3,5,Foreman,Naukri,2025-12-23,2026-01-24,2026-02-07,Joined,27,4,14.5
+RQ00771,3,5,Supervisor,Naukri,2025-12-01,2025-12-18,2025-12-26,Joined,11,3,14.9
+RQ00772,3,5,Supervisor,LinkedIn,2025-12-27,2026-01-22,,Offer Dropped,16,6,15.4
+RQ00773,3,5,Supervisor,Employee Referral,2025-12-13,2025-12-31,2026-01-08,Joined,21,7,4.3
+RQ00774,3,5,Foreman,LinkedIn,2025-12-26,2026-01-13,2026-01-22,Joined,16,4,14.3
+RQ00775,3,5,Supervisor,Naukri,2026-01-27,2026-02-21,2026-03-04,Joined,29,11,17.4
+RQ00776,3,5,Supervisor,Naukri,2026-01-14,2026-01-28,2026-02-03,Joined,7,1,11.9
+RQ00777,3,5,Site Engineer,LinkedIn,2026-01-14,2026-02-26,2026-03-17,Joined,20,5,14.2
+RQ00778,3,5,Sr. Site Engineer,Naukri,2026-01-12,2026-02-04,2026-02-15,Joined,12,3,15.0
+RQ00779,3,5,Site Engineer,Naukri,2026-01-17,2026-02-25,2026-03-15,Joined,14,2,11.3
+RQ00780,3,5,Site Engineer,Walk-in,2026-01-04,2026-01-14,2026-01-19,Joined,10,2,4.9
+RQ00781,3,5,Supervisor,Naukri,2026-02-02,2026-02-12,2026-02-17,Joined,9,2,12.3
+RQ00782,3,5,Sr. Site Engineer,Naukri,2026-02-16,2026-03-04,2026-03-12,Joined,30,9,10.7
+RQ00783,3,5,Foreman,LinkedIn,2026-02-17,2026-03-05,2026-03-13,Joined,8,1,14.6
+RQ00784,3,5,Supervisor,Employee Referral,2026-02-26,2026-03-16,2026-03-24,Joined,16,4,5.8
+RQ00785,3,5,Site Engineer,Naukri,2026-02-02,2026-03-04,2026-03-18,Joined,31,7,15.8
+RQ00786,3,5,Foreman,LinkedIn,2026-03-03,2026-03-21,2026-03-30,Joined,32,6,22.4
+RQ00787,3,5,Site Engineer,Naukri,2026-03-19,2026-04-14,2026-04-26,Joined,30,9,15.9
+RQ00788,3,5,Supervisor,Walk-in,2026-03-12,2026-03-30,2026-04-08,Joined,33,9,5.6
+RQ00789,3,5,Site Engineer,Consultant,2026-04-09,2026-04-27,,Offer Dropped,13,5,60.3
+RQ00790,3,5,Sr. Site Engineer,Internal Transfer,2026-06-19,2026-07-24,2026-08-09,Joined,12,4,4.6
+RQ00791,3,5,Site Engineer,LinkedIn,2026-07-02,2026-07-25,2026-08-04,Joined,23,8,17.6
+RQ00792,3,5,Site Engineer,Consultant,2026-07-07,2026-08-17,2026-09-04,Joined,21,3,49.4
+RQ00793,3,5,Supervisor,Employee Referral,2026-07-15,2026-07-22,,Offer Dropped,16,2,7.1
+RQ00794,3,5,Supervisor,Walk-in,2026-07-19,2026-08-18,2026-08-31,Joined,38,14,7.7
+RQ00795,3,5,Sr. Site Engineer,Naukri,2026-08-22,2026-09-05,2026-09-12,Joined,33,7,11.3
+RQ00796,3,5,Sr. Site Engineer,Naukri,2026-09-10,2026-10-08,2026-10-21,Joined,35,6,16.4
+RQ00797,3,5,Foreman,Employee Referral,2026-09-17,2026-10-19,2026-11-03,Joined,26,6,7.6
+RQ00798,3,5,Site Engineer,Internal Transfer,2026-09-13,2026-10-24,2026-11-11,Joined,14,3,7.6
+RQ00799,3,5,Sr. Site Engineer,Internal Transfer,2026-11-05,,,Open,22,6,4.7
+RQ00800,3,5,Supervisor,Employee Referral,2026-11-19,,,Open,6,2,7.5
+RQ00801,3,5,Sr. Site Engineer,Consultant,2026-11-27,,,Open,19,5,56.0
+RQ00802,3,5,Site Engineer,Naukri,2026-11-15,,,Open,36,6,18.2
+RQ00803,3,6,Planning Engineer,Consultant,2024-09-11,2024-11-01,2024-11-24,Joined,36,12,56.4
+RQ00804,3,6,Planning Engineer,LinkedIn,2024-09-23,2024-10-13,2024-10-22,Joined,25,9,23.1
+RQ00805,3,6,Planning Engineer,Naukri,2024-09-22,2024-10-23,2024-11-06,Joined,31,9,17.0
+RQ00806,3,6,QS Engineer,Consultant,2024-09-24,2024-10-26,2024-11-09,Joined,29,7,48.5
+RQ00807,3,6,QS Engineer,Employee Referral,2024-09-23,2024-10-23,2024-11-05,Joined,29,9,4.3
+RQ00808,3,6,QS Engineer,Walk-in,2024-10-07,2024-10-29,2024-11-08,Joined,35,12,7.5
+RQ00809,3,6,QS Engineer,Naukri,2025-02-01,2025-03-25,2025-04-17,Joined,31,7,11.9
+RQ00810,3,6,Planning Engineer,Naukri,2025-02-13,2025-04-07,2025-04-30,Joined,19,6,11.6
+RQ00811,3,6,Planning Engineer,Consultant,2025-04-02,2025-04-12,2025-04-17,Joined,20,7,59.5
+RQ00812,3,6,QS Engineer,Internal Transfer,2025-06-10,2025-08-07,2025-09-02,Joined,27,6,4.5
+RQ00813,3,6,Planning Engineer,Consultant,2025-08-19,2025-09-17,2025-09-30,Joined,31,12,70.6
+RQ00814,3,6,QS Engineer,Walk-in,2025-09-09,2025-09-22,2025-09-28,Joined,38,9,4.4
+RQ00815,3,6,QS Engineer,Naukri,2025-10-19,2025-11-08,,Offer Dropped,28,8,17.1
+RQ00816,3,6,Planning Engineer,LinkedIn,2025-11-19,2025-12-31,2026-01-18,Joined,9,2,13.8
+RQ00817,3,6,QS Engineer,Employee Referral,2025-12-08,2026-01-02,2026-01-14,Joined,28,10,6.2
+RQ00818,3,6,Planning Engineer,Internal Transfer,2026-01-19,2026-02-20,2026-03-07,Joined,12,4,5.1
+RQ00819,3,6,QS Engineer,Naukri,2026-01-08,2026-01-15,2026-01-18,Joined,15,5,13.8
+RQ00820,3,6,QS Engineer,Naukri,2026-03-24,2026-04-06,2026-04-12,Joined,20,3,10.2
+RQ00821,3,6,QS Engineer,Naukri,2026-05-10,2026-06-02,,Offer Dropped,10,3,11.4
+RQ00822,3,6,QS Engineer,Walk-in,2026-08-25,2026-09-08,,Offer Dropped,7,2,7.0
+RQ00823,3,6,Planning Engineer,Employee Referral,2026-11-10,2026-11-23,2026-11-29,Joined,23,3,6.4
+RQ00824,3,6,QS Engineer,Walk-in,2026-11-07,,,Open,18,3,5.5
+RQ00825,3,7,Safety Officer,Consultant,2024-09-16,2024-09-25,2024-09-29,Joined,9,1,49.6
+RQ00826,3,7,Safety Officer,Naukri,2024-09-01,2024-09-07,2024-09-10,Joined,36,6,11.2
+RQ00827,3,7,Safety Steward,Consultant,2024-09-01,2024-09-07,2024-09-10,Joined,23,5,46.4
+RQ00828,3,7,Safety Steward,Naukri,2024-09-21,2024-11-07,2024-11-28,Joined,21,7,12.9
+RQ00829,3,7,Safety Officer,Naukri,2024-09-11,2024-10-29,2024-11-19,Joined,28,9,15.5
+RQ00830,3,7,Safety Steward,LinkedIn,2024-09-08,2024-09-23,,Offer Dropped,39,13,19.0
+RQ00831,3,7,Safety Officer,LinkedIn,2024-11-18,2024-12-09,2024-12-18,Joined,10,2,17.9
+RQ00832,3,7,Safety Officer,Naukri,2025-03-13,2025-04-10,2025-04-23,Joined,35,9,12.1
+RQ00833,3,7,Safety Officer,Walk-in,2025-03-20,2025-04-05,,Offer Dropped,25,7,6.7
+RQ00834,3,7,Safety Officer,Naukri,2025-06-04,2025-07-10,,Offer Dropped,36,6,10.9
+RQ00835,3,7,Safety Steward,Consultant,2025-08-21,2025-09-13,2025-09-23,Joined,9,3,78.1
+RQ00836,3,7,Safety Steward,Naukri,2025-09-08,2025-10-23,2025-11-12,Joined,28,7,16.9
+RQ00837,3,7,Safety Steward,Consultant,2025-10-27,2025-11-19,2025-11-29,Joined,30,10,64.9
+RQ00838,3,7,Safety Officer,Naukri,2025-10-23,2025-11-14,2025-11-24,Joined,39,11,14.5
+RQ00839,3,7,Safety Steward,Naukri,2025-11-24,2026-01-14,2026-02-06,Joined,9,2,12.6
+RQ00840,3,7,Safety Officer,LinkedIn,2025-12-07,2026-01-02,2026-01-14,Joined,22,7,23.0
+RQ00841,3,7,Safety Officer,Employee Referral,2026-01-26,2026-02-13,,Offer Dropped,38,10,6.0
+RQ00842,3,7,Safety Steward,Consultant,2026-02-07,2026-03-07,2026-03-20,Joined,15,4,70.8
+RQ00843,3,7,Safety Officer,Internal Transfer,2026-03-16,2026-04-02,,Offer Dropped,20,5,4.8
+RQ00844,3,7,Safety Officer,Naukri,2026-05-04,2026-06-19,2026-07-09,Joined,10,3,17.6
+RQ00845,3,7,Safety Steward,Naukri,2026-07-16,2026-08-20,2026-09-04,Joined,33,5,17.3
+RQ00846,3,8,QA/QC Engineer,Employee Referral,2024-09-02,2024-09-20,2024-09-29,Joined,17,5,4.8
+RQ00847,3,8,Lab Technician,Naukri,2024-09-13,2024-09-20,2024-09-24,Joined,15,4,16.8
+RQ00848,3,8,Lab Technician,Consultant,2024-09-24,2024-10-13,2024-10-22,Joined,39,7,49.8
+RQ00849,3,8,QA/QC Engineer,Employee Referral,2024-09-26,2024-10-10,2024-10-17,Joined,26,4,4.5
+RQ00850,3,8,Lab Technician,LinkedIn,2024-09-06,2024-09-22,2024-09-30,Joined,27,7,21.4
+RQ00851,3,8,Lab Technician,LinkedIn,2024-09-11,2024-10-16,2024-11-01,Joined,38,12,21.6
+RQ00852,3,8,Lab Technician,Naukri,2024-12-03,2025-01-10,2025-01-27,Joined,28,6,11.8
+RQ00853,3,8,QA/QC Engineer,Naukri,2025-01-09,2025-01-27,2025-02-05,Joined,16,5,11.9
+RQ00854,3,8,Lab Technician,LinkedIn,2025-03-01,2025-03-29,,Offer Dropped,27,4,15.0
+RQ00855,3,8,QA/QC Engineer,Employee Referral,2025-05-03,2025-05-26,2025-06-06,Joined,22,5,5.5
+RQ00856,3,8,QA/QC Engineer,Employee Referral,2025-06-20,2025-06-29,,Offer Dropped,14,2,4.8
+RQ00857,3,8,QA/QC Engineer,LinkedIn,2025-06-27,2025-07-09,2025-07-15,Joined,35,11,15.6
+RQ00858,3,8,QA/QC Engineer,LinkedIn,2025-08-04,2025-08-30,,Offer Dropped,39,12,16.5
+RQ00859,3,8,Lab Technician,Internal Transfer,2025-08-27,2025-09-15,2025-09-24,Joined,6,1,6.4
+RQ00860,3,8,Lab Technician,Walk-in,2025-08-15,2025-09-03,,Offer Dropped,36,8,5.2
+RQ00861,3,8,QA/QC Engineer,Naukri,2025-09-05,2025-09-19,2025-09-25,Joined,10,2,13.2
+RQ00862,3,8,Lab Technician,Naukri,2025-09-07,2025-09-14,2025-09-17,Joined,6,1,15.9
+RQ00863,3,8,QA/QC Engineer,Naukri,2025-10-15,2025-11-18,2025-12-03,Joined,25,6,11.2
+RQ00864,3,8,QA/QC Engineer,LinkedIn,2025-10-07,2025-11-11,,Offer Dropped,17,6,16.5
+RQ00865,3,8,QA/QC Engineer,Naukri,2025-11-18,2025-12-06,2025-12-14,Joined,17,3,15.7
+RQ00866,3,8,Lab Technician,Employee Referral,2025-11-16,2025-12-30,2026-01-19,Joined,37,13,6.2
+RQ00867,3,8,QA/QC Engineer,Naukri,2025-12-12,2025-12-26,2026-01-02,Joined,12,3,16.8
+RQ00868,3,8,QA/QC Engineer,Walk-in,2026-01-12,2026-01-30,2026-02-08,Joined,36,11,6.2
+RQ00869,3,8,QA/QC Engineer,LinkedIn,2026-01-08,2026-01-17,2026-01-22,Joined,22,7,14.9
+RQ00870,3,8,Lab Technician,Naukri,2026-02-27,2026-03-24,2026-04-04,Joined,32,8,12.1
+RQ00871,3,8,Lab Technician,Consultant,2026-03-10,2026-03-18,2026-03-22,Joined,22,8,50.5
+RQ00872,3,8,QA/QC Engineer,Naukri,2026-05-08,2026-05-30,2026-06-09,Joined,13,4,17.0
+RQ00873,3,8,Lab Technician,Consultant,2026-11-18,,,Open,22,5,68.4
+RQ00874,3,9,Plumbing Engineer,Naukri,2024-09-27,2024-10-17,2024-10-26,Joined,11,3,17.5
+RQ00875,3,9,Electrical Engineer,LinkedIn,2024-09-08,2024-10-16,2024-11-02,Joined,39,7,18.9
+RQ00876,3,9,HVAC Engineer,Employee Referral,2024-09-16,2024-09-30,2024-10-06,Joined,31,9,6.2
+RQ00877,3,9,HVAC Engineer,Consultant,2024-09-21,2024-10-27,2024-11-12,Joined,13,4,58.9
+RQ00878,3,9,Plumbing Engineer,Naukri,2024-09-27,2024-10-20,2024-10-31,Joined,33,12,13.6
+RQ00879,3,9,HVAC Engineer,Employee Referral,2024-09-16,2024-10-11,2024-10-22,Joined,28,5,5.3
+RQ00880,3,9,HVAC Engineer,Internal Transfer,2024-09-01,2024-09-24,2024-10-05,Joined,38,13,7.7
+RQ00881,3,9,HVAC Engineer,LinkedIn,2024-09-04,2024-09-18,2024-09-24,Joined,34,6,20.7
+RQ00882,3,9,Plumbing Engineer,Naukri,2024-09-18,2024-10-13,2024-10-25,Joined,39,11,16.7
+RQ00883,3,9,Electrical Engineer,Employee Referral,2024-09-09,2024-09-27,2024-10-05,Joined,33,8,6.1
+RQ00884,3,9,Electrical Engineer,Naukri,2024-09-04,2024-10-07,2024-10-22,Joined,36,6,12.8
+RQ00885,3,9,HVAC Engineer,Walk-in,2024-09-20,2024-10-05,2024-10-12,Joined,34,5,6.2
+RQ00886,3,9,HVAC Engineer,Consultant,2024-09-27,2024-11-06,,Offer Dropped,28,9,69.4
+RQ00887,3,9,Electrical Engineer,LinkedIn,2024-09-04,2024-09-27,2024-10-07,Joined,12,4,21.5
+RQ00888,3,9,HVAC Engineer,LinkedIn,2024-09-23,2024-09-28,2024-10-01,Joined,17,6,15.7
+RQ00889,3,9,Plumbing Engineer,Naukri,2024-11-05,2024-11-29,2024-12-10,Joined,11,3,15.4
+RQ00890,3,9,Electrical Engineer,Naukri,2024-12-17,2025-01-23,2025-02-08,Joined,21,3,17.7
+RQ00891,3,9,Plumbing Engineer,Consultant,2024-12-15,2025-01-05,2025-01-15,Joined,8,2,56.1
+RQ00892,3,9,Plumbing Engineer,Naukri,2025-01-11,2025-02-02,2025-02-12,Joined,6,0,14.3
+RQ00893,3,9,HVAC Engineer,Consultant,2025-03-10,2025-03-23,2025-03-29,Joined,6,1,67.7
+RQ00894,3,9,HVAC Engineer,Naukri,2025-03-20,2025-04-03,2025-04-10,Joined,9,1,12.2
+RQ00895,3,9,Electrical Engineer,LinkedIn,2025-04-23,2025-05-23,2025-06-06,Joined,29,5,21.7
+RQ00896,3,9,HVAC Engineer,Walk-in,2025-05-14,2025-06-25,2025-07-14,Joined,15,3,4.4
+RQ00897,3,9,Electrical Engineer,LinkedIn,2025-05-26,2025-07-10,2025-07-30,Joined,21,4,17.7
+RQ00898,3,9,HVAC Engineer,Naukri,2025-06-19,2025-07-07,2025-07-15,Joined,35,9,12.0
+RQ00899,3,9,HVAC Engineer,Employee Referral,2025-06-17,2025-07-17,,Offer Dropped,35,12,6.5
+RQ00900,3,9,Electrical Engineer,Employee Referral,2025-07-25,2025-10-02,2025-11-01,Joined,13,2,4.7
+RQ00901,3,9,HVAC Engineer,Walk-in,2025-08-06,2025-08-13,2025-08-17,Joined,18,5,6.1
+RQ00902,3,9,HVAC Engineer,Internal Transfer,2025-08-15,2025-11-21,2026-01-02,Joined,34,11,4.8
+RQ00903,3,9,HVAC Engineer,Consultant,2025-09-26,2025-11-01,2025-11-17,Joined,7,2,44.8
+RQ00904,3,9,HVAC Engineer,Naukri,2025-09-11,2025-09-20,2025-09-25,Joined,20,7,12.4
+RQ00905,3,9,Electrical Engineer,Naukri,2025-10-21,2025-11-18,2025-11-30,Joined,39,11,16.5
+RQ00906,3,9,Plumbing Engineer,Naukri,2025-10-05,2025-10-28,2025-11-08,Joined,33,5,13.4
+RQ00907,3,9,Electrical Engineer,Naukri,2025-11-09,2025-11-20,2025-11-25,Joined,15,4,17.3
+RQ00908,3,9,Plumbing Engineer,LinkedIn,2025-11-11,2025-12-15,2025-12-30,Joined,30,10,19.8
+RQ00909,3,9,Plumbing Engineer,Consultant,2025-12-18,2026-01-16,2026-01-29,Joined,31,7,71.2
+RQ00910,3,9,Electrical Engineer,Consultant,2025-12-10,2025-12-28,2026-01-05,Joined,26,8,76.4
+RQ00911,3,9,HVAC Engineer,Walk-in,2025-12-11,2025-12-23,2025-12-29,Joined,27,5,4.9
+RQ00912,3,9,HVAC Engineer,Consultant,2025-12-07,2025-12-26,2026-01-04,Joined,23,8,59.9
+RQ00913,3,9,Electrical Engineer,LinkedIn,2026-01-12,2026-02-02,2026-02-11,Joined,39,7,17.9
+RQ00914,3,9,Electrical Engineer,Naukri,2026-01-21,2026-02-12,2026-02-22,Joined,19,6,12.3
+RQ00915,3,9,Plumbing Engineer,Naukri,2026-02-22,2026-03-25,2026-04-08,Joined,32,5,13.7
+RQ00916,3,9,HVAC Engineer,Naukri,2026-02-07,2026-03-04,2026-03-15,Joined,26,5,11.3
+RQ00917,3,9,Plumbing Engineer,Naukri,2026-02-15,2026-03-01,2026-03-07,Joined,16,3,17.0
+RQ00918,3,9,Plumbing Engineer,Naukri,2026-03-25,2026-04-23,2026-05-06,Joined,19,5,14.2
+RQ00919,3,9,HVAC Engineer,Internal Transfer,2026-04-25,2026-05-07,2026-05-13,Joined,8,2,5.8
+RQ00920,3,9,Plumbing Engineer,Walk-in,2026-05-25,2026-06-10,,Offer Dropped,16,6,6.3
+RQ00921,3,9,HVAC Engineer,Employee Referral,2026-11-21,2026-11-29,,Offered,36,12,4.8
+RQ00922,4,1,Site HR Officer,Walk-in,2024-07-17,2024-08-17,2024-08-31,Joined,38,6,7.1
+RQ00923,4,1,Site HR Officer,Naukri,2024-07-15,2024-08-02,2024-08-11,Joined,37,10,15.7
+RQ00924,4,1,Site HR Officer,Employee Referral,2024-07-11,2024-08-09,2024-08-22,Joined,37,10,5.5
+RQ00925,4,1,HR Executive,Naukri,2024-08-14,2024-10-15,2024-11-11,Joined,23,5,11.2
+RQ00926,4,1,HR Executive,Consultant,2024-09-09,2024-09-29,2024-10-08,Joined,34,9,80.4
+RQ00927,4,1,Site HR Officer,Walk-in,2024-11-14,2024-12-16,2024-12-31,Joined,19,6,6.5
+RQ00928,4,1,HR Executive,Consultant,2025-01-24,2025-02-25,2025-03-12,Joined,14,3,57.9
+RQ00929,4,1,Site HR Officer,Employee Referral,2025-04-20,2025-05-20,2025-06-02,Joined,10,3,4.6
+RQ00930,4,1,HR Executive,Naukri,2025-05-18,2025-07-07,2025-07-29,Joined,15,4,12.4
+RQ00931,4,1,Site HR Officer,Employee Referral,2025-07-20,2025-08-17,2025-08-30,Joined,8,3,7.1
+RQ00932,4,1,HR Executive,Naukri,2025-09-26,2025-10-10,,Offer Dropped,22,7,17.1
+RQ00933,4,1,Site HR Officer,LinkedIn,2025-11-12,2025-12-17,2026-01-01,Joined,31,5,16.8
+RQ00934,4,1,Site HR Officer,LinkedIn,2026-01-24,2026-03-19,,Offer Dropped,21,7,18.3
+RQ00935,4,1,HR Executive,Consultant,2026-02-08,2026-02-20,,Offer Dropped,34,6,70.2
+RQ00936,4,1,Site HR Officer,Consultant,2026-06-17,2026-07-21,2026-08-05,Joined,14,5,55.8
+RQ00937,4,1,Site HR Officer,Naukri,2026-08-15,2026-09-05,2026-09-14,Joined,18,4,9.9
+RQ00938,4,2,Project Engineer,Naukri,2024-07-17,2024-08-18,,Offer Dropped,24,5,14.3
+RQ00939,4,2,Project Engineer,LinkedIn,2024-07-18,2024-08-20,2024-09-04,Joined,31,9,17.0
+RQ00940,4,2,Project Manager,Naukri,2024-07-15,2024-08-14,,Offer Dropped,8,2,14.0
+RQ00941,4,2,Sr. Project Engineer,Employee Referral,2024-07-05,2024-07-23,2024-08-01,Joined,8,2,6.8
+RQ00942,4,2,Sr. Project Engineer,LinkedIn,2024-07-20,2024-09-01,,Offer Dropped,30,11,19.2
+RQ00943,4,2,Project Manager,Walk-in,2024-07-04,2024-08-17,2024-09-06,Joined,23,7,5.1
+RQ00944,4,2,Sr. Project Engineer,Internal Transfer,2024-07-25,2024-08-30,2024-09-15,Joined,9,3,7.3
+RQ00945,4,2,Sr. Project Engineer,Employee Referral,2024-07-10,2024-07-31,2024-08-09,Joined,25,4,6.9
+RQ00946,4,2,Project Engineer,Naukri,2024-07-03,2024-08-11,2024-08-28,Joined,34,7,16.2
+RQ00947,4,2,Project Manager,Employee Referral,2024-07-19,2024-07-29,2024-08-03,Joined,20,5,4.8
+RQ00948,4,2,Project Engineer,Naukri,2024-07-03,2024-08-10,,Offer Dropped,37,6,16.0
+RQ00949,4,2,Project Manager,Internal Transfer,2024-07-11,2024-08-06,2024-08-18,Joined,21,8,7.6
+RQ00950,4,2,Project Manager,Naukri,2024-07-02,2024-08-05,2024-08-20,Joined,11,4,12.6
+RQ00951,4,2,Sr. Project Engineer,Consultant,2024-07-11,2024-09-06,2024-10-01,Joined,29,11,44.9
+RQ00952,4,2,Sr. Project Engineer,Consultant,2024-12-21,2025-01-22,2025-02-06,Joined,37,8,77.4
+RQ00953,4,2,Project Engineer,Naukri,2024-12-24,2025-01-09,2025-01-16,Joined,22,6,13.7
+RQ00954,4,2,Project Engineer,Employee Referral,2025-01-23,2025-03-24,2025-04-19,Joined,39,11,4.7
+RQ00955,4,2,Project Engineer,Naukri,2025-02-20,2025-03-22,2025-04-04,Joined,25,6,10.6
+RQ00956,4,2,Project Engineer,LinkedIn,2025-03-03,2025-05-13,2025-06-13,Joined,24,8,21.2
+RQ00957,4,2,Project Manager,Naukri,2025-04-26,2025-06-09,2025-06-28,Joined,11,2,15.0
+RQ00958,4,2,Project Manager,Employee Referral,2025-05-14,2025-06-06,2025-06-17,Joined,16,2,6.1
+RQ00959,4,2,Project Manager,Consultant,2025-05-01,2025-07-04,2025-08-01,Joined,11,3,52.1
+RQ00960,4,2,Project Engineer,Naukri,2025-06-06,2025-07-05,2025-07-18,Joined,12,4,16.4
+RQ00961,4,2,Project Engineer,LinkedIn,2025-06-15,2025-07-10,2025-07-22,Joined,14,3,14.6
+RQ00962,4,2,Project Engineer,LinkedIn,2025-07-16,2025-07-31,2025-08-07,Joined,12,2,16.7
+RQ00963,4,2,Project Engineer,Employee Referral,2025-07-01,2025-08-09,2025-08-27,Joined,13,4,5.6
+RQ00964,4,2,Sr. Project Engineer,Walk-in,2025-07-22,2025-08-02,2025-08-07,Joined,38,11,6.7
+RQ00965,4,2,Project Manager,Walk-in,2025-08-26,2025-09-28,2025-10-13,Joined,38,8,5.9
+RQ00966,4,2,Project Manager,Naukri,2025-08-08,2025-08-29,2025-09-07,Joined,13,5,13.6
+RQ00967,4,2,Project Engineer,LinkedIn,2025-08-02,2025-09-19,2025-10-10,Joined,14,2,12.8
+RQ00968,4,2,Sr. Project Engineer,Consultant,2025-08-14,2025-09-07,2025-09-18,Joined,21,4,61.3
+RQ00969,4,2,Sr. Project Engineer,Consultant,2025-08-23,2025-09-08,2025-09-16,Joined,11,3,69.1
+RQ00970,4,2,Sr. Project Engineer,Consultant,2025-08-08,2025-08-31,2025-09-11,Joined,38,13,48.3
+RQ00971,4,2,Project Engineer,Naukri,2025-09-24,2025-10-12,2025-10-20,Joined,10,2,11.6
+RQ00972,4,2,Sr. Project Engineer,LinkedIn,2025-09-04,2025-09-17,,Offer Dropped,26,8,19.7
+RQ00973,4,2,Project Manager,Internal Transfer,2025-09-07,2025-09-22,2025-09-29,Joined,25,8,6.3
+RQ00974,4,2,Project Engineer,Employee Referral,2025-10-03,2025-11-07,,Offer Dropped,39,10,7.2
+RQ00975,4,2,Sr. Project Engineer,Walk-in,2025-10-21,2025-11-19,2025-12-02,Joined,27,9,4.5
+RQ00976,4,2,Project Manager,Naukri,2025-10-06,2025-11-10,,Offer Dropped,27,7,17.0
+RQ00977,4,2,Project Manager,Naukri,2025-11-25,2025-12-18,2025-12-29,Joined,12,2,10.7
+RQ00978,4,2,Project Engineer,Naukri,2025-11-14,2025-12-10,2025-12-22,Joined,29,9,11.1
+RQ00979,4,2,Sr. Project Engineer,Naukri,2025-11-03,2025-12-08,2025-12-23,Joined,30,7,13.8
+RQ00980,4,2,Project Manager,Naukri,2025-11-16,2026-01-14,2026-02-09,Joined,12,3,12.5
+RQ00981,4,2,Sr. Project Engineer,Employee Referral,2025-12-14,2026-01-15,2026-01-29,Joined,24,5,6.1
+RQ00982,4,2,Sr. Project Engineer,Employee Referral,2025-12-03,2026-01-05,2026-01-20,Joined,37,6,5.3
+RQ00983,4,2,Sr. Project Engineer,Naukri,2026-01-14,2026-01-24,2026-01-29,Joined,15,3,12.8
+RQ00984,4,2,Sr. Project Engineer,Internal Transfer,2026-01-06,2026-03-24,2026-04-26,Joined,38,8,6.4
+RQ00985,4,2,Sr. Project Engineer,Naukri,2026-04-02,2026-05-21,2026-06-11,Joined,21,4,10.3
+RQ00986,4,2,Project Manager,Walk-in,2026-07-18,2026-08-12,2026-08-24,Joined,31,12,5.7
+RQ00987,4,2,Project Manager,Walk-in,2026-08-09,2026-10-07,2026-11-02,Joined,31,9,7.5
+RQ00988,4,2,Project Manager,Naukri,2026-10-21,2026-11-23,,Offer Dropped,38,10,13.8
+RQ00989,4,3,Site Accountant,LinkedIn,2024-07-22,2024-09-03,2024-09-22,Joined,32,6,15.6
+RQ00990,4,3,Site Accountant,LinkedIn,2024-07-15,2024-08-05,2024-08-15,Joined,35,6,19.8
+RQ00991,4,3,Billing Engineer,LinkedIn,2024-07-19,2024-08-13,2024-08-25,Joined,6,1,15.6
+RQ00992,4,3,Site Accountant,Employee Referral,2024-07-14,2024-08-19,2024-09-04,Joined,7,1,4.7
+RQ00993,4,3,Site Accountant,Naukri,2024-07-18,2024-09-01,2024-09-21,Joined,31,10,17.8
+RQ00994,4,3,Billing Engineer,Naukri,2024-07-06,2024-07-20,2024-07-26,Joined,9,1,13.5
+RQ00995,4,3,Billing Engineer,Consultant,2024-07-06,2024-08-25,2024-09-16,Joined,8,1,66.0
+RQ00996,4,3,Billing Engineer,Naukri,2025-02-25,2025-03-25,2025-04-07,Joined,27,6,11.0
+RQ00997,4,3,Site Accountant,Consultant,2025-03-06,2025-03-17,2025-03-23,Joined,16,5,71.4
+RQ00998,4,3,Site Accountant,Employee Referral,2025-04-22,2025-06-19,2025-07-15,Joined,20,7,5.1
+RQ00999,4,3,Site Accountant,Naukri,2025-05-25,2025-06-30,2025-07-16,Joined,17,3,12.0
+RQ01000,4,3,Billing Engineer,Naukri,2025-07-14,2025-08-12,,Offer Dropped,33,5,10.8
+RQ01001,4,3,Billing Engineer,Consultant,2025-07-12,2025-08-03,2025-08-13,Joined,35,7,75.4
+RQ01002,4,3,Site Accountant,Internal Transfer,2025-08-03,2025-08-18,2025-08-25,Joined,35,7,6.3
+RQ01003,4,3,Site Accountant,Naukri,2025-08-24,2025-11-13,2025-12-18,Joined,34,12,10.9
+RQ01004,4,3,Site Accountant,Consultant,2025-08-10,2025-09-06,2025-09-18,Joined,10,2,57.6
+RQ01005,4,3,Billing Engineer,Consultant,2025-09-12,2025-10-28,2025-11-17,Joined,33,5,55.5
+RQ01006,4,3,Site Accountant,Naukri,2025-10-04,2025-10-22,2025-10-31,Joined,14,3,10.2
+RQ01007,4,3,Billing Engineer,Employee Referral,2025-11-10,2025-12-09,2025-12-22,Joined,6,1,6.4
+RQ01008,4,3,Billing Engineer,Consultant,2025-12-16,2026-01-22,2026-02-08,Joined,14,2,61.8
+RQ01009,4,3,Billing Engineer,Consultant,2026-04-13,2026-05-06,,Offer Dropped,24,7,51.4
+RQ01010,4,3,Site Accountant,Consultant,2026-05-04,2026-06-02,2026-06-15,Joined,35,8,78.9
+RQ01011,4,3,Billing Engineer,Naukri,2026-05-21,2026-06-18,2026-07-01,Joined,34,10,15.3
+RQ01012,4,3,Site Accountant,LinkedIn,2026-05-02,2026-07-05,2026-08-02,Joined,23,5,18.2
+RQ01013,4,3,Billing Engineer,Internal Transfer,2026-10-21,,,Open,23,4,6.1
+RQ01014,4,4,Purchase Officer,Consultant,2024-07-07,2024-08-25,,Offer Dropped,13,4,66.9
+RQ01015,4,4,Store Keeper,Naukri,2024-07-07,2024-08-02,2024-08-14,Joined,7,1,11.1
+RQ01016,4,4,Purchase Officer,Consultant,2024-07-24,2024-08-27,2024-09-11,Joined,20,3,76.9
+RQ01017,4,4,Store Keeper,Naukri,2024-07-06,2024-08-15,2024-09-02,Joined,10,1,15.3
+RQ01018,4,4,Store Keeper,Naukri,2024-07-22,2024-09-18,2024-10-14,Joined,21,7,16.9
+RQ01019,4,4,Purchase Officer,Naukri,2024-07-02,2024-07-30,2024-08-11,Joined,16,3,10.8
+RQ01020,4,4,Store Keeper,Consultant,2024-07-23,2024-09-14,2024-10-08,Joined,10,2,52.4
+RQ01021,4,4,Purchase Officer,LinkedIn,2024-07-01,2024-08-19,2024-09-09,Joined,30,9,16.0
+RQ01022,4,4,Store Keeper,Naukri,2024-07-21,2024-08-25,2024-09-09,Joined,36,6,17.6
+RQ01023,4,4,Store Keeper,Consultant,2024-09-14,2024-10-28,2024-11-17,Joined,27,4,67.0
+RQ01024,4,4,Purchase Officer,Employee Referral,2025-02-26,2025-03-17,2025-03-26,Joined,17,3,6.9
+RQ01025,4,4,Purchase Officer,Consultant,2025-04-02,2025-05-20,2025-06-10,Joined,21,5,53.2
+RQ01026,4,4,Purchase Officer,Naukri,2025-05-08,2025-05-24,2025-06-01,Joined,33,7,13.2
+RQ01027,4,4,Purchase Officer,LinkedIn,2025-05-23,2025-06-20,2025-07-03,Joined,38,10,20.5
+RQ01028,4,4,Purchase Officer,Naukri,2025-06-21,2025-07-16,,Offer Dropped,16,5,16.9
+RQ01029,4,4,Purchase Officer,Consultant,2025-07-24,2025-08-16,,Offer Dropped,8,2,58.1
+RQ01030,4,4,Purchase Officer,Naukri,2025-08-21,2025-09-23,2025-10-08,Joined,28,6,11.4
+RQ01031,4,4,Store Keeper,Employee Referral,2025-08-05,2025-09-05,2025-09-19,Joined,33,8,6.7
+RQ01032,4,4,Store Keeper,Employee Referral,2025-09-15,2025-11-08,2025-12-02,Joined,16,3,5.8
+RQ01033,4,4,Store Keeper,Internal Transfer,2025-09-26,2025-11-01,,Offer Dropped,26,6,5.6
+RQ01034,4,4,Purchase Officer,Naukri,2025-09-19,2025-10-17,2025-10-30,Joined,26,4,10.4
+RQ01035,4,4,Store Keeper,Naukri,2025-10-04,2025-11-19,2025-12-10,Joined,22,4,9.8
+RQ01036,4,4,Store Keeper,Naukri,2025-11-04,2025-11-16,2025-11-22,Joined,19,6,15.0
+RQ01037,4,4,Purchase Officer,Internal Transfer,2025-11-02,2025-11-21,2025-11-30,Joined,26,6,5.2
+RQ01038,4,4,Store Keeper,Naukri,2025-11-04,2025-11-27,2025-12-08,Joined,8,1,17.7
+RQ01039,4,4,Purchase Officer,Naukri,2025-12-26,2026-02-01,,Offer Dropped,17,5,11.0
+RQ01040,4,4,Purchase Officer,Consultant,2025-12-17,2026-03-14,2026-04-21,Joined,6,2,70.3
+RQ01041,4,4,Purchase Officer,Naukri,2026-01-11,2026-02-12,2026-02-27,Joined,20,3,17.0
+RQ01042,4,4,Store Keeper,LinkedIn,2026-01-10,2026-01-21,2026-01-27,Joined,17,4,18.4
+RQ01043,4,4,Store Keeper,Naukri,2026-04-27,2026-05-23,2026-06-04,Joined,7,2,12.7
+RQ01044,4,4,Purchase Officer,Employee Referral,2026-05-21,2026-06-05,,Offer Dropped,23,8,6.2
+RQ01045,4,4,Store Keeper,Naukri,2026-06-25,2026-08-04,2026-08-22,Joined,27,5,15.0
+RQ01046,4,4,Purchase Officer,Employee Referral,2026-11-26,,,Open,18,4,7.2
+RQ01047,4,5,Site Engineer,LinkedIn,2024-07-24,2024-08-17,2024-08-28,Joined,12,3,15.3
+RQ01048,4,5,Foreman,LinkedIn,2024-07-05,2024-08-04,2024-08-17,Joined,15,5,17.1
+RQ01049,4,5,Sr. Site Engineer,Walk-in,2024-07-13,2024-08-24,2024-09-12,Joined,21,3,5.2
+RQ01050,4,5,Site Engineer,Consultant,2024-07-23,2024-08-13,2024-08-23,Joined,29,11,49.5
+RQ01051,4,5,Foreman,Employee Referral,2024-07-08,2024-08-09,2024-08-23,Joined,34,7,7.7
+RQ01052,4,5,Supervisor,Employee Referral,2024-07-10,2024-07-28,2024-08-06,Joined,9,1,4.9
+RQ01053,4,5,Supervisor,Naukri,2024-07-21,2024-08-24,2024-09-08,Joined,9,2,12.9
+RQ01054,4,5,Sr. Site Engineer,Employee Referral,2024-07-05,2024-09-07,,Offer Dropped,16,5,4.2
+RQ01055,4,5,Supervisor,Naukri,2024-07-15,2024-08-25,2024-09-12,Joined,24,6,17.4
+RQ01056,4,5,Foreman,LinkedIn,2024-07-25,2024-08-04,2024-08-09,Joined,12,2,22.7
+RQ01057,4,5,Sr. Site Engineer,Consultant,2024-07-17,2024-08-14,2024-08-27,Joined,25,5,65.1
+RQ01058,4,5,Supervisor,Employee Referral,2024-07-18,2024-08-17,2024-08-30,Joined,9,2,6.2
+RQ01059,4,5,Sr. Site Engineer,Consultant,2024-07-20,2024-07-27,,Offer Dropped,28,5,47.7
+RQ01060,4,5,Sr. Site Engineer,Naukri,2024-07-19,2024-08-04,,Offer Dropped,30,11,17.9
+RQ01061,4,5,Supervisor,Walk-in,2024-07-02,2024-07-30,,Offer Dropped,13,2,6.7
+RQ01062,4,5,Foreman,Naukri,2024-07-11,2024-07-24,,Offer Dropped,28,6,11.2
+RQ01063,4,5,Foreman,Naukri,2024-07-24,2024-09-19,2024-10-14,Joined,13,3,16.4
+RQ01064,4,5,Supervisor,Naukri,2024-07-12,2024-07-24,2024-07-30,Joined,13,5,14.3
+RQ01065,4,5,Sr. Site Engineer,Naukri,2024-07-23,2024-09-14,,Offer Dropped,39,8,18.0
+RQ01066,4,5,Foreman,Consultant,2024-07-27,2024-08-23,2024-09-04,Joined,35,11,62.9
+RQ01067,4,5,Sr. Site Engineer,Naukri,2024-07-10,2024-08-09,2024-08-22,Joined,28,7,15.3
+RQ01068,4,5,Supervisor,Consultant,2024-07-07,2024-08-15,2024-09-01,Joined,12,2,78.5
+RQ01069,4,5,Sr. Site Engineer,Naukri,2024-07-25,2024-08-24,2024-09-06,Joined,11,3,11.3
+RQ01070,4,5,Site Engineer,Naukri,2024-07-01,2024-08-24,2024-09-17,Joined,26,5,10.0
+RQ01071,4,5,Sr. Site Engineer,Internal Transfer,2024-07-02,2024-08-13,2024-08-31,Joined,32,5,6.0
+RQ01072,4,5,Sr. Site Engineer,Naukri,2024-07-07,2024-07-28,2024-08-06,Joined,10,2,10.7
+RQ01073,4,5,Site Engineer,Consultant,2024-07-25,2024-08-12,,Offer Dropped,35,5,49.2
+RQ01074,4,5,Supervisor,LinkedIn,2024-07-02,2024-08-23,2024-09-15,Joined,37,12,22.2
+RQ01075,4,5,Sr. Site Engineer,LinkedIn,2024-07-20,2024-09-18,2024-10-15,Joined,30,7,13.6
+RQ01076,4,5,Sr. Site Engineer,Naukri,2024-07-03,2024-08-03,2024-08-17,Joined,23,4,13.2
+RQ01077,4,5,Supervisor,Consultant,2024-07-09,2024-08-15,2024-08-31,Joined,16,5,78.2
+RQ01078,4,5,Foreman,Walk-in,2024-07-01,2024-07-26,2024-08-06,Joined,20,4,5.8
+RQ01079,4,5,Foreman,Naukri,2024-07-18,2024-08-25,2024-09-11,Joined,13,3,18.2
+RQ01080,4,5,Site Engineer,LinkedIn,2024-07-23,2024-09-25,,Offer Dropped,9,3,14.1
+RQ01081,4,5,Site Engineer,Consultant,2024-07-14,2024-07-27,2024-08-02,Joined,19,6,46.2
+RQ01082,4,5,Site Engineer,Employee Referral,2024-07-10,2024-08-23,,Offer Dropped,19,6,5.0
+RQ01083,4,5,Foreman,Naukri,2024-07-04,2024-07-20,2024-07-28,Joined,31,6,14.3
+RQ01084,4,5,Sr. Site Engineer,Employee Referral,2024-07-11,2024-08-23,2024-09-11,Joined,20,4,7.7
+RQ01085,4,5,Supervisor,Internal Transfer,2024-08-11,2024-09-24,2024-10-13,Joined,38,10,5.4
+RQ01086,4,5,Site Engineer,Employee Referral,2024-12-23,2025-01-27,2025-02-12,Joined,37,13,4.4
+RQ01087,4,5,Foreman,Consultant,2024-12-04,2025-01-29,2025-02-22,Joined,20,3,73.0
+RQ01088,4,5,Site Engineer,Naukri,2025-01-16,2025-02-13,,Offer Dropped,35,11,11.0
+RQ01089,4,5,Sr. Site Engineer,Consultant,2025-01-23,2025-04-02,,Offer Dropped,14,4,60.3
+RQ01090,4,5,Foreman,Naukri,2025-02-13,2025-03-14,2025-03-27,Joined,26,6,11.1
+RQ01091,4,5,Foreman,Internal Transfer,2025-02-03,2025-03-28,2025-04-21,Joined,23,7,5.8
+RQ01092,4,5,Foreman,Naukri,2025-02-11,2025-03-22,2025-04-09,Joined,37,8,14.6
+RQ01093,4,5,Sr. Site Engineer,Naukri,2025-02-25,2025-03-21,2025-04-01,Joined,13,4,12.9
+RQ01094,4,5,Foreman,Employee Referral,2025-02-08,2025-03-12,2025-03-27,Joined,10,2,4.6
+RQ01095,4,5,Foreman,LinkedIn,2025-03-16,2025-04-11,2025-04-23,Joined,26,8,13.7
+RQ01096,4,5,Site Engineer,Consultant,2025-03-03,2025-03-23,,Offer Dropped,18,6,64.7
+RQ01097,4,5,Site Engineer,LinkedIn,2025-03-01,2025-03-27,2025-04-08,Joined,21,8,14.4
+RQ01098,4,5,Sr. Site Engineer,Naukri,2025-03-03,2025-05-03,2025-05-30,Joined,39,9,12.1
+RQ01099,4,5,Sr. Site Engineer,Naukri,2025-04-09,2025-05-23,,Offer Dropped,32,12,17.0
+RQ01100,4,5,Sr. Site Engineer,Consultant,2025-04-15,2025-05-12,2025-05-24,Joined,22,6,70.9
+RQ01101,4,5,Site Engineer,Naukri,2025-04-10,2025-05-10,2025-05-24,Joined,20,7,15.5
+RQ01102,4,5,Sr. Site Engineer,Internal Transfer,2025-05-02,2025-07-02,2025-07-29,Joined,17,5,6.5
+RQ01103,4,5,Site Engineer,Internal Transfer,2025-05-20,2025-06-03,2025-06-09,Joined,23,3,6.6
+RQ01104,4,5,Sr. Site Engineer,Consultant,2025-05-14,2025-08-20,2025-10-01,Joined,20,6,66.4
+RQ01105,4,5,Supervisor,Employee Referral,2025-05-06,2025-05-20,2025-05-26,Joined,7,2,5.6
+RQ01106,4,5,Supervisor,Naukri,2025-05-01,2025-06-09,2025-06-27,Joined,15,5,10.9
+RQ01107,4,5,Supervisor,Internal Transfer,2025-05-22,2025-06-21,2025-07-04,Joined,8,2,7.8
+RQ01108,4,5,Sr. Site Engineer,Consultant,2025-06-15,2025-08-02,2025-08-23,Joined,24,4,75.2
+RQ01109,4,5,Site Engineer,Naukri,2025-06-08,2025-07-10,,Offer Dropped,38,13,11.0
+RQ01110,4,5,Site Engineer,Naukri,2025-06-08,2025-06-23,,Offer Dropped,7,2,15.0
+RQ01111,4,5,Site Engineer,Naukri,2025-06-21,2025-08-06,2025-08-26,Joined,31,7,12.6
+RQ01112,4,5,Site Engineer,Naukri,2025-06-05,2025-08-13,2025-09-12,Joined,19,5,14.5
+RQ01113,4,5,Sr. Site Engineer,Walk-in,2025-07-21,2025-08-22,2025-09-06,Joined,25,5,4.9
+RQ01114,4,5,Supervisor,Consultant,2025-07-25,2025-08-10,2025-08-18,Joined,14,2,50.0
+RQ01115,4,5,Foreman,Naukri,2025-07-06,2025-10-02,,Offer Dropped,11,2,13.1
+RQ01116,4,5,Site Engineer,Naukri,2025-07-14,2025-08-18,,Offer Dropped,24,4,12.6
+RQ01117,4,5,Sr. Site Engineer,Employee Referral,2025-07-09,2025-07-18,2025-07-23,Joined,11,1,6.1
+RQ01118,4,5,Foreman,Naukri,2025-07-09,2025-08-18,2025-09-05,Joined,38,7,11.5
+RQ01119,4,5,Site Engineer,Internal Transfer,2025-07-23,2025-08-22,,Offer Dropped,26,5,6.4
+RQ01120,4,5,Supervisor,Naukri,2025-07-18,2025-08-24,2025-09-10,Joined,28,10,18.1
+RQ01121,4,5,Sr. Site Engineer,Consultant,2025-07-24,2025-08-22,2025-09-04,Joined,21,5,71.6
+RQ01122,4,5,Supervisor,Internal Transfer,2025-08-12,2025-09-12,2025-09-26,Joined,23,7,6.2
+RQ01123,4,5,Foreman,LinkedIn,2025-08-21,2025-10-20,2025-11-15,Joined,35,9,22.2
+RQ01124,4,5,Sr. Site Engineer,Naukri,2025-08-17,2025-10-01,2025-10-21,Joined,19,3,13.3
+RQ01125,4,5,Sr. Site Engineer,Employee Referral,2025-08-17,2025-09-23,2025-10-09,Joined,21,6,5.6
+RQ01126,4,5,Supervisor,Naukri,2025-08-17,2025-11-14,2025-12-23,Joined,16,4,17.2
+RQ01127,4,5,Site Engineer,Employee Referral,2025-08-21,2025-10-17,2025-11-11,Joined,18,7,6.8
+RQ01128,4,5,Site Engineer,Naukri,2025-08-11,2025-08-29,2025-09-06,Joined,25,4,15.1
+RQ01129,4,5,Supervisor,Walk-in,2025-08-26,2025-09-30,2025-10-16,Joined,20,3,5.6
+RQ01130,4,5,Site Engineer,Naukri,2025-08-18,2025-10-17,2025-11-13,Joined,18,5,14.8
+RQ01131,4,5,Supervisor,Naukri,2025-09-07,2025-09-25,,Offer Dropped,7,2,15.4
+RQ01132,4,5,Sr. Site Engineer,Employee Referral,2025-09-19,2025-10-28,2025-11-15,Joined,35,12,7.8
+RQ01133,4,5,Site Engineer,Naukri,2025-09-01,2025-10-20,2025-11-10,Joined,36,11,13.3
+RQ01134,4,5,Foreman,Naukri,2025-09-10,2025-11-21,2025-12-22,Joined,33,11,16.4
+RQ01135,4,5,Foreman,Employee Referral,2025-09-26,2025-10-29,,Offer Dropped,33,10,6.4
+RQ01136,4,5,Foreman,LinkedIn,2025-09-17,2025-11-24,2025-12-24,Joined,17,3,17.9
+RQ01137,4,5,Site Engineer,Naukri,2025-09-16,2025-11-27,2025-12-29,Joined,22,5,14.1
+RQ01138,4,5,Foreman,Employee Referral,2025-10-25,2025-11-20,2025-12-02,Joined,18,3,7.5
+RQ01139,4,5,Site Engineer,Employee Referral,2025-10-06,2025-11-13,2025-11-30,Joined,18,3,5.2
+RQ01140,4,5,Sr. Site Engineer,LinkedIn,2025-10-08,2026-01-03,2026-02-10,Joined,20,4,18.0
+RQ01141,4,5,Supervisor,Internal Transfer,2025-10-01,2025-10-30,,Offer Dropped,25,9,7.4
+RQ01142,4,5,Sr. Site Engineer,Employee Referral,2025-10-25,2025-12-02,2025-12-19,Joined,21,5,6.2
+RQ01143,4,5,Site Engineer,Consultant,2025-10-18,2025-11-12,,Offer Dropped,17,4,60.1
+RQ01144,4,5,Foreman,Employee Referral,2025-10-26,2025-12-27,,Offer Dropped,11,1,7.8
+RQ01145,4,5,Supervisor,Naukri,2025-10-14,2025-12-10,2026-01-04,Joined,27,7,13.4
+RQ01146,4,5,Sr. Site Engineer,Internal Transfer,2025-10-21,2025-11-18,2025-12-01,Joined,24,7,6.3
+RQ01147,4,5,Foreman,Employee Referral,2025-11-16,2026-01-07,2026-01-30,Joined,31,10,5.4
+RQ01148,4,5,Foreman,Consultant,2025-11-25,2025-12-21,2026-01-02,Joined,32,4,78.7
+RQ01149,4,5,Foreman,Walk-in,2025-11-23,2026-01-04,2026-01-22,Joined,21,6,5.0
+RQ01150,4,5,Site Engineer,Employee Referral,2025-11-27,2025-12-29,2026-01-13,Joined,26,9,5.9
+RQ01151,4,5,Site Engineer,Internal Transfer,2025-11-17,2026-01-02,2026-01-22,Joined,34,12,5.3
+RQ01152,4,5,Sr. Site Engineer,Naukri,2025-11-22,2025-12-17,2025-12-28,Joined,11,4,18.0
+RQ01153,4,5,Sr. Site Engineer,Consultant,2025-11-09,2025-12-09,2025-12-22,Joined,36,8,45.6
+RQ01154,4,5,Supervisor,Internal Transfer,2025-11-27,2025-12-27,,Offer Dropped,6,1,5.6
+RQ01155,4,5,Sr. Site Engineer,Naukri,2025-11-20,2025-12-16,2025-12-28,Joined,14,4,15.5
+RQ01156,4,5,Supervisor,LinkedIn,2025-12-16,2026-02-21,2026-03-23,Joined,19,7,17.4
+RQ01157,4,5,Supervisor,Internal Transfer,2025-12-17,2026-01-28,2026-02-15,Joined,32,7,7.2
+RQ01158,4,5,Supervisor,Consultant,2025-12-08,2026-01-09,2026-01-23,Joined,15,4,70.6
+RQ01159,4,5,Supervisor,Employee Referral,2025-12-01,2026-01-08,2026-01-25,Joined,31,9,7.5
+RQ01160,4,5,Foreman,Naukri,2025-12-16,2026-03-11,2026-04-17,Joined,23,7,17.0
+RQ01161,4,5,Site Engineer,Naukri,2025-12-27,2026-03-16,2026-04-20,Joined,33,7,16.8
+RQ01162,4,5,Site Engineer,Employee Referral,2026-01-02,2026-02-03,,Offer Dropped,19,3,6.9
+RQ01163,4,5,Sr. Site Engineer,Employee Referral,2026-01-16,2026-02-19,2026-03-06,Joined,18,5,6.0
+RQ01164,4,5,Sr. Site Engineer,Consultant,2026-01-20,2026-03-07,2026-03-27,Joined,24,6,65.0
+RQ01165,4,5,Sr. Site Engineer,Naukri,2026-01-16,2026-02-25,2026-03-15,Joined,22,3,10.5
+RQ01166,4,5,Foreman,Employee Referral,2026-01-09,2026-03-08,2026-04-03,Joined,18,5,4.3
+RQ01167,4,5,Supervisor,Employee Referral,2026-02-21,2026-04-29,2026-05-28,Joined,37,13,5.4
+RQ01168,4,5,Foreman,LinkedIn,2026-02-27,2026-04-21,2026-05-15,Joined,34,8,18.0
+RQ01169,4,5,Foreman,LinkedIn,2026-03-03,2026-04-09,2026-04-26,Joined,8,1,16.9
+RQ01170,4,5,Foreman,Consultant,2026-04-13,2026-05-22,2026-06-08,Joined,9,3,64.6
+RQ01171,4,5,Site Engineer,Employee Referral,2026-04-06,2026-05-08,2026-05-23,Joined,30,9,7.1
+RQ01172,4,5,Supervisor,Consultant,2026-04-05,2026-05-05,2026-05-18,Joined,32,11,53.6
+RQ01173,4,5,Foreman,LinkedIn,2026-05-26,2026-06-15,2026-06-24,Joined,19,5,19.3
+RQ01174,4,5,Supervisor,LinkedIn,2026-05-26,2026-07-21,2026-08-14,Joined,36,12,18.5
+RQ01175,4,5,Supervisor,Consultant,2026-06-24,2026-08-29,2026-09-27,Joined,26,6,46.4
+RQ01176,4,5,Foreman,Employee Referral,2026-06-23,2026-07-08,2026-07-15,Joined,11,2,5.4
+RQ01177,4,5,Supervisor,LinkedIn,2026-07-05,2026-08-02,2026-08-15,Joined,32,7,22.7
+RQ01178,4,5,Supervisor,Consultant,2026-07-06,2026-08-14,2026-08-31,Joined,21,7,47.6
+RQ01179,4,5,Supervisor,Internal Transfer,2026-07-23,2026-09-10,2026-10-02,Joined,31,5,5.2
+RQ01180,4,5,Sr. Site Engineer,Walk-in,2026-08-15,2026-09-07,,Offer Dropped,18,4,7.3
+RQ01181,4,5,Sr. Site Engineer,LinkedIn,2026-09-21,2026-11-12,,Offered,17,4,22.8
+RQ01182,4,5,Site Engineer,Consultant,2026-09-06,2026-10-08,,Offer Dropped,12,4,52.2
+RQ01183,4,5,Site Engineer,Consultant,2026-09-19,2026-10-03,,Offer Dropped,17,5,52.2
+RQ01184,4,5,Sr. Site Engineer,Walk-in,2026-10-13,,,Open,29,10,6.1
+RQ01185,4,5,Sr. Site Engineer,Consultant,2026-11-20,,,Open,8,2,77.4
+RQ01186,4,6,Planning Engineer,Internal Transfer,2024-07-18,2024-08-29,2024-09-17,Joined,26,8,5.7
+RQ01187,4,6,QS Engineer,Naukri,2024-07-26,2024-09-29,2024-10-28,Joined,21,6,10.6
+RQ01188,4,6,QS Engineer,Naukri,2024-07-05,2024-07-20,2024-07-27,Joined,19,7,13.4
+RQ01189,4,6,Planning Engineer,Naukri,2024-07-02,2024-08-29,2024-09-23,Joined,36,11,15.1
+RQ01190,4,6,QS Engineer,Naukri,2024-07-26,2024-08-15,2024-08-24,Joined,13,3,12.9
+RQ01191,4,6,Planning Engineer,Naukri,2024-07-19,2024-08-16,2024-08-28,Joined,7,2,15.8
+RQ01192,4,6,QS Engineer,Consultant,2024-07-03,2024-08-11,2024-08-29,Joined,31,7,60.5
+RQ01193,4,6,Planning Engineer,Naukri,2024-07-20,2024-08-15,2024-08-27,Joined,27,8,10.4
+RQ01194,4,6,Planning Engineer,Employee Referral,2024-12-07,2024-12-25,2025-01-02,Joined,10,2,5.6
+RQ01195,4,6,QS Engineer,Consultant,2025-02-03,2025-02-26,2025-03-08,Joined,31,12,48.1
+RQ01196,4,6,QS Engineer,Employee Referral,2025-02-04,2025-03-15,2025-04-02,Joined,18,3,7.0
+RQ01197,4,6,QS Engineer,Walk-in,2025-02-01,2025-03-15,2025-04-03,Joined,35,13,4.6
+RQ01198,4,6,QS Engineer,Naukri,2025-02-10,2025-02-26,2025-03-06,Joined,10,2,14.5
+RQ01199,4,6,QS Engineer,Consultant,2025-04-27,2025-05-19,2025-05-29,Joined,7,2,59.1
+RQ01200,4,6,QS Engineer,Employee Referral,2025-04-02,2025-04-30,2025-05-13,Joined,25,4,4.9
+RQ01201,4,6,QS Engineer,Walk-in,2025-05-19,2025-07-28,2025-08-28,Joined,15,4,5.6
+RQ01202,4,6,QS Engineer,Naukri,2025-06-09,2025-08-06,,Offer Dropped,39,14,16.0
+RQ01203,4,6,Planning Engineer,Naukri,2025-06-18,2025-07-27,2025-08-14,Joined,20,4,13.5
+RQ01204,4,6,QS Engineer,Naukri,2025-07-26,2025-08-23,2025-09-05,Joined,30,10,17.2
+RQ01205,4,6,Planning Engineer,Naukri,2025-08-27,2025-10-24,2025-11-19,Joined,32,9,10.9
+RQ01206,4,6,QS Engineer,Consultant,2025-09-06,2025-09-17,2025-09-22,Joined,13,4,72.9
+RQ01207,4,6,QS Engineer,Naukri,2025-09-01,2025-09-19,2025-09-28,Joined,36,7,14.6
+RQ01208,4,6,QS Engineer,Consultant,2025-10-08,2025-12-04,2025-12-29,Joined,7,2,48.3
+RQ01209,4,6,Planning Engineer,Walk-in,2025-11-17,2025-12-31,,Offer Dropped,16,4,7.1
+RQ01210,4,6,QS Engineer,LinkedIn,2025-12-01,2025-12-26,2026-01-06,Joined,30,10,15.6
+RQ01211,4,6,Planning Engineer,Naukri,2026-02-11,2026-03-31,2026-04-21,Joined,33,12,12.1
+RQ01212,4,6,Planning Engineer,Employee Referral,2026-03-24,2026-05-01,2026-05-18,Joined,6,2,6.4
+RQ01213,4,6,Planning Engineer,LinkedIn,2026-03-23,2026-05-12,2026-06-03,Joined,28,10,19.6
+RQ01214,4,6,Planning Engineer,Consultant,2026-04-26,2026-05-23,2026-06-04,Joined,35,7,50.6
+RQ01215,4,6,Planning Engineer,Walk-in,2026-05-17,2026-07-08,2026-07-31,Joined,38,11,5.2
+RQ01216,4,6,QS Engineer,Walk-in,2026-05-03,2026-07-11,2026-08-10,Joined,25,8,7.1
+RQ01217,4,6,Planning Engineer,Naukri,2026-06-20,2026-08-08,,Offer Dropped,35,5,12.3
+RQ01218,4,6,Planning Engineer,Consultant,2026-09-03,2026-10-12,,Offer Dropped,28,7,78.0
+RQ01219,4,6,Planning Engineer,Consultant,2026-10-03,2026-11-02,2026-11-16,Joined,23,5,52.4
+RQ01220,4,6,Planning Engineer,Naukri,2026-10-27,2026-11-04,2026-11-08,Joined,35,6,12.1
+RQ01221,4,6,Planning Engineer,Consultant,2026-11-09,2026-11-30,,Offered,22,6,60.2
+RQ01222,4,7,Safety Steward,Naukri,2024-07-08,2024-08-19,2024-09-06,Joined,26,8,15.9
+RQ01223,4,7,Safety Steward,Consultant,2024-07-25,2024-08-10,2024-08-18,Joined,35,9,70.8
+RQ01224,4,7,Safety Officer,Internal Transfer,2024-07-07,2024-08-07,2024-08-21,Joined,39,13,4.4
+RQ01225,4,7,Safety Steward,Consultant,2024-07-09,2024-08-22,2024-09-11,Joined,18,7,71.2
+RQ01226,4,7,Safety Steward,Internal Transfer,2024-07-15,2024-08-27,2024-09-15,Joined,11,2,5.0
+RQ01227,4,7,Safety Steward,LinkedIn,2024-07-22,2024-08-07,2024-08-14,Joined,7,2,16.0
+RQ01228,4,7,Safety Steward,Walk-in,2024-07-20,2024-08-26,2024-09-12,Joined,20,3,7.5
+RQ01229,4,7,Safety Steward,LinkedIn,2024-07-03,2024-08-02,2024-08-16,Joined,15,3,19.2
+RQ01230,4,7,Safety Officer,Naukri,2024-07-03,2024-07-21,2024-07-30,Joined,14,2,15.2
+RQ01231,4,7,Safety Officer,LinkedIn,2024-07-10,2024-08-09,2024-08-22,Joined,22,7,13.8
+RQ01232,4,7,Safety Officer,Naukri,2024-07-02,2024-07-29,2024-08-10,Joined,16,6,10.5
+RQ01233,4,7,Safety Officer,LinkedIn,2024-07-24,2024-08-27,2024-09-11,Joined,25,9,20.4
+RQ01234,4,7,Safety Officer,Consultant,2024-09-22,2024-10-30,2024-11-16,Joined,22,7,51.0
+RQ01235,4,7,Safety Officer,LinkedIn,2024-10-07,2024-10-24,2024-11-01,Joined,12,3,12.8
+RQ01236,4,7,Safety Steward,Employee Referral,2025-01-18,2025-02-27,2025-03-17,Joined,35,13,4.9
+RQ01237,4,7,Safety Steward,LinkedIn,2025-03-17,2025-04-14,2025-04-27,Joined,24,7,19.2
+RQ01238,4,7,Safety Officer,Naukri,2025-05-07,2025-06-21,2025-07-11,Joined,31,5,16.0
+RQ01239,4,7,Safety Steward,Naukri,2025-05-05,2025-05-13,2025-05-17,Joined,28,8,14.1
+RQ01240,4,7,Safety Steward,Walk-in,2025-06-22,2025-08-04,2025-08-23,Joined,20,7,4.9
+RQ01241,4,7,Safety Officer,Employee Referral,2025-06-04,2025-07-06,2025-07-20,Joined,15,5,4.3
+RQ01242,4,7,Safety Officer,Employee Referral,2025-06-08,2025-07-11,2025-07-26,Joined,18,3,7.1
+RQ01243,4,7,Safety Officer,Naukri,2025-07-26,2025-09-21,2025-10-16,Joined,22,4,16.8
+RQ01244,4,7,Safety Steward,LinkedIn,2025-08-13,2025-09-14,2025-09-28,Joined,29,10,13.8
+RQ01245,4,7,Safety Officer,Walk-in,2025-09-13,2025-11-16,2025-12-14,Joined,35,13,7.2
+RQ01246,4,7,Safety Steward,Employee Referral,2025-09-22,2025-10-27,,Offer Dropped,11,3,4.4
+RQ01247,4,7,Safety Steward,Consultant,2025-10-06,2025-12-09,,Offer Dropped,8,1,77.9
+RQ01248,4,7,Safety Officer,Naukri,2025-10-16,2025-12-30,,Offer Dropped,19,6,17.7
+RQ01249,4,7,Safety Officer,Employee Referral,2025-10-08,2025-11-23,2025-12-14,Joined,23,6,7.0
+RQ01250,4,7,Safety Steward,Employee Referral,2025-11-25,2025-12-24,2026-01-06,Joined,28,5,7.4
+RQ01251,4,7,Safety Officer,Consultant,2025-11-16,2026-01-17,,Offer Dropped,19,4,55.9
+RQ01252,4,7,Safety Officer,Naukri,2025-12-02,2026-02-08,2026-03-10,Joined,20,5,16.0
+RQ01253,4,7,Safety Officer,Naukri,2025-12-24,2026-01-11,2026-01-20,Joined,29,6,13.8
+RQ01254,4,7,Safety Officer,Consultant,2026-01-06,2026-02-28,,Offer Dropped,30,7,43.5
+RQ01255,4,7,Safety Steward,Consultant,2026-05-06,2026-06-05,,Offer Dropped,20,3,71.8
+RQ01256,4,7,Safety Steward,Naukri,2026-05-21,2026-07-18,2026-08-12,Joined,6,2,17.0
+RQ01257,4,7,Safety Officer,LinkedIn,2026-07-18,2026-09-02,,Offer Dropped,11,1,19.1
+RQ01258,4,7,Safety Steward,Naukri,2026-08-03,2026-08-17,2026-08-23,Joined,30,5,13.3
+RQ01259,4,7,Safety Steward,Consultant,2026-09-14,2026-10-18,2026-11-02,Joined,19,4,73.8
+RQ01260,4,8,Lab Technician,Naukri,2024-07-21,2024-09-04,2024-09-24,Joined,31,8,13.3
+RQ01261,4,8,Lab Technician,Naukri,2024-07-12,2024-09-05,2024-09-29,Joined,16,4,10.3
+RQ01262,4,8,Lab Technician,LinkedIn,2024-07-01,2024-08-16,2024-09-05,Joined,9,1,21.2
+RQ01263,4,8,QA/QC Engineer,Naukri,2024-07-03,2024-09-16,2024-10-19,Joined,21,6,13.6
+RQ01264,4,8,QA/QC Engineer,Naukri,2024-07-21,2024-09-29,,Offer Dropped,31,11,12.2
+RQ01265,4,8,QA/QC Engineer,Naukri,2024-07-01,2024-08-18,2024-09-08,Joined,13,4,12.8
+RQ01266,4,8,QA/QC Engineer,LinkedIn,2024-07-20,2024-09-12,2024-10-06,Joined,26,9,13.6
+RQ01267,4,8,QA/QC Engineer,Employee Referral,2024-07-12,2024-07-29,2024-08-06,Joined,31,10,7.5
+RQ01268,4,8,QA/QC Engineer,Consultant,2024-07-01,2024-08-23,2024-09-15,Joined,9,2,74.9
+RQ01269,4,8,QA/QC Engineer,Naukri,2024-07-18,2024-08-28,2024-09-15,Joined,36,10,10.8
+RQ01270,4,8,QA/QC Engineer,Naukri,2024-09-24,2024-11-02,2024-11-19,Joined,35,7,17.8
+RQ01271,4,8,QA/QC Engineer,LinkedIn,2025-01-14,2025-02-04,2025-02-14,Joined,33,5,16.4
+RQ01272,4,8,QA/QC Engineer,Consultant,2025-02-24,2025-03-14,2025-03-23,Joined,28,8,65.3
+RQ01273,4,8,QA/QC Engineer,Employee Referral,2025-02-10,2025-02-28,2025-03-09,Joined,36,13,4.4
+RQ01274,4,8,Lab Technician,LinkedIn,2025-03-01,2025-03-19,,Offer Dropped,8,2,22.2
+RQ01275,4,8,Lab Technician,Internal Transfer,2025-05-08,2025-07-11,2025-08-08,Joined,28,10,7.3
+RQ01276,4,8,QA/QC Engineer,Naukri,2025-06-16,2025-08-04,2025-08-25,Joined,33,9,15.2
+RQ01277,4,8,Lab Technician,LinkedIn,2025-06-23,2025-07-30,,Offer Dropped,34,6,19.3
+RQ01278,4,8,Lab Technician,Consultant,2025-06-24,2025-07-26,2025-08-10,Joined,32,5,57.0
+RQ01279,4,8,Lab Technician,Naukri,2025-06-15,2025-07-22,2025-08-07,Joined,24,8,11.3
+RQ01280,4,8,Lab Technician,Naukri,2025-07-04,2025-08-04,2025-08-18,Joined,24,9,15.8
+RQ01281,4,8,Lab Technician,Naukri,2025-08-18,2025-09-18,2025-10-02,Joined,34,8,15.3
+RQ01282,4,8,QA/QC Engineer,Naukri,2025-09-01,2025-10-15,2025-11-03,Joined,32,12,17.5
+RQ01283,4,8,QA/QC Engineer,Employee Referral,2025-09-15,2025-10-10,2025-10-21,Joined,7,1,6.2
+RQ01284,4,8,QA/QC Engineer,LinkedIn,2025-10-12,2025-10-25,2025-10-31,Joined,30,5,17.1
+RQ01285,4,8,QA/QC Engineer,Naukri,2025-10-11,2025-11-22,2025-12-11,Joined,32,5,11.9
+RQ01286,4,8,QA/QC Engineer,Consultant,2025-11-16,2025-12-23,2026-01-09,Joined,22,3,78.8
+RQ01287,4,8,QA/QC Engineer,Naukri,2025-11-11,2026-01-03,2026-01-26,Joined,38,7,14.8
+RQ01288,4,8,QA/QC Engineer,Employee Referral,2025-12-23,2026-01-24,,Offer Dropped,36,12,5.5
+RQ01289,4,8,QA/QC Engineer,Naukri,2025-12-10,2025-12-27,,Offer Dropped,23,5,15.4
+RQ01290,4,8,QA/QC Engineer,LinkedIn,2026-01-19,2026-03-08,2026-03-29,Joined,23,6,15.0
+RQ01291,4,8,Lab Technician,Employee Referral,2026-03-10,2026-04-03,2026-04-14,Joined,39,6,5.4
+RQ01292,4,8,Lab Technician,Naukri,2026-03-05,2026-03-28,2026-04-08,Joined,35,6,11.1
+RQ01293,4,8,QA/QC Engineer,Consultant,2026-04-27,2026-05-20,2026-05-31,Joined,18,6,55.1
+RQ01294,4,8,QA/QC Engineer,Naukri,2026-05-18,2026-08-17,2026-09-26,Joined,20,5,16.3
+RQ01295,4,8,Lab Technician,Consultant,2026-09-27,2026-10-26,2026-11-08,Joined,23,7,67.8
+RQ01296,4,8,Lab Technician,Employee Referral,2026-10-04,2026-10-28,2026-11-08,Joined,14,4,5.2
+RQ01297,4,9,Electrical Engineer,Walk-in,2024-07-10,2024-08-02,2024-08-12,Joined,38,6,6.9
+RQ01298,4,9,Electrical Engineer,Naukri,2024-07-16,2024-09-03,2024-09-25,Joined,12,2,11.2
+RQ01299,4,9,HVAC Engineer,Internal Transfer,2024-07-08,2024-10-14,,Offer Dropped,16,3,4.6
+RQ01300,4,9,Electrical Engineer,Naukri,2024-07-01,2024-07-19,2024-07-27,Joined,7,2,15.0
+RQ01301,4,9,Plumbing Engineer,Naukri,2024-07-24,2024-08-18,2024-08-30,Joined,35,6,17.8
+RQ01302,4,9,Electrical Engineer,LinkedIn,2024-07-22,2024-09-13,2024-10-06,Joined,11,3,17.0
+RQ01303,4,9,Plumbing Engineer,Naukri,2024-07-27,2024-10-07,2024-11-08,Joined,30,5,11.4
+RQ01304,4,9,Plumbing Engineer,Naukri,2024-07-06,2024-08-03,2024-08-15,Joined,26,5,11.7
+RQ01305,4,9,Electrical Engineer,Employee Referral,2024-07-18,2024-08-08,2024-08-18,Joined,28,10,5.5
+RQ01306,4,9,Electrical Engineer,LinkedIn,2024-07-17,2024-08-04,2024-08-12,Joined,15,3,13.6
+RQ01307,4,9,Plumbing Engineer,Consultant,2024-07-26,2024-08-19,2024-08-30,Joined,30,6,47.2
+RQ01308,4,9,Electrical Engineer,Consultant,2024-07-09,2024-08-08,2024-08-22,Joined,20,5,52.0
+RQ01309,4,9,Electrical Engineer,Consultant,2024-07-26,2024-08-15,2024-08-24,Joined,6,2,63.7
+RQ01310,4,9,HVAC Engineer,Naukri,2024-07-06,2024-08-04,2024-08-17,Joined,9,2,12.2
+RQ01311,4,9,Plumbing Engineer,Consultant,2024-07-02,2024-08-10,,Offer Dropped,11,1,54.9
+RQ01312,4,9,Plumbing Engineer,Consultant,2024-07-11,2024-08-03,2024-08-14,Joined,37,13,68.8
+RQ01313,4,9,Electrical Engineer,LinkedIn,2024-07-07,2024-08-25,2024-09-15,Joined,36,5,22.8
+RQ01314,4,9,Electrical Engineer,Naukri,2024-07-24,2024-09-14,2024-10-07,Joined,28,6,17.1
+RQ01315,4,9,Plumbing Engineer,Naukri,2024-07-23,2024-09-01,,Offer Dropped,15,3,11.6
+RQ01316,4,9,Plumbing Engineer,Consultant,2024-07-16,2024-07-23,2024-07-27,Joined,7,2,51.4
+RQ01317,4,9,HVAC Engineer,LinkedIn,2024-07-09,2024-08-09,2024-08-23,Joined,37,9,14.4
+RQ01318,4,9,Electrical Engineer,Walk-in,2024-08-08,2024-08-17,2024-08-21,Joined,17,6,6.8
+RQ01319,4,9,Plumbing Engineer,Employee Referral,2024-09-08,2024-09-22,,Offer Dropped,10,2,6.2
+RQ01320,4,9,Plumbing Engineer,Naukri,2024-09-18,2024-10-23,2024-11-08,Joined,20,3,16.4
+RQ01321,4,9,Electrical Engineer,LinkedIn,2024-10-27,2024-11-14,2024-11-22,Joined,37,14,19.2
+RQ01322,4,9,Plumbing Engineer,Walk-in,2024-12-14,2025-02-26,2025-03-30,Joined,19,4,5.4
+RQ01323,4,9,Plumbing Engineer,Walk-in,2024-12-15,2025-01-03,2025-01-12,Joined,28,6,5.5
+RQ01324,4,9,Electrical Engineer,Employee Referral,2024-12-21,2025-01-14,2025-01-25,Joined,13,4,4.4
+RQ01325,4,9,HVAC Engineer,Naukri,2025-01-04,2025-01-20,2025-01-27,Joined,10,2,14.3
+RQ01326,4,9,Electrical Engineer,LinkedIn,2025-02-25,2025-05-16,,Offer Dropped,15,4,14.0
+RQ01327,4,9,Electrical Engineer,LinkedIn,2025-02-02,2025-04-02,2025-04-28,Joined,9,2,13.2
+RQ01328,4,9,HVAC Engineer,Naukri,2025-03-25,2025-05-05,2025-05-23,Joined,22,4,14.8
+RQ01329,4,9,HVAC Engineer,Employee Referral,2025-03-09,2025-03-29,2025-04-07,Joined,38,12,4.6
+RQ01330,4,9,HVAC Engineer,Naukri,2025-04-26,2025-07-03,2025-08-02,Joined,10,2,16.1
+RQ01331,4,9,Plumbing Engineer,Consultant,2025-04-17,2025-05-12,2025-05-23,Joined,8,2,73.1
+RQ01332,4,9,Plumbing Engineer,Internal Transfer,2025-05-19,2025-07-02,2025-07-22,Joined,36,6,6.1
+RQ01333,4,9,HVAC Engineer,Consultant,2025-05-20,2025-06-07,2025-06-15,Joined,7,1,73.3
+RQ01334,4,9,Plumbing Engineer,Naukri,2025-05-07,2025-06-22,2025-07-12,Joined,27,8,13.0
+RQ01335,4,9,Plumbing Engineer,Consultant,2025-06-27,2025-07-03,,Offer Dropped,29,4,77.0
+RQ01336,4,9,Plumbing Engineer,Consultant,2025-06-26,2025-07-19,2025-07-29,Joined,23,6,56.9
+RQ01337,4,9,HVAC Engineer,Naukri,2025-06-10,2025-08-17,2025-09-16,Joined,6,1,18.1
+RQ01338,4,9,Electrical Engineer,Naukri,2025-06-14,2025-07-02,,Offer Dropped,11,3,10.7
+RQ01339,4,9,Plumbing Engineer,Naukri,2025-07-15,2025-08-13,,Offer Dropped,15,4,15.2
+RQ01340,4,9,HVAC Engineer,Naukri,2025-07-15,2025-08-08,2025-08-19,Joined,24,5,11.6
+RQ01341,4,9,Plumbing Engineer,Naukri,2025-07-22,2025-08-11,2025-08-20,Joined,29,5,14.5
+RQ01342,4,9,HVAC Engineer,Naukri,2025-07-15,2025-08-11,,Offer Dropped,37,12,17.8
+RQ01343,4,9,Electrical Engineer,Naukri,2025-07-22,2025-08-28,2025-09-13,Joined,12,4,10.1
+RQ01344,4,9,HVAC Engineer,Consultant,2025-08-09,2025-09-02,2025-09-13,Joined,25,4,76.2
+RQ01345,4,9,Electrical Engineer,Walk-in,2025-08-20,2025-10-06,2025-10-27,Joined,31,4,5.7
+RQ01346,4,9,HVAC Engineer,Employee Referral,2025-08-11,2025-09-13,,Offer Dropped,32,11,6.4
+RQ01347,4,9,Plumbing Engineer,Consultant,2025-08-16,2025-09-16,2025-09-30,Joined,11,3,51.8
+RQ01348,4,9,Plumbing Engineer,Consultant,2025-09-01,2025-09-29,2025-10-11,Joined,20,6,79.8
+RQ01349,4,9,Electrical Engineer,Naukri,2025-09-09,2025-10-09,2025-10-22,Joined,14,2,11.2
+RQ01350,4,9,HVAC Engineer,LinkedIn,2025-09-15,2025-10-13,2025-10-25,Joined,18,4,12.9
+RQ01351,4,9,Plumbing Engineer,Naukri,2025-09-01,2025-10-11,2025-10-29,Joined,33,12,10.5
+RQ01352,4,9,Plumbing Engineer,Naukri,2025-09-07,2025-09-29,2025-10-09,Joined,26,10,9.9
+RQ01353,4,9,Electrical Engineer,Naukri,2025-09-10,2025-10-07,2025-10-19,Joined,27,8,10.6
+RQ01354,4,9,Plumbing Engineer,Consultant,2025-09-23,2025-11-17,,Offer Dropped,26,6,59.4
+RQ01355,4,9,HVAC Engineer,LinkedIn,2025-10-05,2025-10-11,2025-10-14,Joined,9,3,20.7
+RQ01356,4,9,Plumbing Engineer,Internal Transfer,2025-10-01,2025-11-20,2025-12-12,Joined,11,4,5.7
+RQ01357,4,9,Plumbing Engineer,Naukri,2025-10-07,2025-10-31,2025-11-11,Joined,24,9,10.8
+RQ01358,4,9,HVAC Engineer,Employee Referral,2025-10-10,2025-12-01,2025-12-24,Joined,36,6,4.8
+RQ01359,4,9,Electrical Engineer,Consultant,2025-10-10,2025-11-05,,Offer Dropped,24,6,63.4
+RQ01360,4,9,Electrical Engineer,Naukri,2025-11-22,2026-01-31,2026-03-02,Joined,14,5,13.0
+RQ01361,4,9,Plumbing Engineer,Employee Referral,2025-11-13,2025-12-22,2026-01-08,Joined,23,7,7.7
+RQ01362,4,9,Plumbing Engineer,Naukri,2025-11-13,2025-12-29,2026-01-19,Joined,15,2,18.1
+RQ01363,4,9,HVAC Engineer,Employee Referral,2025-11-04,2025-12-03,2025-12-16,Joined,25,6,4.2
+RQ01364,4,9,Plumbing Engineer,Employee Referral,2025-12-06,2025-12-27,2026-01-05,Joined,30,5,5.6
+RQ01365,4,9,HVAC Engineer,Naukri,2025-12-23,2026-01-10,2026-01-19,Joined,29,8,13.4
+RQ01366,4,9,Electrical Engineer,Internal Transfer,2025-12-20,2026-03-11,2026-04-15,Joined,8,1,4.9
+RQ01367,4,9,HVAC Engineer,Consultant,2025-12-26,2026-01-10,,Offer Dropped,28,7,59.0
+RQ01368,4,9,HVAC Engineer,LinkedIn,2026-01-21,2026-02-20,2026-03-05,Joined,13,3,19.2
+RQ01369,4,9,Electrical Engineer,LinkedIn,2026-02-22,2026-04-29,2026-05-28,Joined,9,3,14.0
+RQ01370,4,9,HVAC Engineer,Walk-in,2026-02-01,2026-04-02,2026-04-29,Joined,32,8,4.5
+RQ01371,4,9,Plumbing Engineer,Naukri,2026-03-19,2026-03-28,2026-04-02,Joined,16,5,13.3
+RQ01372,4,9,HVAC Engineer,Consultant,2026-04-08,2026-04-24,2026-05-01,Joined,10,3,67.7
+RQ01373,4,9,HVAC Engineer,Employee Referral,2026-04-05,2026-05-23,2026-06-13,Joined,9,3,4.6
+RQ01374,4,9,Plumbing Engineer,Consultant,2026-04-07,2026-05-01,2026-05-12,Joined,38,11,72.5
+RQ01375,4,9,Plumbing Engineer,Consultant,2026-06-10,2026-08-02,,Offer Dropped,34,5,56.3
+RQ01376,4,9,Electrical Engineer,Consultant,2026-07-26,2026-08-23,2026-09-04,Joined,22,3,61.7
+RQ01377,4,9,Plumbing Engineer,Naukri,2026-10-24,2026-11-25,,Offered,25,5,15.2
+RQ01378,4,9,Electrical Engineer,Internal Transfer,2026-10-18,2026-11-27,,Offered,35,13,4.2
+RQ01379,4,9,Electrical Engineer,Naukri,2026-10-12,2026-11-30,,Offered,31,9,13.0
+RQ01380,5,1,HR Executive,Employee Referral,2024-04-23,2024-04-30,2024-05-04,Joined,27,10,6.3
+RQ01381,5,1,Site HR Officer,Naukri,2024-04-24,2024-05-23,2024-06-05,Joined,30,6,11.6
+RQ01382,5,1,HR Executive,Employee Referral,2024-12-19,2025-01-08,2025-01-17,Joined,12,2,6.9
+RQ01383,5,1,Site HR Officer,Consultant,2025-03-08,2025-04-20,2025-05-09,Joined,33,10,69.5
+RQ01384,5,1,Site HR Officer,Employee Referral,2025-03-09,2025-03-23,2025-03-29,Joined,6,1,7.7
+RQ01385,5,1,HR Executive,Employee Referral,2026-03-11,2026-04-21,2026-05-09,Joined,26,6,6.6
+RQ01386,5,1,HR Executive,Naukri,2026-08-21,2026-09-18,2026-09-30,Joined,20,6,11.7
+RQ01387,5,2,Project Engineer,Internal Transfer,2024-04-19,2024-04-29,2024-05-04,Joined,30,11,7.8
+RQ01388,5,2,Project Manager,LinkedIn,2024-04-18,2024-06-11,2024-07-05,Joined,10,3,13.8
+RQ01389,5,2,Project Manager,Naukri,2024-04-21,2024-06-16,2024-07-11,Joined,16,2,17.9
+RQ01390,5,2,Sr. Project Engineer,Employee Referral,2024-04-15,2024-05-19,2024-06-03,Joined,33,8,5.4
+RQ01391,5,2,Sr. Project Engineer,LinkedIn,2024-04-04,2024-05-08,2024-05-23,Joined,36,9,23.0
+RQ01392,5,2,Sr. Project Engineer,Walk-in,2024-04-20,2024-06-11,2024-07-04,Joined,29,5,6.3
+RQ01393,5,2,Project Engineer,Naukri,2024-07-07,2024-07-21,2024-07-27,Joined,34,7,15.4
+RQ01394,5,2,Project Engineer,Naukri,2024-08-13,2024-09-21,,Offer Dropped,36,11,15.6
+RQ01395,5,2,Sr. Project Engineer,Naukri,2024-09-26,2024-10-19,2024-10-29,Joined,24,9,11.3
+RQ01396,5,2,Sr. Project Engineer,Internal Transfer,2024-10-07,2024-11-06,,Offer Dropped,23,9,6.7
+RQ01397,5,2,Project Engineer,Employee Referral,2024-11-02,2025-01-01,2025-01-28,Joined,16,5,7.4
+RQ01398,5,2,Project Engineer,LinkedIn,2024-12-19,2024-12-31,2025-01-06,Joined,7,2,22.6
+RQ01399,5,2,Project Engineer,Naukri,2024-12-05,2025-01-03,2025-01-16,Joined,33,11,17.2
+RQ01400,5,2,Sr. Project Engineer,Employee Referral,2025-01-17,2025-01-31,2025-02-07,Joined,33,6,5.7
+RQ01401,5,2,Project Manager,Walk-in,2025-01-26,2025-03-20,2025-04-13,Joined,30,7,4.9
+RQ01402,5,2,Project Engineer,Naukri,2025-02-15,2025-02-28,2025-03-06,Joined,29,5,13.0
+RQ01403,5,2,Project Engineer,Employee Referral,2025-02-17,2025-03-02,2025-03-08,Joined,22,8,4.9
+RQ01404,5,2,Project Engineer,Naukri,2025-02-25,2025-03-02,,Offer Dropped,22,6,16.6
+RQ01405,5,2,Project Engineer,LinkedIn,2025-03-25,2025-05-06,,Offer Dropped,37,12,20.0
+RQ01406,5,2,Project Manager,Consultant,2025-03-25,2025-04-11,2025-04-19,Joined,6,1,45.2
+RQ01407,5,2,Project Engineer,Consultant,2025-04-10,2025-04-22,2025-04-28,Joined,10,1,80.2
+RQ01408,5,2,Project Engineer,Consultant,2025-05-08,2025-06-13,2025-06-29,Joined,26,5,64.1
+RQ01409,5,2,Project Manager,Internal Transfer,2025-07-09,2025-07-19,,Offer Dropped,24,6,5.0
+RQ01410,5,2,Project Engineer,Consultant,2025-09-20,2025-10-06,2025-10-13,Joined,32,8,62.5
+RQ01411,5,2,Project Manager,Internal Transfer,2025-10-24,2025-11-16,2025-11-26,Joined,20,7,4.9
+RQ01412,5,2,Sr. Project Engineer,LinkedIn,2025-12-04,2025-12-13,2025-12-18,Joined,9,3,22.0
+RQ01413,5,2,Project Manager,Employee Referral,2026-07-21,2026-08-29,2026-09-16,Joined,29,4,7.2
+RQ01414,5,2,Project Engineer,Walk-in,2026-08-17,2026-08-27,2026-09-01,Joined,39,12,4.8
+RQ01415,5,2,Sr. Project Engineer,Internal Transfer,2026-09-18,2026-10-12,2026-10-23,Joined,39,7,7.6
+RQ01416,5,3,Billing Engineer,Employee Referral,2024-04-04,2024-05-27,2024-06-20,Joined,16,2,6.0
+RQ01417,5,3,Billing Engineer,Naukri,2024-04-15,2024-05-10,2024-05-21,Joined,17,3,17.9
+RQ01418,5,3,Site Accountant,Naukri,2024-04-12,2024-05-03,2024-05-12,Joined,36,9,17.2
+RQ01419,5,3,Billing Engineer,Employee Referral,2024-04-23,2024-05-18,2024-05-29,Joined,31,12,4.5
+RQ01420,5,3,Billing Engineer,Internal Transfer,2024-04-25,2024-05-15,2024-05-24,Joined,30,9,4.9
+RQ01421,5,3,Billing Engineer,Consultant,2024-11-02,2024-11-19,2024-11-27,Joined,14,2,76.6
+RQ01422,5,3,Billing Engineer,Employee Referral,2025-01-09,2025-02-15,,Offer Dropped,19,3,5.8
+RQ01423,5,3,Billing Engineer,Employee Referral,2025-02-03,2025-02-20,2025-02-28,Joined,6,2,5.4
+RQ01424,5,3,Billing Engineer,Employee Referral,2025-02-11,2025-03-01,2025-03-10,Joined,18,4,5.3
+RQ01425,5,3,Site Accountant,Employee Referral,2025-02-17,2025-03-10,2025-03-20,Joined,7,2,7.4
+RQ01426,5,3,Site Accountant,LinkedIn,2025-04-10,2025-05-05,,Offer Dropped,6,2,16.2
+RQ01427,5,3,Billing Engineer,Employee Referral,2025-05-03,2025-06-11,2025-06-28,Joined,21,7,7.5
+RQ01428,5,3,Billing Engineer,Naukri,2025-07-14,2025-08-04,2025-08-13,Joined,27,5,16.7
+RQ01429,5,3,Site Accountant,Employee Referral,2026-06-18,2026-07-25,2026-08-11,Joined,28,9,6.4
+RQ01430,5,4,Store Keeper,Naukri,2024-04-27,2024-05-19,2024-05-29,Joined,30,5,15.8
+RQ01431,5,4,Store Keeper,Walk-in,2024-04-01,2024-05-02,2024-05-16,Joined,21,4,7.2
+RQ01432,5,4,Purchase Officer,Naukri,2024-04-25,2024-05-13,2024-05-22,Joined,6,1,16.2
+RQ01433,5,4,Purchase Officer,Naukri,2024-04-13,2024-05-01,2024-05-09,Joined,30,11,17.2
+RQ01434,5,4,Store Keeper,Naukri,2024-07-22,2024-08-05,2024-08-11,Joined,31,7,12.1
+RQ01435,5,4,Purchase Officer,Employee Referral,2024-09-06,2024-09-27,2024-10-06,Joined,38,9,7.1
+RQ01436,5,4,Store Keeper,Naukri,2024-10-21,2024-11-06,2024-11-14,Joined,23,6,13.0
+RQ01437,5,4,Purchase Officer,Naukri,2024-10-12,2024-11-23,2024-12-11,Joined,21,6,16.5
+RQ01438,5,4,Purchase Officer,LinkedIn,2024-11-07,2024-12-05,2024-12-18,Joined,24,8,15.7
+RQ01439,5,4,Store Keeper,Naukri,2024-12-22,2025-01-18,2025-01-30,Joined,24,4,14.9
+RQ01440,5,4,Purchase Officer,Employee Referral,2025-01-21,2025-01-26,2025-01-29,Joined,21,7,4.4
+RQ01441,5,4,Store Keeper,Naukri,2025-02-07,2025-02-16,,Offer Dropped,23,4,16.6
+RQ01442,5,4,Purchase Officer,Naukri,2025-03-16,2025-04-15,2025-04-28,Joined,17,6,14.0
+RQ01443,5,4,Store Keeper,Walk-in,2025-03-23,2025-04-10,2025-04-19,Joined,17,3,5.9
+RQ01444,5,4,Purchase Officer,Naukri,2025-06-14,2025-07-24,2025-08-11,Joined,27,9,12.8
+RQ01445,5,4,Purchase Officer,Employee Referral,2025-06-14,2025-06-24,2025-06-29,Joined,8,3,4.4
+RQ01446,5,4,Store Keeper,Naukri,2025-11-14,2025-12-14,,Offer Dropped,17,6,9.9
+RQ01447,5,4,Store Keeper,Internal Transfer,2025-12-09,2025-12-24,2025-12-31,Joined,30,6,5.0
+RQ01448,5,4,Store Keeper,Employee Referral,2025-12-20,2025-12-25,2025-12-28,Joined,19,6,5.4
+RQ01449,5,4,Store Keeper,LinkedIn,2026-06-08,2026-07-24,2026-08-14,Joined,6,1,21.5
+RQ01450,5,4,Store Keeper,LinkedIn,2026-08-18,2026-09-14,2026-09-26,Joined,22,3,20.1
+RQ01451,5,5,Site Engineer,Naukri,2024-04-20,2024-05-08,2024-05-17,Joined,6,2,16.6
+RQ01452,5,5,Sr. Site Engineer,Naukri,2024-04-11,2024-05-07,2024-05-19,Joined,13,4,15.2
+RQ01453,5,5,Foreman,Consultant,2024-04-11,2024-05-16,2024-06-01,Joined,18,6,73.7
+RQ01454,5,5,Site Engineer,Employee Referral,2024-04-08,2024-05-22,2024-06-11,Joined,23,7,5.8
+RQ01455,5,5,Site Engineer,Internal Transfer,2024-04-04,2024-05-13,2024-05-31,Joined,8,2,6.5
+RQ01456,5,5,Site Engineer,Employee Referral,2024-04-04,2024-04-29,2024-05-11,Joined,30,7,6.1
+RQ01457,5,5,Site Engineer,LinkedIn,2024-04-07,2024-04-30,2024-05-10,Joined,37,11,16.4
+RQ01458,5,5,Sr. Site Engineer,Consultant,2024-04-08,2024-05-05,2024-05-17,Joined,8,2,70.3
+RQ01459,5,5,Foreman,LinkedIn,2024-04-20,2024-05-18,2024-05-31,Joined,11,2,14.7
+RQ01460,5,5,Site Engineer,LinkedIn,2024-04-12,2024-05-14,,Offer Dropped,37,11,16.6
+RQ01461,5,5,Sr. Site Engineer,Naukri,2024-04-25,2024-06-04,2024-06-22,Joined,20,5,13.7
+RQ01462,5,5,Sr. Site Engineer,Consultant,2024-04-05,2024-05-25,2024-06-16,Joined,37,11,57.3
+RQ01463,5,5,Supervisor,Consultant,2024-04-09,2024-05-02,2024-05-12,Joined,13,4,50.6
+RQ01464,5,5,Supervisor,Walk-in,2024-04-12,2024-05-17,2024-06-01,Joined,15,4,5.6
+RQ01465,5,5,Foreman,Consultant,2024-04-17,2024-06-01,2024-06-21,Joined,38,11,76.4
+RQ01466,5,5,Foreman,Consultant,2024-04-20,2024-05-04,2024-05-11,Joined,13,4,64.1
+RQ01467,5,5,Site Engineer,Employee Referral,2024-04-15,2024-05-22,2024-06-08,Joined,12,2,6.1
+RQ01468,5,5,Site Engineer,Naukri,2024-06-14,2024-07-15,2024-07-29,Joined,8,2,13.4
+RQ01469,5,5,Sr. Site Engineer,Internal Transfer,2024-06-16,2024-07-02,2024-07-09,Joined,11,4,6.6
+RQ01470,5,5,Site Engineer,Naukri,2024-08-14,2024-09-25,,Offer Dropped,6,1,14.5
+RQ01471,5,5,Site Engineer,LinkedIn,2024-09-01,2024-09-06,2024-09-09,Joined,6,1,20.1
+RQ01472,5,5,Sr. Site Engineer,Consultant,2024-09-12,2024-09-19,2024-09-22,Joined,11,2,59.7
+RQ01473,5,5,Supervisor,Naukri,2024-10-23,2024-11-22,,Offer Dropped,30,7,17.6
+RQ01474,5,5,Supervisor,Walk-in,2024-10-18,2024-12-16,2025-01-11,Joined,31,11,4.8
+RQ01475,5,5,Supervisor,Consultant,2024-11-21,2024-12-08,2024-12-16,Joined,39,5,71.8
+RQ01476,5,5,Foreman,Consultant,2024-11-20,2024-12-13,2024-12-23,Joined,19,6,61.5
+RQ01477,5,5,Site Engineer,Employee Referral,2024-11-26,2024-12-10,2024-12-17,Joined,23,5,6.6
+RQ01478,5,5,Site Engineer,LinkedIn,2024-11-11,2024-12-05,2024-12-16,Joined,32,8,21.0
+RQ01479,5,5,Site Engineer,Naukri,2024-11-17,2024-12-09,2024-12-19,Joined,24,8,10.0
+RQ01480,5,5,Supervisor,Naukri,2024-12-07,2025-01-21,2025-02-10,Joined,14,2,15.2
+RQ01481,5,5,Supervisor,Consultant,2024-12-19,2025-01-30,2025-02-17,Joined,38,12,45.6
+RQ01482,5,5,Supervisor,Naukri,2024-12-02,2025-01-20,,Offer Dropped,31,6,14.3
+RQ01483,5,5,Foreman,Consultant,2024-12-25,2025-01-17,2025-01-27,Joined,14,3,56.7
+RQ01484,5,5,Foreman,Naukri,2024-12-05,2025-01-30,2025-02-23,Joined,31,11,13.5
+RQ01485,5,5,Sr. Site Engineer,Naukri,2024-12-04,2024-12-28,2025-01-08,Joined,10,2,17.3
+RQ01486,5,5,Foreman,LinkedIn,2025-01-06,2025-01-18,2025-01-24,Joined,8,2,17.3
+RQ01487,5,5,Supervisor,Naukri,2025-01-02,2025-01-24,2025-02-03,Joined,15,5,16.0
+RQ01488,5,5,Site Engineer,LinkedIn,2025-01-19,2025-03-13,2025-04-05,Joined,37,6,22.3
+RQ01489,5,5,Foreman,Employee Referral,2025-01-23,2025-02-10,2025-02-19,Joined,9,2,7.3
+RQ01490,5,5,Foreman,Naukri,2025-01-22,2025-01-31,2025-02-05,Joined,17,6,16.9
+RQ01491,5,5,Supervisor,Naukri,2025-02-02,2025-03-25,2025-04-17,Joined,13,4,11.0
+RQ01492,5,5,Foreman,Naukri,2025-02-23,2025-04-15,2025-05-08,Joined,21,6,12.4
+RQ01493,5,5,Supervisor,Consultant,2025-02-13,2025-02-18,2025-02-21,Joined,36,10,71.7
+RQ01494,5,5,Site Engineer,Internal Transfer,2025-02-01,2025-02-25,2025-03-08,Joined,27,4,6.9
+RQ01495,5,5,Supervisor,Internal Transfer,2025-02-02,2025-03-09,2025-03-24,Joined,36,10,6.0
+RQ01496,5,5,Sr. Site Engineer,Employee Referral,2025-03-02,2025-03-14,2025-03-20,Joined,33,10,6.7
+RQ01497,5,5,Sr. Site Engineer,Naukri,2025-03-22,2025-04-02,2025-04-07,Joined,15,4,10.9
+RQ01498,5,5,Foreman,Naukri,2025-03-16,2025-05-04,2025-05-26,Joined,38,10,15.2
+RQ01499,5,5,Site Engineer,Naukri,2025-03-14,2025-04-02,2025-04-11,Joined,16,2,16.2
+RQ01500,5,5,Foreman,Employee Referral,2025-04-23,2025-04-29,,Offer Dropped,19,3,4.3
+RQ01501,5,5,Sr. Site Engineer,Naukri,2025-04-01,2025-05-13,2025-06-01,Joined,37,10,14.4
+RQ01502,5,5,Site Engineer,Employee Referral,2025-04-02,2025-04-23,2025-05-03,Joined,28,9,5.8
+RQ01503,5,5,Site Engineer,Consultant,2025-05-16,2025-05-30,2025-06-06,Joined,7,1,62.4
+RQ01504,5,5,Sr. Site Engineer,Employee Referral,2025-07-11,2025-08-20,2025-09-07,Joined,28,7,7.7
+RQ01505,5,5,Sr. Site Engineer,Naukri,2025-09-07,2025-10-03,,Offer Dropped,35,13,11.9
+RQ01506,5,5,Foreman,LinkedIn,2026-03-05,2026-03-10,2026-03-13,Joined,17,4,17.9
+RQ01507,5,5,Site Engineer,Employee Referral,2026-03-04,2026-04-01,2026-04-14,Joined,15,2,7.3
+RQ01508,5,5,Supervisor,Employee Referral,2026-04-20,2026-04-29,2026-05-03,Joined,14,5,7.8
+RQ01509,5,5,Supervisor,Consultant,2026-07-24,2026-08-10,,Offer Dropped,20,4,74.1
+RQ01510,5,5,Supervisor,Naukri,2026-10-22,2026-11-19,,Offered,38,9,10.5
+RQ01511,5,5,Site Engineer,Naukri,2026-10-05,2026-10-14,2026-10-19,Joined,37,11,11.4
+RQ01512,5,6,QS Engineer,Walk-in,2024-04-25,2024-05-31,,Offer Dropped,33,12,7.2
+RQ01513,5,6,QS Engineer,Naukri,2024-04-02,2024-05-21,,Offer Dropped,18,4,18.2
+RQ01514,5,6,QS Engineer,Employee Referral,2024-04-17,2024-05-26,2024-06-13,Joined,11,3,6.5
+RQ01515,5,6,QS Engineer,LinkedIn,2024-09-21,2024-10-07,2024-10-15,Joined,13,2,16.6
+RQ01516,5,6,Planning Engineer,LinkedIn,2024-11-10,2024-11-17,2024-11-20,Joined,20,7,13.4
+RQ01517,5,6,Planning Engineer,Internal Transfer,2025-01-22,2025-03-04,2025-03-22,Joined,17,3,5.3
+RQ01518,5,6,QS Engineer,Walk-in,2025-02-14,2025-02-27,2025-03-05,Joined,6,2,4.4
+RQ01519,5,6,QS Engineer,Walk-in,2025-04-09,2025-04-27,2025-05-06,Joined,13,4,7.1
+RQ01520,5,6,Planning Engineer,Employee Referral,2025-06-20,2025-08-01,,Offer Dropped,16,5,5.3
+RQ01521,5,6,QS Engineer,Walk-in,2026-01-11,2026-01-19,2026-01-23,Joined,12,3,6.1
+RQ01522,5,6,QS Engineer,Naukri,2026-08-02,2026-08-20,2026-08-28,Joined,30,11,18.2
+RQ01523,5,7,Safety Officer,Employee Referral,2024-04-13,2024-05-17,2024-06-01,Joined,17,5,6.9
+RQ01524,5,7,Safety Steward,Consultant,2024-04-04,2024-04-25,2024-05-04,Joined,18,2,60.9
+RQ01525,5,7,Safety Steward,Consultant,2024-04-13,2024-04-29,2024-05-06,Joined,20,3,78.1
+RQ01526,5,7,Safety Steward,Internal Transfer,2024-04-01,2024-04-22,2024-05-02,Joined,38,12,5.5
+RQ01527,5,7,Safety Steward,Internal Transfer,2024-08-20,2024-09-18,2024-10-01,Joined,6,1,5.6
+RQ01528,5,7,Safety Steward,Employee Referral,2024-09-01,2024-09-24,2024-10-04,Joined,20,7,7.5
+RQ01529,5,7,Safety Officer,Walk-in,2024-11-20,2024-12-11,2024-12-20,Joined,12,2,7.7
+RQ01530,5,7,Safety Steward,Consultant,2024-12-06,2024-12-13,2024-12-17,Joined,33,11,62.2
+RQ01531,5,7,Safety Steward,Employee Referral,2025-01-08,2025-01-24,2025-01-31,Joined,10,3,7.5
+RQ01532,5,7,Safety Officer,Consultant,2025-02-01,2025-02-19,2025-02-28,Joined,36,10,43.4
+RQ01533,5,7,Safety Steward,Employee Referral,2025-03-04,2025-03-27,2025-04-07,Joined,28,7,4.7
+RQ01534,5,7,Safety Officer,Employee Referral,2025-05-15,2025-07-22,2025-08-21,Joined,12,2,4.6
+RQ01535,5,7,Safety Officer,Naukri,2025-06-15,2025-06-29,2025-07-05,Joined,36,12,14.0
+RQ01536,5,7,Safety Officer,LinkedIn,2025-08-12,2025-10-02,2025-10-25,Joined,13,4,21.3
+RQ01537,5,7,Safety Steward,Consultant,2026-02-14,2026-03-04,2026-03-13,Joined,17,6,73.2
+RQ01538,5,7,Safety Officer,Employee Referral,2026-04-01,2026-04-15,2026-04-21,Joined,12,2,7.6
+RQ01539,5,7,Safety Officer,Consultant,2026-07-17,2026-08-13,2026-08-25,Joined,14,4,64.3
+RQ01540,5,7,Safety Officer,Naukri,2026-11-02,,,Open,30,5,12.6
+RQ01541,5,7,Safety Officer,LinkedIn,2026-11-27,,,Open,15,2,15.2
+RQ01542,5,8,QA/QC Engineer,Consultant,2024-04-24,2024-05-07,2024-05-13,Joined,18,5,56.4
+RQ01543,5,8,QA/QC Engineer,Naukri,2024-04-20,2024-05-06,2024-05-13,Joined,17,5,14.7
+RQ01544,5,8,Lab Technician,Consultant,2024-04-25,2024-05-01,2024-05-04,Joined,38,7,66.7
+RQ01545,5,8,Lab Technician,Naukri,2024-04-25,2024-06-17,2024-07-11,Joined,24,5,15.1
+RQ01546,5,8,QA/QC Engineer,Consultant,2024-09-26,2024-11-27,,Offer Dropped,33,9,77.9
+RQ01547,5,8,QA/QC Engineer,Consultant,2024-11-10,2024-12-15,,Offer Dropped,14,3,77.7
+RQ01548,5,8,Lab Technician,Naukri,2024-12-14,2025-01-19,2025-02-04,Joined,37,8,15.2
+RQ01549,5,8,QA/QC Engineer,Naukri,2024-12-07,2025-01-09,2025-01-24,Joined,28,8,12.7
+RQ01550,5,8,Lab Technician,Naukri,2025-01-06,2025-01-23,2025-01-31,Joined,34,9,14.0
+RQ01551,5,8,QA/QC Engineer,Walk-in,2025-02-17,2025-03-13,2025-03-24,Joined,20,4,6.6
+RQ01552,5,8,QA/QC Engineer,Naukri,2025-03-12,2025-04-04,2025-04-15,Joined,29,8,16.2
+RQ01553,5,8,QA/QC Engineer,Naukri,2025-03-24,2025-04-07,2025-04-13,Joined,38,7,16.4
+RQ01554,5,8,Lab Technician,Consultant,2025-12-04,2025-12-20,2025-12-27,Joined,24,7,57.2
+RQ01555,5,8,QA/QC Engineer,Employee Referral,2025-12-22,2026-01-14,2026-01-25,Joined,14,4,7.1
+RQ01556,5,8,QA/QC Engineer,Consultant,2026-03-05,2026-03-21,2026-03-29,Joined,35,8,49.7
+RQ01557,5,8,Lab Technician,Naukri,2026-04-15,2026-05-24,2026-06-10,Joined,25,9,12.7
+RQ01558,5,8,Lab Technician,Naukri,2026-04-16,2026-05-16,2026-05-29,Joined,39,8,11.3
+RQ01559,5,8,QA/QC Engineer,Employee Referral,2026-08-04,2026-08-22,2026-08-31,Joined,29,6,6.6
+RQ01560,5,8,Lab Technician,Walk-in,2026-09-17,2026-10-19,2026-11-03,Joined,19,6,7.7
+RQ01561,5,9,Electrical Engineer,LinkedIn,2024-04-23,2024-05-05,2024-05-11,Joined,24,4,14.2
+RQ01562,5,9,Electrical Engineer,Internal Transfer,2024-04-18,2024-05-14,2024-05-26,Joined,29,5,6.0
+RQ01563,5,9,HVAC Engineer,Employee Referral,2024-04-26,2024-05-21,2024-06-02,Joined,17,6,4.9
+RQ01564,5,9,Electrical Engineer,LinkedIn,2024-04-03,2024-05-15,2024-06-02,Joined,13,3,14.8
+RQ01565,5,9,Plumbing Engineer,LinkedIn,2024-04-16,2024-04-21,2024-04-24,Joined,10,2,19.8
+RQ01566,5,9,Plumbing Engineer,Consultant,2024-04-13,2024-05-20,2024-06-05,Joined,33,7,75.0
+RQ01567,5,9,Plumbing Engineer,Consultant,2024-04-05,2024-04-28,2024-05-09,Joined,25,9,65.9
+RQ01568,5,9,Electrical Engineer,Employee Referral,2024-04-12,2024-05-07,2024-05-18,Joined,30,4,4.3
+RQ01569,5,9,HVAC Engineer,Consultant,2024-04-04,2024-05-17,2024-06-05,Joined,39,13,79.3
+RQ01570,5,9,HVAC Engineer,Naukri,2024-04-13,2024-05-01,2024-05-10,Joined,23,4,16.9
+RQ01571,5,9,Electrical Engineer,Internal Transfer,2024-04-12,2024-04-26,2024-05-02,Joined,30,9,6.0
+RQ01572,5,9,Electrical Engineer,Consultant,2024-08-17,2024-09-13,2024-09-25,Joined,16,6,80.3
+RQ01573,5,9,HVAC Engineer,Employee Referral,2024-08-01,2024-08-13,2024-08-19,Joined,21,8,4.6
+RQ01574,5,9,Plumbing Engineer,Consultant,2024-09-26,2024-10-10,2024-10-17,Joined,25,6,67.0
+RQ01575,5,9,Plumbing Engineer,LinkedIn,2024-09-14,2024-10-10,2024-10-22,Joined,37,14,15.3
+RQ01576,5,9,Electrical Engineer,LinkedIn,2024-10-10,2024-11-19,2024-12-07,Joined,7,2,18.1
+RQ01577,5,9,Plumbing Engineer,Naukri,2024-11-16,2024-12-03,2024-12-11,Joined,10,3,13.4
+RQ01578,5,9,HVAC Engineer,Consultant,2024-11-15,2024-12-29,2025-01-18,Joined,14,3,45.9
+RQ01579,5,9,Plumbing Engineer,Naukri,2024-11-13,2024-12-06,2024-12-16,Joined,16,3,13.1
+RQ01580,5,9,Electrical Engineer,LinkedIn,2024-12-14,2025-01-22,,Offer Dropped,24,4,20.0
+RQ01581,5,9,HVAC Engineer,Walk-in,2024-12-18,2024-12-27,2025-01-01,Joined,23,8,5.7
+RQ01582,5,9,Plumbing Engineer,Internal Transfer,2025-01-16,2025-02-01,2025-02-09,Joined,29,10,7.4
+RQ01583,5,9,Electrical Engineer,Employee Referral,2025-01-17,2025-01-23,2025-01-26,Joined,22,5,5.5
+RQ01584,5,9,HVAC Engineer,Consultant,2025-01-07,2025-02-22,2025-03-14,Joined,10,3,52.1
+RQ01585,5,9,Plumbing Engineer,Employee Referral,2025-02-01,2025-02-10,2025-02-15,Joined,23,7,7.2
+RQ01586,5,9,Electrical Engineer,Naukri,2025-02-04,2025-03-18,2025-04-05,Joined,12,3,16.4
+RQ01587,5,9,Plumbing Engineer,Employee Referral,2025-03-27,2025-04-26,,Offer Dropped,31,8,6.5
+RQ01588,5,9,Plumbing Engineer,Naukri,2025-03-15,2025-03-24,2025-03-28,Joined,11,3,10.5
+RQ01589,5,9,Electrical Engineer,Employee Referral,2025-04-05,2025-04-21,2025-04-29,Joined,6,1,7.0
+RQ01590,5,9,Electrical Engineer,Walk-in,2025-04-06,2025-04-24,2025-05-03,Joined,12,2,4.5
+RQ01591,5,9,Plumbing Engineer,Naukri,2025-04-17,2025-06-14,2025-07-09,Joined,37,5,13.0
+RQ01592,5,9,HVAC Engineer,Employee Referral,2025-04-15,2025-05-02,2025-05-10,Joined,6,1,5.6
+RQ01593,5,9,Electrical Engineer,Internal Transfer,2025-05-21,2025-06-24,2025-07-09,Joined,11,3,6.0
+RQ01594,5,9,Plumbing Engineer,LinkedIn,2025-06-12,2025-07-03,2025-07-12,Joined,19,7,20.7
+RQ01595,5,9,Electrical Engineer,Employee Referral,2025-07-02,2025-07-29,2025-08-10,Joined,39,9,5.1
+RQ01596,5,9,HVAC Engineer,Internal Transfer,2025-08-17,2025-09-16,2025-09-30,Joined,8,2,5.7
+RQ01597,5,9,HVAC Engineer,Naukri,2025-08-10,2025-09-21,2025-10-10,Joined,19,5,13.1
+RQ01598,5,9,Plumbing Engineer,Naukri,2025-09-04,2025-09-25,2025-10-04,Joined,16,3,14.3
+RQ01599,5,9,Plumbing Engineer,Employee Referral,2025-11-27,2026-01-01,2026-01-17,Joined,9,3,6.4
+RQ01600,5,9,HVAC Engineer,Employee Referral,2025-11-26,2025-12-24,2026-01-05,Joined,37,12,7.5
+RQ01601,5,9,Plumbing Engineer,Walk-in,2026-03-21,2026-04-06,2026-04-14,Joined,14,5,4.6
+RQ01602,5,9,Electrical Engineer,Walk-in,2026-04-27,2026-05-20,2026-05-30,Joined,16,3,6.7
+RQ01603,5,9,Electrical Engineer,Consultant,2026-05-23,2026-06-21,,Offer Dropped,13,3,75.3
+RQ01604,5,9,Electrical Engineer,Walk-in,2026-08-18,2026-09-11,2026-09-22,Joined,14,2,6.9
+RQ01605,5,9,HVAC Engineer,Employee Referral,2026-08-07,2026-08-25,2026-09-02,Joined,35,8,6.5
+RQ01606,5,9,Electrical Engineer,Consultant,2026-10-25,,,Open,6,1,68.2
+RQ01607,5,9,Plumbing Engineer,Internal Transfer,2026-10-21,,,Open,15,4,6.5
+RQ01608,5,9,Plumbing Engineer,Naukri,2026-11-01,2026-11-15,2026-11-21,Joined,24,4,10.6
+RQ01609,6,1,Site HR Officer,Employee Referral,2025-01-06,2025-02-15,2025-03-05,Joined,27,4,4.9
+RQ01610,6,1,Site HR Officer,LinkedIn,2025-04-01,2025-04-24,2025-05-04,Joined,12,3,14.5
+RQ01611,6,1,HR Executive,Internal Transfer,2025-06-25,2025-07-04,2025-07-08,Joined,30,7,6.0
+RQ01612,6,1,HR Executive,Internal Transfer,2025-08-22,2025-09-07,2025-09-15,Joined,15,5,5.7
+RQ01613,6,1,HR Executive,LinkedIn,2025-08-22,2025-09-14,2025-09-25,Joined,18,3,15.1
+RQ01614,6,1,HR Executive,Employee Referral,2025-10-12,2025-11-06,2025-11-18,Joined,16,3,6.5
+RQ01615,6,1,Site HR Officer,Consultant,2026-02-10,2026-03-26,,Offer Dropped,38,7,57.1
+RQ01616,6,1,Site HR Officer,Consultant,2026-03-08,2026-03-15,2026-03-19,Joined,31,8,54.6
+RQ01617,6,1,Site HR Officer,Naukri,2026-05-13,2026-06-17,2026-07-03,Joined,25,5,18.1
+RQ01618,6,1,Site HR Officer,LinkedIn,2026-10-05,2026-11-04,2026-11-18,Joined,13,4,20.4
+RQ01619,6,2,Sr. Project Engineer,Employee Referral,2025-01-18,2025-02-03,2025-02-10,Joined,17,4,7.0
+RQ01620,6,2,Project Engineer,LinkedIn,2025-01-27,2025-03-04,2025-03-20,Joined,32,12,20.3
+RQ01621,6,2,Project Manager,LinkedIn,2025-01-14,2025-02-02,2025-02-11,Joined,33,8,12.9
+RQ01622,6,2,Sr. Project Engineer,Naukri,2025-01-25,2025-02-02,2025-02-06,Joined,13,2,14.1
+RQ01623,6,2,Project Engineer,Consultant,2025-01-01,2025-01-22,2025-01-31,Joined,34,12,78.1
+RQ01624,6,2,Project Engineer,LinkedIn,2025-09-15,2025-10-19,,Offer Dropped,30,7,21.6
+RQ01625,6,2,Sr. Project Engineer,Naukri,2025-09-27,2025-10-25,2025-11-06,Joined,37,7,17.3
+RQ01626,6,2,Project Manager,Naukri,2025-10-06,2025-10-31,2025-11-11,Joined,34,6,17.3
+RQ01627,6,2,Project Manager,Naukri,2025-11-05,2025-11-10,2025-11-13,Joined,33,7,16.4
+RQ01628,6,2,Project Engineer,Consultant,2025-12-03,2025-12-31,2026-01-13,Joined,35,9,45.1
+RQ01629,6,2,Project Engineer,Employee Referral,2025-12-06,2025-12-22,2025-12-30,Joined,21,8,5.2
+RQ01630,6,2,Sr. Project Engineer,Consultant,2026-02-16,2026-02-28,2026-03-06,Joined,24,6,54.8
+RQ01631,6,2,Project Manager,Consultant,2026-03-18,2026-03-31,2026-04-06,Joined,31,8,49.5
+RQ01632,6,2,Sr. Project Engineer,Consultant,2026-03-11,2026-03-26,2026-04-02,Joined,19,3,54.2
+RQ01633,6,2,Sr. Project Engineer,Naukri,2026-04-07,2026-05-03,2026-05-15,Joined,30,7,16.3
+RQ01634,6,2,Sr. Project Engineer,LinkedIn,2026-06-26,2026-07-24,2026-08-05,Joined,9,3,16.3
+RQ01635,6,2,Project Engineer,LinkedIn,2026-07-16,2026-09-04,2026-09-26,Joined,17,4,20.7
+RQ01636,6,2,Project Engineer,LinkedIn,2026-07-06,2026-07-13,2026-07-17,Joined,32,7,16.1
+RQ01637,6,3,Site Accountant,Employee Referral,2025-01-05,2025-01-30,2025-02-11,Joined,39,10,5.5
+RQ01638,6,3,Site Accountant,Consultant,2025-01-23,2025-02-23,2025-03-09,Joined,8,1,72.5
+RQ01639,6,3,Site Accountant,Naukri,2025-03-18,2025-04-21,2025-05-06,Joined,22,7,11.4
+RQ01640,6,3,Site Accountant,Employee Referral,2025-10-10,2025-10-27,2025-11-04,Joined,36,5,4.3
+RQ01641,6,3,Billing Engineer,Naukri,2026-02-12,2026-02-28,2026-03-08,Joined,26,7,10.1
+RQ01642,6,3,Billing Engineer,Naukri,2026-04-27,2026-06-04,,Offer Dropped,17,5,13.6
+RQ01643,6,3,Billing Engineer,Naukri,2026-05-04,2026-05-17,2026-05-23,Joined,8,1,16.6
+RQ01644,6,3,Billing Engineer,LinkedIn,2026-05-26,2026-07-26,2026-08-22,Joined,15,3,21.6
+RQ01645,6,3,Billing Engineer,Employee Referral,2026-08-24,2026-10-21,2026-11-15,Joined,31,7,5.8
+RQ01646,6,3,Site Accountant,Internal Transfer,2026-11-20,,,Open,15,4,7.1
+RQ01647,6,4,Purchase Officer,Naukri,2025-01-05,2025-01-22,2025-01-30,Joined,37,14,17.7
+RQ01648,6,4,Store Keeper,Employee Referral,2025-01-03,2025-01-26,2025-02-06,Joined,18,5,7.3
+RQ01649,6,4,Purchase Officer,Naukri,2025-01-27,2025-02-14,2025-02-22,Joined,26,5,10.6
+RQ01650,6,4,Purchase Officer,Employee Referral,2025-03-27,2025-05-01,2025-05-17,Joined,12,4,6.5
+RQ01651,6,4,Purchase Officer,LinkedIn,2025-04-22,2025-05-08,2025-05-16,Joined,37,9,15.9
+RQ01652,6,4,Purchase Officer,Naukri,2025-06-08,2025-07-31,2025-08-24,Joined,31,10,16.9
+RQ01653,6,4,Purchase Officer,Naukri,2025-10-20,2025-11-12,2025-11-23,Joined,30,10,12.7
+RQ01654,6,4,Purchase Officer,Walk-in,2025-10-19,2025-11-01,2025-11-07,Joined,33,12,4.2
+RQ01655,6,4,Purchase Officer,Naukri,2025-11-03,2025-11-25,2025-12-05,Joined,29,10,15.8
+RQ01656,6,4,Store Keeper,Consultant,2026-01-10,2026-02-03,2026-02-14,Joined,31,9,62.3
+RQ01657,6,4,Store Keeper,LinkedIn,2026-02-16,2026-03-21,2026-04-05,Joined,19,4,13.6
+RQ01658,6,4,Store Keeper,Consultant,2026-03-09,2026-03-31,2026-04-10,Joined,8,1,79.3
+RQ01659,6,4,Purchase Officer,Naukri,2026-03-04,2026-05-11,,Offer Dropped,36,12,15.4
+RQ01660,6,4,Store Keeper,Consultant,2026-05-09,2026-07-05,2026-07-30,Joined,6,1,73.5
+RQ01661,6,5,Foreman,Naukri,2025-01-11,2025-02-04,2025-02-15,Joined,13,1,14.9
+RQ01662,6,5,Sr. Site Engineer,Consultant,2025-01-09,2025-02-02,2025-02-13,Joined,28,9,66.1
+RQ01663,6,5,Foreman,Consultant,2025-01-11,2025-02-12,2025-02-26,Joined,20,7,55.9
+RQ01664,6,5,Sr. Site Engineer,Naukri,2025-01-03,2025-01-24,2025-02-02,Joined,13,2,10.3
+RQ01665,6,5,Foreman,Naukri,2025-01-17,2025-02-11,2025-02-22,Joined,7,1,10.3
+RQ01666,6,5,Sr. Site Engineer,Naukri,2025-01-12,2025-02-10,2025-02-23,Joined,26,9,12.0
+RQ01667,6,5,Supervisor,Consultant,2025-01-07,2025-03-22,2025-04-24,Joined,11,4,78.3
+RQ01668,6,5,Supervisor,Consultant,2025-01-20,2025-02-24,2025-03-12,Joined,11,2,43.8
+RQ01669,6,5,Site Engineer,Employee Referral,2025-01-09,2025-02-06,2025-02-18,Joined,25,7,5.6
+RQ01670,6,5,Foreman,Naukri,2025-01-01,2025-01-21,2025-01-30,Joined,25,5,16.0
+RQ01671,6,5,Sr. Site Engineer,Naukri,2025-01-02,2025-01-27,2025-02-07,Joined,30,8,18.1
+RQ01672,6,5,Supervisor,Naukri,2025-01-22,2025-02-09,2025-02-18,Joined,10,2,12.6
+RQ01673,6,5,Sr. Site Engineer,Naukri,2025-01-23,2025-02-12,2025-02-21,Joined,36,7,17.2
+RQ01674,6,5,Supervisor,Consultant,2025-01-23,2025-02-10,2025-02-19,Joined,14,4,47.1
+RQ01675,6,5,Foreman,Naukri,2025-03-01,2025-03-15,2025-03-22,Joined,23,7,12.2
+RQ01676,6,5,Foreman,Consultant,2025-05-26,2025-06-13,2025-06-22,Joined,39,12,44.0
+RQ01677,6,5,Site Engineer,Naukri,2025-06-19,2025-07-03,2025-07-10,Joined,36,7,12.5
+RQ01678,6,5,Sr. Site Engineer,Employee Referral,2025-07-02,2025-08-02,2025-08-16,Joined,27,6,6.2
+RQ01679,6,5,Site Engineer,Internal Transfer,2025-07-06,2025-08-04,2025-08-17,Joined,29,6,7.4
+RQ01680,6,5,Foreman,Employee Referral,2025-08-15,2025-09-06,2025-09-16,Joined,20,5,4.8
+RQ01681,6,5,Sr. Site Engineer,Walk-in,2025-09-07,2025-10-07,2025-10-21,Joined,11,3,6.7
+RQ01682,6,5,Foreman,Naukri,2025-09-03,2025-09-26,2025-10-06,Joined,35,13,9.8
+RQ01683,6,5,Foreman,Naukri,2025-10-07,2025-11-13,,Offer Dropped,29,11,13.5
+RQ01684,6,5,Foreman,Employee Referral,2025-11-13,2025-11-21,2025-11-25,Joined,11,4,4.3
+RQ01685,6,5,Site Engineer,Consultant,2025-11-25,2026-01-01,2026-01-18,Joined,9,2,44.1
+RQ01686,6,5,Site Engineer,LinkedIn,2025-11-07,2025-12-11,2025-12-26,Joined,19,7,20.0
+RQ01687,6,5,Foreman,Naukri,2025-12-24,2026-01-07,2026-01-13,Joined,20,4,9.9
+RQ01688,6,5,Site Engineer,Naukri,2025-12-04,2025-12-11,2025-12-14,Joined,29,6,11.1
+RQ01689,6,5,Supervisor,Naukri,2025-12-11,2025-12-24,2025-12-30,Joined,29,8,18.1
+RQ01690,6,5,Sr. Site Engineer,Internal Transfer,2026-01-25,2026-02-24,2026-03-10,Joined,38,7,4.4
+RQ01691,6,5,Sr. Site Engineer,Employee Referral,2026-01-07,2026-02-02,2026-02-14,Joined,11,3,6.3
+RQ01692,6,5,Site Engineer,Naukri,2026-02-01,2026-03-02,2026-03-15,Joined,11,3,16.5
+RQ01693,6,5,Supervisor,Consultant,2026-02-03,2026-04-01,2026-04-26,Joined,15,4,58.4
+RQ01694,6,5,Foreman,Consultant,2026-02-15,2026-03-05,2026-03-14,Joined,25,7,50.7
+RQ01695,6,5,Site Engineer,Naukri,2026-02-16,2026-03-09,2026-03-19,Joined,30,7,13.3
+RQ01696,6,5,Foreman,Naukri,2026-03-19,2026-04-22,2026-05-07,Joined,14,2,12.3
+RQ01697,6,5,Supervisor,Consultant,2026-03-26,2026-05-05,2026-05-23,Joined,21,8,52.3
+RQ01698,6,5,Foreman,LinkedIn,2026-03-16,2026-05-17,2026-06-13,Joined,39,13,14.0
+RQ01699,6,5,Supervisor,Naukri,2026-04-18,2026-05-18,,Offer Dropped,29,8,10.5
+RQ01700,6,5,Sr. Site Engineer,Consultant,2026-04-20,2026-05-25,2026-06-10,Joined,31,7,66.5
+RQ01701,6,5,Sr. Site Engineer,Employee Referral,2026-05-25,2026-06-10,2026-06-17,Joined,25,8,4.4
+RQ01702,6,5,Foreman,Walk-in,2026-06-19,2026-07-10,2026-07-19,Joined,36,10,6.7
+RQ01703,6,5,Supervisor,Naukri,2026-06-21,2026-08-06,2026-08-26,Joined,14,2,11.2
+RQ01704,6,5,Foreman,Employee Referral,2026-06-02,2026-07-13,2026-07-31,Joined,7,2,4.7
+RQ01705,6,5,Supervisor,Walk-in,2026-08-27,2026-09-07,2026-09-12,Joined,20,3,7.6
+RQ01706,6,5,Foreman,Employee Referral,2026-09-06,2026-10-21,2026-11-10,Joined,32,10,6.7
+RQ01707,6,5,Site Engineer,Employee Referral,2026-11-15,,,Open,39,13,6.7
+RQ01708,6,6,QS Engineer,Employee Referral,2025-01-11,2025-01-28,2025-02-05,Joined,18,2,6.6
+RQ01709,6,6,QS Engineer,Employee Referral,2025-01-02,2025-01-28,2025-02-09,Joined,32,6,7.0
+RQ01710,6,6,Planning Engineer,Consultant,2025-04-05,2025-05-01,2025-05-13,Joined,30,5,47.5
+RQ01711,6,6,Planning Engineer,Employee Referral,2025-08-04,2025-08-15,,Offer Dropped,29,7,4.5
+RQ01712,6,6,QS Engineer,Employee Referral,2025-08-23,2025-09-15,2025-09-25,Joined,20,6,7.1
+RQ01713,6,6,QS Engineer,Consultant,2025-10-19,2025-11-24,2025-12-10,Joined,21,4,64.2
+RQ01714,6,6,QS Engineer,Naukri,2025-12-26,2026-01-12,2026-01-20,Joined,22,6,11.4
+RQ01715,6,6,Planning Engineer,Consultant,2025-12-21,2026-01-24,2026-02-08,Joined,22,5,68.0
+RQ01716,6,6,QS Engineer,Naukri,2026-02-24,2026-03-06,2026-03-11,Joined,18,6,15.8
+RQ01717,6,6,Planning Engineer,Internal Transfer,2026-02-10,2026-03-10,,Offer Dropped,34,11,6.2
+RQ01718,6,6,Planning Engineer,Naukri,2026-05-16,2026-05-30,2026-06-06,Joined,13,3,13.4
+RQ01719,6,7,Safety Steward,Naukri,2025-01-19,2025-02-02,2025-02-08,Joined,17,4,15.7
+RQ01720,6,7,Safety Officer,Consultant,2025-01-27,2025-02-22,2025-03-06,Joined,39,15,78.1
+RQ01721,6,7,Safety Steward,Naukri,2025-01-23,2025-02-15,2025-02-26,Joined,39,9,14.7
+RQ01722,6,7,Safety Steward,Consultant,2025-05-02,2025-05-31,2025-06-13,Joined,39,11,45.5
+RQ01723,6,7,Safety Officer,Employee Referral,2025-08-15,2025-09-16,,Offer Dropped,21,6,6.6
+RQ01724,6,7,Safety Officer,Employee Referral,2025-11-12,2025-11-23,2025-11-28,Joined,6,1,5.9
+RQ01725,6,7,Safety Steward,Naukri,2026-01-10,2026-01-26,2026-02-03,Joined,29,11,9.9
+RQ01726,6,7,Safety Steward,Naukri,2026-03-06,2026-03-27,2026-04-06,Joined,26,8,14.3
+RQ01727,6,7,Safety Steward,LinkedIn,2026-03-27,2026-05-26,,Offer Dropped,14,4,22.8
+RQ01728,6,7,Safety Officer,Walk-in,2026-05-19,2026-06-25,2026-07-11,Joined,9,2,7.1
+RQ01729,6,7,Safety Steward,Consultant,2026-05-18,2026-07-13,2026-08-06,Joined,10,1,62.0
+RQ01730,6,7,Safety Officer,Naukri,2026-07-22,2026-08-03,2026-08-09,Joined,9,3,14.1
+RQ01731,6,7,Safety Steward,Naukri,2026-08-27,2026-09-18,2026-09-28,Joined,15,5,11.7
+RQ01732,6,8,Lab Technician,Walk-in,2025-01-04,2025-01-27,2025-02-06,Joined,32,9,7.6
+RQ01733,6,8,Lab Technician,Employee Referral,2025-01-27,2025-03-14,2025-04-03,Joined,23,6,6.9
+RQ01734,6,8,Lab Technician,Employee Referral,2025-01-04,2025-03-09,2025-04-06,Joined,16,3,7.0
+RQ01735,6,8,Lab Technician,LinkedIn,2025-03-15,2025-03-24,2025-03-29,Joined,38,14,22.5
+RQ01736,6,8,QA/QC Engineer,Naukri,2025-05-15,2025-06-17,2025-07-02,Joined,15,4,10.2
+RQ01737,6,8,QA/QC Engineer,LinkedIn,2025-08-27,2025-09-09,2025-09-15,Joined,30,9,15.2
+RQ01738,6,8,QA/QC Engineer,LinkedIn,2025-11-01,2025-11-18,2025-11-26,Joined,15,2,18.3
+RQ01739,6,8,Lab Technician,Naukri,2026-01-12,2026-02-20,2026-03-10,Joined,20,4,14.1
+RQ01740,6,8,QA/QC Engineer,Employee Referral,2026-02-01,2026-02-15,2026-02-21,Joined,14,5,7.6
+RQ01741,6,8,Lab Technician,Naukri,2026-03-09,2026-04-22,2026-05-12,Joined,25,4,9.9
+RQ01742,6,8,Lab Technician,Consultant,2026-05-07,2026-05-27,2026-06-05,Joined,38,8,52.2
+RQ01743,6,8,QA/QC Engineer,Naukri,2026-06-11,2026-07-07,2026-07-19,Joined,22,3,11.1
+RQ01744,6,8,QA/QC Engineer,Walk-in,2026-11-17,,,Open,31,6,4.8
+RQ01745,6,9,Electrical Engineer,Naukri,2025-01-09,2025-02-14,2025-03-02,Joined,29,5,14.0
+RQ01746,6,9,HVAC Engineer,Naukri,2025-01-12,2025-03-04,2025-03-27,Joined,31,9,12.9
+RQ01747,6,9,Electrical Engineer,Naukri,2025-01-06,2025-02-06,2025-02-20,Joined,38,12,15.2
+RQ01748,6,9,Plumbing Engineer,LinkedIn,2025-01-27,2025-02-17,2025-02-27,Joined,19,7,21.9
+RQ01749,6,9,HVAC Engineer,Consultant,2025-01-16,2025-02-15,2025-03-01,Joined,31,8,72.6
+RQ01750,6,9,Electrical Engineer,Naukri,2025-01-18,2025-02-22,2025-03-10,Joined,28,9,11.5
+RQ01751,6,9,Electrical Engineer,Naukri,2025-01-07,2025-01-21,2025-01-28,Joined,39,14,17.9
+RQ01752,6,9,Plumbing Engineer,Walk-in,2025-05-16,2025-06-10,2025-06-21,Joined,22,7,6.7
+RQ01753,6,9,Electrical Engineer,Consultant,2025-08-27,2025-09-28,2025-10-13,Joined,38,12,44.9
+RQ01754,6,9,Electrical Engineer,Employee Referral,2025-09-12,2025-10-15,2025-10-30,Joined,22,5,5.8
+RQ01755,6,9,Electrical Engineer,Consultant,2025-09-19,2025-10-17,2025-10-30,Joined,20,6,78.0
+RQ01756,6,9,HVAC Engineer,Consultant,2025-10-12,2025-11-23,2025-12-11,Joined,7,2,73.3
+RQ01757,6,9,Plumbing Engineer,Employee Referral,2025-11-02,2025-11-27,2025-12-08,Joined,20,4,7.3
+RQ01758,6,9,HVAC Engineer,Internal Transfer,2025-12-09,2026-01-27,2026-02-17,Joined,31,7,7.7
+RQ01759,6,9,HVAC Engineer,Walk-in,2025-12-07,2026-01-13,2026-01-29,Joined,17,5,6.4
+RQ01760,6,9,HVAC Engineer,Naukri,2025-12-21,2026-01-06,2026-01-14,Joined,35,9,10.9
+RQ01761,6,9,HVAC Engineer,Naukri,2026-01-27,2026-03-06,2026-03-23,Joined,14,4,11.3
+RQ01762,6,9,Plumbing Engineer,Consultant,2026-01-02,2026-01-25,2026-02-04,Joined,35,7,46.9
+RQ01763,6,9,Electrical Engineer,Naukri,2026-02-08,2026-02-13,2026-02-16,Joined,8,1,13.0
+RQ01764,6,9,Plumbing Engineer,LinkedIn,2026-02-19,2026-03-07,2026-03-14,Joined,16,5,18.0
+RQ01765,6,9,HVAC Engineer,LinkedIn,2026-03-22,2026-04-05,2026-04-11,Joined,22,8,20.0
+RQ01766,6,9,Electrical Engineer,Walk-in,2026-04-09,2026-05-15,2026-05-31,Joined,33,12,6.0
+RQ01767,6,9,Electrical Engineer,LinkedIn,2026-04-09,2026-05-16,2026-06-01,Joined,8,2,23.2
+RQ01768,6,9,Electrical Engineer,Consultant,2026-05-02,2026-07-19,2026-08-22,Joined,8,1,59.0
+RQ01769,6,9,Plumbing Engineer,Naukri,2026-05-10,2026-06-03,2026-06-14,Joined,34,8,11.4
+RQ01770,6,9,Plumbing Engineer,Employee Referral,2026-06-27,2026-08-09,2026-08-28,Joined,26,7,6.6
+RQ01771,6,9,Electrical Engineer,Walk-in,2026-08-03,2026-08-14,2026-08-19,Joined,30,8,4.3
+RQ01772,6,9,HVAC Engineer,Consultant,2026-09-02,2026-10-02,2026-10-16,Joined,24,7,46.5
+RQ01773,6,9,Plumbing Engineer,Naukri,2026-10-06,2026-11-19,,Offer Dropped,25,8,10.1
+RQ01774,7,1,Site HR Officer,Naukri,2025-04-25,2025-05-06,2025-05-11,Joined,9,1,17.8
+RQ01775,7,1,HR Executive,Consultant,2025-05-23,2025-06-10,2025-06-19,Joined,35,5,54.2
+RQ01776,7,1,HR Executive,Naukri,2025-05-17,2025-06-07,2025-06-17,Joined,22,6,10.9
+RQ01777,7,1,Site HR Officer,Consultant,2025-10-15,2025-10-24,2025-10-28,Joined,15,4,59.1
+RQ01778,7,1,HR Executive,Naukri,2025-11-16,2025-11-29,2025-12-05,Joined,25,4,11.1
+RQ01779,7,1,Site HR Officer,Employee Referral,2025-11-14,2025-12-21,2026-01-07,Joined,33,8,5.1
+RQ01780,7,1,HR Executive,Consultant,2025-12-24,2026-01-01,,Offer Dropped,22,3,69.7
+RQ01781,7,1,HR Executive,LinkedIn,2026-01-14,2026-04-02,2026-05-06,Joined,32,11,20.2
+RQ01782,7,1,HR Executive,Consultant,2026-02-21,2026-03-19,2026-03-31,Joined,11,1,68.4
+RQ01783,7,1,HR Executive,Naukri,2026-03-06,2026-04-07,2026-04-22,Joined,20,5,15.5
+RQ01784,7,1,HR Executive,Employee Referral,2026-05-25,2026-06-11,2026-06-19,Joined,37,9,5.0
+RQ01785,7,1,Site HR Officer,Naukri,2026-07-19,2026-08-16,2026-08-29,Joined,30,9,11.2
+RQ01786,7,2,Project Engineer,Walk-in,2025-04-06,2025-04-20,2025-04-27,Joined,38,10,5.7
+RQ01787,7,2,Project Engineer,Employee Referral,2025-04-23,2025-05-18,2025-05-29,Joined,10,3,5.2
+RQ01788,7,2,Project Engineer,Consultant,2025-04-14,2025-05-13,2025-05-26,Joined,35,11,67.1
+RQ01789,7,2,Project Engineer,Employee Referral,2025-04-15,2025-05-23,2025-06-09,Joined,8,1,6.4
+RQ01790,7,2,Project Manager,Naukri,2025-04-10,2025-06-06,2025-07-01,Joined,22,8,12.3
+RQ01791,7,2,Project Manager,Naukri,2025-06-14,2025-08-28,2025-09-30,Joined,19,6,15.0
+RQ01792,7,2,Project Engineer,Consultant,2025-09-01,2025-09-26,2025-10-07,Joined,16,3,73.2
+RQ01793,7,2,Project Engineer,Naukri,2025-10-20,2025-11-15,2025-11-27,Joined,13,4,10.1
+RQ01794,7,2,Project Engineer,Walk-in,2025-11-08,2025-11-26,,Offer Dropped,14,4,6.2
+RQ01795,7,2,Project Manager,LinkedIn,2025-12-23,2026-01-27,2026-02-11,Joined,25,8,12.7
+RQ01796,7,2,Project Engineer,Naukri,2026-01-09,2026-02-01,,Offer Dropped,22,4,12.3
+RQ01797,7,2,Sr. Project Engineer,LinkedIn,2026-02-26,2026-03-13,2026-03-20,Joined,11,2,16.9
+RQ01798,7,2,Project Engineer,Employee Referral,2026-03-03,2026-04-02,2026-04-16,Joined,39,14,4.8
+RQ01799,7,2,Project Manager,Naukri,2026-04-11,2026-05-04,2026-05-14,Joined,26,4,15.7
+RQ01800,7,2,Sr. Project Engineer,Naukri,2026-04-19,2026-05-24,2026-06-08,Joined,30,11,15.1
+RQ01801,7,2,Project Manager,Naukri,2026-05-03,2026-05-26,2026-06-06,Joined,29,11,11.2
+RQ01802,7,2,Project Engineer,LinkedIn,2026-06-26,2026-07-18,2026-07-28,Joined,17,4,22.0
+RQ01803,7,2,Project Manager,Consultant,2026-07-08,2026-07-27,2026-08-05,Joined,37,9,62.1
+RQ01804,7,2,Project Manager,Naukri,2026-08-26,2026-09-12,2026-09-20,Joined,10,2,16.9
+RQ01805,7,2,Project Engineer,LinkedIn,2026-10-18,2026-11-12,2026-11-24,Joined,27,8,20.7
+RQ01806,7,2,Project Manager,Naukri,2026-11-06,,,Open,24,6,17.1
+RQ01807,7,3,Site Accountant,Consultant,2025-04-04,2025-04-29,2025-05-11,Joined,37,6,70.7
+RQ01808,7,3,Site Accountant,Internal Transfer,2025-04-07,2025-05-07,2025-05-20,Joined,31,7,4.3
+RQ01809,7,3,Site Accountant,LinkedIn,2025-12-17,2026-01-02,2026-01-10,Joined,31,8,13.2
+RQ01810,7,3,Billing Engineer,Consultant,2026-04-19,2026-04-29,2026-05-04,Joined,36,8,45.2
+RQ01811,7,3,Site Accountant,Naukri,2026-04-27,2026-05-19,2026-05-29,Joined,20,7,10.2
+RQ01812,7,3,Billing Engineer,Walk-in,2026-05-01,2026-06-25,,Offer Dropped,13,3,6.2
+RQ01813,7,3,Site Accountant,Internal Transfer,2026-06-26,2026-07-19,,Offer Dropped,38,15,5.8
+RQ01814,7,3,Billing Engineer,Naukri,2026-10-20,2026-11-10,2026-11-19,Joined,25,4,12.6
+RQ01815,7,3,Billing Engineer,Employee Referral,2026-11-08,2026-11-19,2026-11-25,Joined,25,5,4.3
+RQ01816,7,4,Store Keeper,Naukri,2025-04-02,2025-06-11,2025-07-11,Joined,23,7,9.8
+RQ01817,7,4,Purchase Officer,Naukri,2025-04-26,2025-05-13,2025-05-21,Joined,29,5,12.8
+RQ01818,7,4,Purchase Officer,Consultant,2025-04-21,2025-05-09,2025-05-18,Joined,39,10,68.9
+RQ01819,7,4,Purchase Officer,Consultant,2025-04-14,2025-05-20,2025-06-05,Joined,23,5,63.3
+RQ01820,7,4,Store Keeper,Employee Referral,2025-08-16,2025-08-28,,Offer Dropped,36,14,4.3
+RQ01821,7,4,Store Keeper,LinkedIn,2025-12-02,2026-01-15,2026-02-04,Joined,25,6,12.8
+RQ01822,7,4,Purchase Officer,Consultant,2026-03-10,2026-04-18,2026-05-06,Joined,14,2,75.2
+RQ01823,7,4,Purchase Officer,Consultant,2026-05-04,2026-05-26,2026-06-05,Joined,11,2,70.3
+RQ01824,7,4,Store Keeper,Employee Referral,2026-06-21,2026-07-07,2026-07-15,Joined,6,1,7.6
+RQ01825,7,4,Store Keeper,Consultant,2026-10-20,2026-11-09,2026-11-18,Joined,10,3,44.8
+RQ01826,7,4,Purchase Officer,Internal Transfer,2026-11-03,,,Open,35,9,6.4
+RQ01827,7,4,Purchase Officer,Consultant,2026-11-12,,,Open,22,5,55.5
+RQ01828,7,5,Site Engineer,Internal Transfer,2025-04-27,2025-05-06,,Offer Dropped,30,9,6.5
+RQ01829,7,5,Foreman,Naukri,2025-04-05,2025-04-27,2025-05-07,Joined,29,7,12.6
+RQ01830,7,5,Site Engineer,LinkedIn,2025-04-05,2025-05-27,,Offer Dropped,6,0,21.7
+RQ01831,7,5,Sr. Site Engineer,Naukri,2025-04-24,2025-05-31,2025-06-16,Joined,15,5,15.5
+RQ01832,7,5,Site Engineer,Consultant,2025-04-09,2025-05-17,2025-06-03,Joined,36,13,57.1
+RQ01833,7,5,Sr. Site Engineer,Employee Referral,2025-04-16,2025-05-29,2025-06-17,Joined,18,4,4.7
+RQ01834,7,5,Foreman,LinkedIn,2025-04-02,2025-05-18,2025-06-07,Joined,36,13,15.2
+RQ01835,7,5,Supervisor,Naukri,2025-04-04,2025-04-14,2025-04-19,Joined,25,5,16.1
+RQ01836,7,5,Sr. Site Engineer,Naukri,2025-04-23,2025-05-22,2025-06-04,Joined,31,6,9.9
+RQ01837,7,5,Foreman,LinkedIn,2025-04-23,2025-05-11,2025-05-20,Joined,25,4,22.6
+RQ01838,7,5,Supervisor,Employee Referral,2025-04-13,2025-05-14,2025-05-28,Joined,32,11,4.6
+RQ01839,7,5,Site Engineer,Naukri,2025-04-03,2025-06-04,,Offer Dropped,31,10,14.0
+RQ01840,7,5,Sr. Site Engineer,LinkedIn,2025-04-12,2025-05-14,2025-05-28,Joined,22,7,23.0
+RQ01841,7,5,Supervisor,Employee Referral,2025-04-03,2025-05-17,2025-06-05,Joined,28,6,6.9
+RQ01842,7,5,Supervisor,Naukri,2025-06-22,2025-07-30,2025-08-16,Joined,33,8,12.7
+RQ01843,7,5,Supervisor,Consultant,2025-06-21,2025-06-28,2025-07-02,Joined,29,4,63.4
+RQ01844,7,5,Foreman,Naukri,2025-07-11,2025-08-02,2025-08-12,Joined,38,14,14.6
+RQ01845,7,5,Sr. Site Engineer,LinkedIn,2025-10-19,2025-11-27,2025-12-14,Joined,37,14,13.0
+RQ01846,7,5,Foreman,LinkedIn,2025-10-23,2025-11-17,2025-11-28,Joined,28,9,21.2
+RQ01847,7,5,Site Engineer,Employee Referral,2025-10-04,2025-12-02,2025-12-28,Joined,16,3,6.4
+RQ01848,7,5,Site Engineer,Internal Transfer,2025-11-17,2026-01-01,2026-01-21,Joined,30,5,6.5
+RQ01849,7,5,Supervisor,Employee Referral,2025-12-03,2026-01-11,2026-01-28,Joined,12,2,4.8
+RQ01850,7,5,Site Engineer,Naukri,2025-12-25,2026-02-24,2026-03-23,Joined,21,8,16.4
+RQ01851,7,5,Sr. Site Engineer,LinkedIn,2026-01-08,2026-02-11,,Offer Dropped,15,2,16.2
+RQ01852,7,5,Foreman,LinkedIn,2026-01-21,2026-02-01,2026-02-06,Joined,17,3,16.1
+RQ01853,7,5,Supervisor,LinkedIn,2026-02-16,2026-03-03,2026-03-10,Joined,9,2,16.2
+RQ01854,7,5,Foreman,LinkedIn,2026-02-02,2026-03-12,2026-03-29,Joined,18,5,16.7
+RQ01855,7,5,Site Engineer,Naukri,2026-03-20,2026-05-13,2026-06-06,Joined,8,3,15.7
+RQ01856,7,5,Site Engineer,Employee Referral,2026-03-04,2026-05-09,2026-06-07,Joined,9,1,7.5
+RQ01857,7,5,Foreman,Naukri,2026-04-24,2026-05-01,2026-05-04,Joined,7,2,14.8
+RQ01858,7,5,Foreman,Employee Referral,2026-04-12,2026-05-16,2026-05-31,Joined,26,6,7.5
+RQ01859,7,5,Foreman,Naukri,2026-04-10,2026-05-17,2026-06-03,Joined,33,6,13.3
+RQ01860,7,5,Supervisor,Naukri,2026-05-03,2026-05-31,2026-06-12,Joined,39,6,13.0
+RQ01861,7,5,Foreman,Walk-in,2026-05-25,2026-07-30,2026-08-28,Joined,32,12,5.1
+RQ01862,7,5,Site Engineer,LinkedIn,2026-06-17,2026-08-23,,Offer Dropped,7,1,14.6
+RQ01863,7,5,Supervisor,Naukri,2026-06-15,2026-07-01,2026-07-08,Joined,38,7,12.2
+RQ01864,7,5,Sr. Site Engineer,LinkedIn,2026-06-25,2026-07-11,2026-07-19,Joined,14,4,14.0
+RQ01865,7,5,Site Engineer,Consultant,2026-07-03,2026-08-06,2026-08-21,Joined,21,5,66.4
+RQ01866,7,5,Foreman,LinkedIn,2026-07-15,2026-08-14,2026-08-27,Joined,31,12,12.9
+RQ01867,7,5,Site Engineer,Employee Referral,2026-08-08,2026-09-11,2026-09-26,Joined,23,9,4.2
+RQ01868,7,5,Site Engineer,Internal Transfer,2026-08-26,2026-10-28,,Offer Dropped,7,1,7.5
+RQ01869,7,5,Site Engineer,Employee Referral,2026-09-26,2026-10-25,2026-11-07,Joined,28,5,6.7
+RQ01870,7,5,Site Engineer,Walk-in,2026-10-26,,,Open,24,8,6.5
+RQ01871,7,5,Foreman,LinkedIn,2026-10-25,,,Open,33,10,22.2
+RQ01872,7,6,QS Engineer,Walk-in,2025-04-24,2025-05-25,,Offer Dropped,10,3,5.8
+RQ01873,7,6,Planning Engineer,Naukri,2025-04-01,2025-05-06,2025-05-22,Joined,24,5,16.6
+RQ01874,7,6,QS Engineer,Employee Referral,2025-04-23,2025-05-09,2025-05-17,Joined,9,3,6.9
+RQ01875,7,6,QS Engineer,Consultant,2025-05-02,2025-05-13,,Offer Dropped,32,10,51.7
+RQ01876,7,6,QS Engineer,LinkedIn,2025-06-20,2025-07-02,2025-07-08,Joined,35,11,22.9
+RQ01877,7,6,Planning Engineer,Naukri,2026-02-17,2026-03-06,2026-03-14,Joined,39,9,17.7
+RQ01878,7,6,Planning Engineer,Naukri,2026-02-16,2026-03-07,2026-03-16,Joined,30,6,18.0
+RQ01879,7,6,Planning Engineer,LinkedIn,2026-04-01,2026-06-28,2026-08-05,Joined,39,9,14.7
+RQ01880,7,6,QS Engineer,Naukri,2026-06-23,2026-09-29,2026-11-10,Joined,25,9,15.6
+RQ01881,7,6,Planning Engineer,Naukri,2026-07-16,2026-07-28,2026-08-03,Joined,21,5,18.2
+RQ01882,7,7,Safety Officer,Employee Referral,2025-04-01,2025-04-28,2025-05-10,Joined,16,2,5.5
+RQ01883,7,7,Safety Officer,LinkedIn,2025-04-08,2025-05-31,2025-06-23,Joined,36,11,23.4
+RQ01884,7,7,Safety Officer,Naukri,2025-04-13,2025-05-08,2025-05-19,Joined,38,11,10.2
+RQ01885,7,7,Safety Steward,LinkedIn,2025-08-01,2025-08-31,2025-09-13,Joined,39,15,17.9
+RQ01886,7,7,Safety Officer,Naukri,2025-08-18,2025-08-26,2025-08-30,Joined,22,4,15.5
+RQ01887,7,7,Safety Steward,Employee Referral,2025-10-12,2025-11-11,2025-11-25,Joined,10,1,6.3
+RQ01888,7,7,Safety Steward,Employee Referral,2026-01-05,2026-01-25,2026-02-03,Joined,32,12,5.9
+RQ01889,7,7,Safety Officer,Walk-in,2026-02-05,2026-03-04,2026-03-16,Joined,27,7,5.1
+RQ01890,7,7,Safety Officer,Internal Transfer,2026-03-17,2026-03-28,2026-04-02,Joined,10,2,5.0
+RQ01891,7,7,Safety Steward,Consultant,2026-05-22,2026-06-05,2026-06-11,Joined,17,2,79.6
+RQ01892,7,7,Safety Officer,LinkedIn,2026-05-01,2026-06-14,2026-07-04,Joined,18,6,15.7
+RQ01893,7,7,Safety Officer,Naukri,2026-05-20,2026-06-13,2026-06-24,Joined,29,8,14.3
+RQ01894,7,7,Safety Officer,LinkedIn,2026-06-27,2026-07-27,,Offer Dropped,29,7,22.8
+RQ01895,7,7,Safety Steward,Employee Referral,2026-06-21,2026-09-11,2026-10-17,Joined,27,8,5.4
+RQ01896,7,7,Safety Officer,Walk-in,2026-09-03,2026-10-22,2026-11-13,Joined,31,7,6.7
+RQ01897,7,7,Safety Steward,Consultant,2026-11-17,,,Open,24,7,71.3
+RQ01898,7,8,QA/QC Engineer,LinkedIn,2025-04-09,2025-04-26,2025-05-04,Joined,12,3,18.2
+RQ01899,7,8,QA/QC Engineer,Naukri,2025-04-24,2025-06-01,2025-06-18,Joined,37,9,13.3
+RQ01900,7,8,Lab Technician,Walk-in,2025-04-15,2025-05-28,2025-06-16,Joined,35,10,6.6
+RQ01901,7,8,QA/QC Engineer,Internal Transfer,2025-05-23,2025-06-13,2025-06-23,Joined,9,2,7.0
+RQ01902,7,8,Lab Technician,Naukri,2025-09-13,2025-09-22,,Offer Dropped,16,4,13.3
+RQ01903,7,8,Lab Technician,Employee Referral,2025-10-16,2025-11-03,2025-11-11,Joined,39,8,6.6
+RQ01904,7,8,QA/QC Engineer,Employee Referral,2026-01-23,2026-03-26,2026-04-22,Joined,36,14,4.8
+RQ01905,7,8,Lab Technician,Consultant,2026-01-17,2026-02-11,2026-02-23,Joined,12,3,66.0
+RQ01906,7,8,QA/QC Engineer,Naukri,2026-03-02,2026-04-06,2026-04-21,Joined,10,3,10.8
+RQ01907,7,8,QA/QC Engineer,LinkedIn,2026-03-07,2026-03-23,2026-03-30,Joined,39,8,21.3
+RQ01908,7,8,Lab Technician,Walk-in,2026-04-03,2026-04-17,2026-04-24,Joined,29,9,6.3
+RQ01909,7,8,Lab Technician,Employee Referral,2026-05-14,2026-06-13,2026-06-26,Joined,27,8,6.2
+RQ01910,7,8,Lab Technician,Walk-in,2026-05-11,2026-06-06,2026-06-18,Joined,30,5,6.0
+RQ01911,7,8,Lab Technician,Internal Transfer,2026-06-07,2026-06-25,2026-07-04,Joined,8,2,7.7
+RQ01912,7,8,Lab Technician,Walk-in,2026-09-27,2026-10-18,2026-10-27,Joined,28,9,7.5
+RQ01913,7,8,Lab Technician,Consultant,2026-11-17,,,Open,10,3,56.9
+RQ01914,7,9,Plumbing Engineer,Naukri,2025-04-22,2025-05-22,,Offer Dropped,25,8,14.4
+RQ01915,7,9,Electrical Engineer,Internal Transfer,2025-04-14,2025-05-16,2025-05-31,Joined,36,9,6.7
+RQ01916,7,9,HVAC Engineer,Consultant,2025-04-18,2025-06-11,2025-07-05,Joined,20,7,68.8
+RQ01917,7,9,Plumbing Engineer,Consultant,2025-04-15,2025-05-13,2025-05-25,Joined,27,4,55.3
+RQ01918,7,9,Electrical Engineer,LinkedIn,2025-04-04,2025-06-01,,Offer Dropped,29,5,12.8
+RQ01919,7,9,Plumbing Engineer,Internal Transfer,2025-04-04,2025-04-15,2025-04-21,Joined,15,4,5.6
+RQ01920,7,9,HVAC Engineer,Walk-in,2025-04-07,2025-05-09,2025-05-24,Joined,31,7,7.1
+RQ01921,7,9,Plumbing Engineer,Consultant,2025-04-20,2025-06-10,2025-07-02,Joined,6,1,65.6
+RQ01922,7,9,HVAC Engineer,Naukri,2025-04-10,2025-05-19,2025-06-06,Joined,12,3,15.0
+RQ01923,7,9,Electrical Engineer,LinkedIn,2025-10-11,2025-10-25,2025-11-01,Joined,7,2,17.6
+RQ01924,7,9,HVAC Engineer,Employee Referral,2025-11-01,2025-11-17,2025-11-24,Joined,26,7,4.2
+RQ01925,7,9,Electrical Engineer,Employee Referral,2025-11-27,2025-12-25,2026-01-07,Joined,25,6,4.6
+RQ01926,7,9,Plumbing Engineer,Internal Transfer,2025-12-15,2026-01-02,2026-01-10,Joined,37,10,5.1
+RQ01927,7,9,HVAC Engineer,Consultant,2025-12-18,2025-12-29,2026-01-04,Joined,33,9,71.6
+RQ01928,7,9,Electrical Engineer,Naukri,2026-01-15,2026-01-26,2026-01-31,Joined,11,2,17.4
+RQ01929,7,9,Electrical Engineer,Employee Referral,2026-02-22,2026-03-20,2026-04-01,Joined,21,3,6.8
+RQ01930,7,9,Plumbing Engineer,Consultant,2026-03-15,2026-04-01,,Offer Dropped,22,5,61.8
+RQ01931,7,9,HVAC Engineer,Internal Transfer,2026-03-21,2026-04-27,2026-05-13,Joined,18,6,7.8
+RQ01932,7,9,HVAC Engineer,Employee Referral,2026-04-14,2026-05-17,2026-06-01,Joined,13,2,5.0
+RQ01933,7,9,Plumbing Engineer,Naukri,2026-04-24,2026-05-23,2026-06-05,Joined,35,12,16.7
+RQ01934,7,9,Plumbing Engineer,Naukri,2026-04-25,2026-05-02,2026-05-06,Joined,22,7,11.7
+RQ01935,7,9,Electrical Engineer,Consultant,2026-05-27,2026-06-22,2026-07-04,Joined,38,8,76.3
+RQ01936,7,9,Plumbing Engineer,Employee Referral,2026-06-24,2026-06-29,2026-07-02,Joined,19,7,4.7
+RQ01937,7,9,Electrical Engineer,Employee Referral,2026-06-09,2026-07-11,2026-07-25,Joined,29,9,7.7
+RQ01938,7,9,Plumbing Engineer,LinkedIn,2026-07-22,2026-08-22,2026-09-05,Joined,11,2,17.3
+RQ01939,7,9,Electrical Engineer,Employee Referral,2026-07-15,2026-08-12,2026-08-24,Joined,24,6,6.1
+RQ01940,7,9,HVAC Engineer,Naukri,2026-08-22,2026-09-28,2026-10-14,Joined,17,2,12.8
+RQ01941,7,9,Plumbing Engineer,Naukri,2026-09-15,2026-10-07,2026-10-17,Joined,30,7,15.9
+RQ01942,8,1,Site HR Officer,Consultant,2025-07-16,2025-08-06,2025-08-16,Joined,19,3,48.7
+RQ01943,8,1,Site HR Officer,Consultant,2026-02-10,2026-03-26,2026-04-14,Joined,35,9,76.8
+RQ01944,8,1,HR Executive,LinkedIn,2026-03-27,2026-05-03,2026-05-19,Joined,15,5,19.7
+RQ01945,8,1,HR Executive,Naukri,2026-10-04,2026-10-20,2026-10-27,Joined,22,6,11.6
+RQ01946,8,2,Sr. Project Engineer,Naukri,2025-07-17,2025-08-06,2025-08-15,Joined,31,8,17.7
+RQ01947,8,2,Sr. Project Engineer,LinkedIn,2025-07-01,2025-07-22,,Offer Dropped,34,8,16.1
+RQ01948,8,2,Project Manager,Consultant,2025-07-23,2025-08-15,2025-08-25,Joined,11,1,79.5
+RQ01949,8,2,Project Engineer,Naukri,2025-09-22,2025-09-30,2025-10-04,Joined,33,9,18.0
+RQ01950,8,2,Project Engineer,LinkedIn,2025-09-01,2025-09-06,2025-09-09,Joined,14,5,23.4
+RQ01951,8,2,Project Engineer,Employee Referral,2025-10-03,2025-11-05,2025-11-20,Joined,13,2,7.2
+RQ01952,8,2,Project Engineer,Employee Referral,2025-12-12,2025-12-23,2025-12-28,Joined,24,9,4.7
+RQ01953,8,2,Project Engineer,Consultant,2026-01-16,2026-02-10,2026-02-21,Joined,33,7,71.6
+RQ01954,8,2,Project Manager,LinkedIn,2026-01-15,2026-02-21,2026-03-10,Joined,34,7,17.6
+RQ01955,8,2,Project Manager,Naukri,2026-02-23,2026-03-02,2026-03-06,Joined,21,3,16.4
+RQ01956,8,2,Project Manager,Walk-in,2026-03-03,2026-03-27,2026-04-07,Joined,22,3,6.7
+RQ01957,8,2,Project Engineer,Naukri,2026-10-03,2026-10-22,2026-10-31,Joined,19,3,14.1
+RQ01958,8,3,Site Accountant,Naukri,2025-07-23,2025-08-14,2025-08-24,Joined,7,1,14.2
+RQ01959,8,3,Billing Engineer,Naukri,2025-10-21,2025-11-01,2025-11-06,Joined,38,12,18.0
+RQ01960,8,3,Site Accountant,Employee Referral,2026-01-15,2026-01-26,2026-01-31,Joined,11,1,7.8
+RQ01961,8,3,Billing Engineer,Employee Referral,2026-02-26,2026-04-16,2026-05-07,Joined,17,5,5.3
+RQ01962,8,3,Site Accountant,Naukri,2026-03-12,2026-04-09,2026-04-22,Joined,36,12,10.5
+RQ01963,8,3,Billing Engineer,LinkedIn,2026-04-09,2026-05-16,2026-06-01,Joined,24,8,14.0
+RQ01964,8,3,Site Accountant,Naukri,2026-09-04,2026-10-04,2026-10-18,Joined,16,3,15.8
+RQ01965,8,4,Purchase Officer,Internal Transfer,2025-07-06,2025-07-14,2025-07-18,Joined,24,9,5.4
+RQ01966,8,4,Store Keeper,Walk-in,2025-07-08,2025-07-29,,Offer Dropped,17,5,5.4
+RQ01967,8,4,Store Keeper,Consultant,2025-10-13,2025-10-26,2025-11-01,Joined,20,6,62.4
+RQ01968,8,4,Store Keeper,Naukri,2025-12-17,2026-01-18,2026-02-01,Joined,10,2,14.0
+RQ01969,8,4,Store Keeper,Naukri,2026-01-27,2026-02-17,2026-02-27,Joined,34,10,17.6
+RQ01970,8,4,Store Keeper,Naukri,2026-02-14,2026-04-04,2026-04-25,Joined,8,1,10.0
+RQ01971,8,4,Purchase Officer,Naukri,2026-03-11,2026-03-29,2026-04-06,Joined,9,2,17.0
+RQ01972,8,4,Store Keeper,Naukri,2026-03-18,2026-03-30,2026-04-05,Joined,8,2,16.6
+RQ01973,8,4,Store Keeper,Walk-in,2026-07-27,2026-09-02,2026-09-19,Joined,21,5,5.1
+RQ01974,8,4,Purchase Officer,LinkedIn,2026-08-06,2026-09-05,2026-09-18,Joined,21,3,16.7
+RQ01975,8,5,Sr. Site Engineer,Consultant,2025-07-17,2025-08-05,,Offer Dropped,25,6,79.4
+RQ01976,8,5,Foreman,Employee Referral,2025-07-02,2025-07-15,2025-07-21,Joined,29,8,7.4
+RQ01977,8,5,Sr. Site Engineer,Consultant,2025-07-24,2025-08-23,2025-09-06,Joined,25,7,51.7
+RQ01978,8,5,Foreman,LinkedIn,2025-07-27,2025-09-05,,Offer Dropped,12,4,13.6
+RQ01979,8,5,Sr. Site Engineer,Walk-in,2025-07-11,2025-07-22,2025-07-28,Joined,30,8,4.7
+RQ01980,8,5,Site Engineer,Naukri,2025-07-23,2025-07-29,2025-08-01,Joined,39,13,16.0
+RQ01981,8,5,Supervisor,Naukri,2025-07-05,2025-07-14,2025-07-19,Joined,35,6,14.9
+RQ01982,8,5,Foreman,Employee Referral,2025-07-04,2025-07-20,2025-07-28,Joined,14,4,4.5
+RQ01983,8,5,Site Engineer,LinkedIn,2025-07-21,2025-07-28,2025-07-31,Joined,8,2,21.8
+RQ01984,8,5,Foreman,Walk-in,2025-07-06,2025-08-10,2025-08-25,Joined,18,3,6.4
+RQ01985,8,5,Foreman,Naukri,2025-09-12,2025-10-12,2025-10-25,Joined,39,11,15.1
+RQ01986,8,5,Foreman,Naukri,2025-10-07,2025-10-22,2025-10-29,Joined,7,2,11.2
+RQ01987,8,5,Site Engineer,Consultant,2025-10-25,2025-12-12,2026-01-02,Joined,14,3,69.1
+RQ01988,8,5,Foreman,Naukri,2025-11-08,2026-01-09,2026-02-06,Joined,25,9,14.2
+RQ01989,8,5,Sr. Site Engineer,Naukri,2025-11-01,2025-11-15,2025-11-22,Joined,35,7,17.2
+RQ01990,8,5,Foreman,Internal Transfer,2025-12-21,2026-01-19,2026-02-01,Joined,23,7,6.3
+RQ01991,8,5,Sr. Site Engineer,Naukri,2025-12-01,2025-12-22,2026-01-01,Joined,39,9,13.0
+RQ01992,8,5,Site Engineer,Naukri,2025-12-10,2025-12-27,2026-01-04,Joined,29,4,11.4
+RQ01993,8,5,Supervisor,Internal Transfer,2025-12-24,2026-01-25,2026-02-08,Joined,7,2,7.7
+RQ01994,8,5,Supervisor,Naukri,2026-01-04,2026-01-25,2026-02-04,Joined,38,11,11.6
+RQ01995,8,5,Site Engineer,Naukri,2026-01-27,2026-03-01,2026-03-16,Joined,33,10,15.2
+RQ01996,8,5,Sr. Site Engineer,Employee Referral,2026-02-17,2026-03-16,2026-03-28,Joined,37,9,6.9
+RQ01997,8,5,Sr. Site Engineer,Naukri,2026-02-12,2026-03-30,2026-04-19,Joined,27,4,12.9
+RQ01998,8,5,Sr. Site Engineer,Employee Referral,2026-02-13,2026-02-24,2026-03-02,Joined,18,4,4.3
+RQ01999,8,5,Supervisor,Employee Referral,2026-02-17,2026-03-23,2026-04-07,Joined,23,8,5.5
+RQ02000,8,5,Supervisor,Walk-in,2026-03-16,2026-03-22,2026-03-25,Joined,18,6,5.9
+RQ02001,8,5,Sr. Site Engineer,Naukri,2026-03-25,2026-04-24,2026-05-07,Joined,22,4,10.0
+RQ02002,8,5,Site Engineer,Employee Referral,2026-03-13,2026-04-07,2026-04-19,Joined,13,2,7.6
+RQ02003,8,5,Supervisor,LinkedIn,2026-04-20,2026-05-14,2026-05-25,Joined,20,6,19.1
+RQ02004,8,5,Foreman,Naukri,2026-04-04,2026-04-22,2026-04-30,Joined,13,3,16.3
+RQ02005,8,5,Supervisor,Consultant,2026-04-01,2026-04-16,2026-04-23,Joined,15,2,61.1
+RQ02006,8,5,Site Engineer,Naukri,2026-05-23,2026-06-24,2026-07-08,Joined,39,10,15.1
+RQ02007,8,5,Supervisor,Employee Referral,2026-05-17,2026-06-27,2026-07-15,Joined,34,6,6.3
+RQ02008,8,5,Site Engineer,Employee Referral,2026-06-05,2026-06-23,2026-07-02,Joined,33,7,7.3
+RQ02009,8,5,Sr. Site Engineer,Employee Referral,2026-07-15,2026-08-10,2026-08-22,Joined,8,1,7.7
+RQ02010,8,5,Foreman,Internal Transfer,2026-08-24,2026-09-30,2026-10-17,Joined,12,4,6.0
+RQ02011,8,5,Supervisor,Consultant,2026-09-06,2026-10-08,2026-10-22,Joined,13,3,50.4
+RQ02012,8,5,Supervisor,Naukri,2026-11-15,,,Open,16,3,16.3
+RQ02013,8,6,Planning Engineer,Employee Referral,2025-07-22,2025-08-26,2025-09-11,Joined,13,2,7.7
+RQ02014,8,6,QS Engineer,Naukri,2025-07-12,2025-08-01,2025-08-10,Joined,38,9,14.4
+RQ02015,8,6,QS Engineer,Walk-in,2025-08-12,2025-09-17,2025-10-03,Joined,9,3,5.7
+RQ02016,8,6,QS Engineer,Walk-in,2025-11-02,2025-11-27,2025-12-08,Joined,16,6,6.0
+RQ02017,8,6,QS Engineer,Walk-in,2025-12-04,2025-12-23,2026-01-01,Joined,28,6,7.6
+RQ02018,8,6,Planning Engineer,Naukri,2026-01-22,2026-02-21,2026-03-06,Joined,31,12,14.6
+RQ02019,8,6,QS Engineer,Naukri,2026-02-17,2026-03-05,,Offer Dropped,20,6,13.5
+RQ02020,8,6,QS Engineer,Employee Referral,2026-03-13,2026-04-02,2026-04-11,Joined,36,7,5.8
+RQ02021,8,6,Planning Engineer,LinkedIn,2026-04-13,2026-04-24,2026-04-30,Joined,22,7,14.2
+RQ02022,8,6,Planning Engineer,Naukri,2026-04-23,2026-05-25,2026-06-09,Joined,18,3,16.1
+RQ02023,8,6,Planning Engineer,Consultant,2026-09-15,2026-10-08,2026-10-19,Joined,32,6,80.2
+RQ02024,8,7,Safety Officer,Employee Referral,2025-07-22,2025-08-10,,Offer Dropped,12,3,5.8
+RQ02025,8,7,Safety Officer,Walk-in,2025-07-08,2025-08-09,2025-08-24,Joined,7,2,7.3
+RQ02026,8,7,Safety Steward,Internal Transfer,2025-09-14,2025-10-18,2025-11-02,Joined,13,2,4.7
+RQ02027,8,7,Safety Officer,LinkedIn,2025-11-24,2025-12-18,2025-12-29,Joined,36,13,14.4
+RQ02028,8,7,Safety Officer,Walk-in,2026-01-23,2026-01-28,2026-01-31,Joined,36,12,6.9
+RQ02029,8,7,Safety Officer,Employee Referral,2026-01-21,2026-02-17,2026-03-01,Joined,16,3,7.5
+RQ02030,8,7,Safety Steward,LinkedIn,2026-03-22,2026-04-27,2026-05-13,Joined,6,2,16.3
+RQ02031,8,7,Safety Steward,Consultant,2026-04-16,2026-05-04,2026-05-13,Joined,36,9,45.0
+RQ02032,8,7,Safety Officer,Walk-in,2026-05-22,2026-06-25,2026-07-10,Joined,33,11,7.5
+RQ02033,8,7,Safety Steward,Employee Referral,2026-05-09,2026-05-27,2026-06-04,Joined,13,4,6.5
+RQ02034,8,7,Safety Steward,Naukri,2026-07-01,2026-07-08,2026-07-11,Joined,6,1,12.1
+RQ02035,8,7,Safety Officer,Naukri,2026-08-05,2026-08-21,2026-08-28,Joined,24,5,14.3
+RQ02036,8,8,Lab Technician,Naukri,2025-07-19,2025-08-12,2025-08-23,Joined,22,5,14.2
+RQ02037,8,8,QA/QC Engineer,LinkedIn,2025-07-27,2025-08-03,2025-08-06,Joined,12,2,16.1
+RQ02038,8,8,Lab Technician,Walk-in,2025-07-22,2025-08-04,2025-08-10,Joined,11,3,4.8
+RQ02039,8,8,QA/QC Engineer,Consultant,2025-10-16,2025-11-01,2025-11-09,Joined,6,1,59.4
+RQ02040,8,8,QA/QC Engineer,Naukri,2025-11-12,2025-11-27,2025-12-04,Joined,21,3,10.0
+RQ02041,8,8,Lab Technician,Internal Transfer,2026-01-21,2026-02-08,2026-02-16,Joined,19,3,6.1
+RQ02042,8,8,QA/QC Engineer,Naukri,2026-03-01,2026-03-15,2026-03-22,Joined,25,5,13.8
+RQ02043,8,8,QA/QC Engineer,Employee Referral,2026-04-14,2026-04-19,,Offer Dropped,20,6,6.6
+RQ02044,8,8,QA/QC Engineer,Walk-in,2026-05-19,2026-06-03,2026-06-10,Joined,23,4,6.0
+RQ02045,8,8,Lab Technician,Naukri,2026-08-26,2026-09-13,2026-09-21,Joined,6,1,12.4
+RQ02046,8,8,QA/QC Engineer,LinkedIn,2026-09-05,2026-09-17,2026-09-23,Joined,36,9,19.0
+RQ02047,8,8,Lab Technician,Employee Referral,2026-10-18,2026-10-29,,Offer Dropped,37,6,5.4
+RQ02048,8,9,Electrical Engineer,Walk-in,2025-07-23,2025-08-01,2025-08-06,Joined,9,3,4.6
+RQ02049,8,9,HVAC Engineer,LinkedIn,2025-07-08,2025-09-02,2025-09-26,Joined,38,9,14.6
+RQ02050,8,9,Electrical Engineer,LinkedIn,2025-07-08,2025-07-15,2025-07-19,Joined,21,4,17.0
+RQ02051,8,9,HVAC Engineer,Consultant,2025-07-10,2025-08-21,2025-09-09,Joined,10,3,80.4
+RQ02052,8,9,Electrical Engineer,LinkedIn,2025-07-23,2025-08-03,2025-08-08,Joined,33,8,17.6
+RQ02053,8,9,HVAC Engineer,LinkedIn,2025-11-01,2025-11-29,2025-12-12,Joined,38,14,22.6
+RQ02054,8,9,HVAC Engineer,Naukri,2025-11-08,2025-12-10,2025-12-24,Joined,11,2,16.7
+RQ02055,8,9,Electrical Engineer,LinkedIn,2025-12-07,2025-12-25,2026-01-03,Joined,8,1,19.9
+RQ02056,8,9,HVAC Engineer,Employee Referral,2026-01-02,2026-01-31,2026-02-13,Joined,10,3,7.3
+RQ02057,8,9,Plumbing Engineer,Naukri,2026-02-27,2026-04-05,2026-04-21,Joined,21,7,13.4
+RQ02058,8,9,Plumbing Engineer,Employee Referral,2026-02-22,2026-03-10,2026-03-18,Joined,26,4,6.9
+RQ02059,8,9,HVAC Engineer,Walk-in,2026-03-23,2026-04-27,2026-05-12,Joined,24,8,4.3
+RQ02060,8,9,Electrical Engineer,Employee Referral,2026-03-07,2026-04-11,2026-04-27,Joined,18,6,5.4
+RQ02061,8,9,Electrical Engineer,Naukri,2026-04-08,2026-06-04,2026-06-29,Joined,6,1,15.7
+RQ02062,8,9,Electrical Engineer,Internal Transfer,2026-08-16,2026-08-27,,Offer Dropped,33,5,7.1
+RQ02063,8,9,Electrical Engineer,Naukri,2026-08-04,2026-08-15,2026-08-20,Joined,10,1,12.2

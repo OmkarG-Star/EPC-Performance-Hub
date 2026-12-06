@@ -1,0 +1,9 @@
+SiteKey,SiteCode,SiteName,City,Region,ProjectType,ContractValueCr,StartDate,PlannedEndDate,ProjectManager
+1,P01,Metro Car Depot,Nagpur,Central,Infrastructure,410,2024-04-01,2026-09-30,R. Kulkarni
+2,P02,Port Warehouse Complex,Navi Mumbai,West,Industrial,285,2024-06-01,2027-06-30,A. Deshmukh
+3,P03,Pharma API Plant,Ahmedabad,West,Industrial,360,2024-09-01,2027-12-31,S. Iyer
+4,P04,Hyperscale Data Centre,Hyderabad,South,Commercial,520,2024-07-01,2027-09-30,V. Reddy
+5,P05,Residential Towers A-C,Pune,West,Residential,240,2024-04-01,2026-06-30,N. Joshi
+6,P06,Logistics Park,Chakan,West,Industrial,175,2025-01-01,2027-12-31,K. Patil
+7,P07,Hospital Block,Nashik,West,Institutional,195,2025-04-01,2028-03-31,M. Shaikh
+8,P08,Solar Substation,Solapur,Central,Power,130,2025-07-01,2027-03-31,P. Nair
