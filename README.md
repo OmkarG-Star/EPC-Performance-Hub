@@ -8,6 +8,13 @@ problem on a site can be traced across every department.
 > ([`scripts/generate_data.py`](scripts/generate_data.py)) to mirror the structure of real EPC reporting.
 > Project names, people, vendors and numbers are invented. No company's data is used.
 
+## Video walkthrough (35 seconds)
+
+[![Watch the 35-second walkthrough](docs/video/demo_thumbnail.jpg)](docs/video/EPC_Performance_Hub_demo.mp4)
+
+Click the image to play [`docs/video/EPC_Performance_Hub_demo.mp4`](docs/video/EPC_Performance_Hub_demo.mp4):
+the problem, the Executive, Projects and Finance pages, the other seven departments, and the interactive features.
+
 ## Dashboard screenshots
 
 ### 1. Executive Overview
